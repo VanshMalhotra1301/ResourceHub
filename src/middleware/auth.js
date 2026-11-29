@@ -1,5 +1,6 @@
 const supabaseConfig = require('../config/supabase');
 const { AuthenticationError, ServiceUnavailableError } = require('../utils/errors');
+const logger = require('../utils/logger');
 
 function extractBearerToken(req) {
     const header = req.headers.authorization || '';
@@ -32,12 +33,20 @@ async function requireAuth(req, res, next) {
     try {
         const { data, error } = await supabase.auth.getUser(token);
         if (error || !data?.user) {
+            logger.warn('auth_token_rejected', {
+                requestId: req.requestId,
+                reason: error?.message || 'user_not_found'
+            });
             return next(new AuthenticationError('Invalid or expired session token.'));
         }
         req.user = data.user;
         req.accessToken = token;
         next();
     } catch (err) {
+        logger.warn('auth_verification_exception', {
+            requestId: req.requestId,
+            reason: err.message
+        });
         return next(new AuthenticationError('Failed to verify session token.'));
     }
 }

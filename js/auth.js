@@ -28,6 +28,50 @@
 
     window.currentUser = currentUser;
 
+    // 1B. Proactive JWT Expiration Check & Silent Refresh
+    function isJwtNearExpiry(token, bufferSec = 60) {
+        if (!token || typeof token !== 'string') return true;
+        const parts = token.split('.');
+        if (parts.length !== 3) return false;
+        try {
+            const payload = JSON.parse(atob(parts[1].replace(/-/g, '+').replace(/_/g, '/')));
+            if (!payload || !payload.exp) return false;
+            return (payload.exp - bufferSec) <= Math.floor(Date.now() / 1000);
+        } catch (e) {
+            return false;
+        }
+    }
+
+    window.reauthenticateSession = function () {
+        sessionStorage.removeItem('ss_user');
+        sessionStorage.removeItem('ss_token');
+        sessionStorage.removeItem('ss_refresh_token');
+        window.location.href = '/login?expired=1';
+    };
+
+    window.ssSessionReadyPromise = (async function ensureFreshToken() {
+        const token = sessionStorage.getItem('ss_token');
+        const refreshToken = sessionStorage.getItem('ss_refresh_token');
+        if ((!token || isJwtNearExpiry(token, 60)) && refreshToken) {
+            try {
+                const res = await fetch('/api/auth/refresh', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ refresh_token: refreshToken })
+                });
+                const json = await res.json().catch(() => ({}));
+                if (res.ok && json.success && json.session?.access_token) {
+                    sessionStorage.setItem('ss_token', json.session.access_token);
+                    if (json.session.refresh_token) {
+                        sessionStorage.setItem('ss_refresh_token', json.session.refresh_token);
+                    }
+                    return true;
+                }
+            } catch (e) { /* handled by caller if 401 occurs */ }
+        }
+        return Boolean(sessionStorage.getItem('ss_token'));
+    })();
+
     // 2. Populate User Profile in Navbar
     function updateUserNavbar() {
         if (!currentUser) return;

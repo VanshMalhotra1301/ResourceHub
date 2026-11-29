@@ -635,11 +635,60 @@
             feedback.style.display = 'block';
         }
 
-        // If session exists in sessionStorage, redirect
-        const storedUser = sessionStorage.getItem('ss_user');
-        if (storedUser) {
-            window.location.href = '/home';
-        }
+        // Check if session exists & validate token before redirecting (prevents stale-session trap)
+        (async function checkExistingSession() {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get('expired') === '1') {
+                sessionStorage.removeItem('ss_user');
+                sessionStorage.removeItem('ss_token');
+                sessionStorage.removeItem('ss_refresh_token');
+                showMsg('Your previous session expired — please sign in again.', 'error');
+                return;
+            }
+
+            const storedUser = sessionStorage.getItem('ss_user');
+            const storedToken = sessionStorage.getItem('ss_token');
+            const refreshToken = sessionStorage.getItem('ss_refresh_token');
+            if (!storedUser) return;
+
+            if (!storedToken) {
+                sessionStorage.removeItem('ss_user');
+                sessionStorage.removeItem('ss_refresh_token');
+                return;
+            }
+
+            try {
+                const meRes = await fetch('/api/auth/me', {
+                    headers: { 'Authorization': 'Bearer ' + storedToken }
+                });
+                if (meRes.ok) {
+                    window.location.href = '/home';
+                    return;
+                }
+                if (meRes.status === 401 && refreshToken) {
+                    const refRes = await fetch('/api/auth/refresh', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ refresh_token: refreshToken })
+                    });
+                    const refData = await refRes.json().catch(() => ({}));
+                    if (refRes.ok && refData.success && refData.session?.access_token) {
+                        sessionStorage.setItem('ss_token', refData.session.access_token);
+                        if (refData.session.refresh_token) {
+                            sessionStorage.setItem('ss_refresh_token', refData.session.refresh_token);
+                        }
+                        window.location.href = '/home';
+                        return;
+                    }
+                }
+                if (meRes.status === 401) {
+                    sessionStorage.removeItem('ss_user');
+                    sessionStorage.removeItem('ss_token');
+                    sessionStorage.removeItem('ss_refresh_token');
+                    showMsg('Your previous session expired — please sign in again.', 'error');
+                }
+            } catch (e) { /* allow manual login on network error */ }
+        })();
 
         // Form Submit Handler
         const form = document.getElementById('login-form');

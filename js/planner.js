@@ -16,6 +16,7 @@
                 loading: true,
                 error: null,
                 errorCode: null,
+                errorStatus: null,
                 notifOpen: false,
                 planFilterSubject: '',
                 planFilterStatus: '',
@@ -181,9 +182,14 @@
         async loadDashboard() {
             this.state.loading = true;
             this.state.error = null;
+            this.state.errorCode = null;
+            this.state.errorStatus = null;
             this.render();
 
             try {
+                if (window.ssSessionReadyPromise) {
+                    await window.ssSessionReadyPromise;
+                }
                 const data = await this.apiFetch('/api/planner/dashboard');
                 this.state.exams = data.exams || [];
                 this.state.plans = data.plans || [];
@@ -193,10 +199,12 @@
                 this.state.loading = false;
                 this.state.error = null;
                 this.state.errorCode = null;
+                this.state.errorStatus = null;
             } catch (err) {
                 this.state.loading = false;
                 this.state.error = err.message;
                 this.state.errorCode = err.code || null;
+                this.state.errorStatus = err.status || null;
             }
             this.render();
         }
@@ -245,7 +253,10 @@
 
         renderErrorState() {
             const isMigration = this.state.errorCode === 'PLANNER_MIGRATION_REQUIRED';
-            const isNoToken = this.state.errorCode === 'NO_TOKEN' || this.state.errorCode === 'HTTP_401';
+            const isAuthError = ['NO_TOKEN', 'HTTP_401', 'AUTHENTICATION_ERROR'].includes(this.state.errorCode) || this.state.errorStatus === 401;
+            const friendlyMsg = isAuthError
+                ? `${this.state.error} Please sign in again to load your personal Study Planner.`
+                : this.state.error;
             return `
                 <div class="planner-shell p-7 sm:p-10">
                     <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
@@ -256,13 +267,13 @@
                             <h2 class="text-2xl sm:text-3xl font-display font-bold text-white mb-2">Personal Study Planner</h2>
                             <p class="text-sm text-amber-300 flex items-center gap-2">
                                 <i class="ph-bold ph-warning-circle text-lg shrink-0"></i>
-                                <span>${this.escapeHtml(this.state.error)}</span>
+                                <span>${this.escapeHtml(friendlyMsg)}</span>
                             </p>
-                            ${isMigration ? `<p class="text-xs text-slate-400 mt-2">Apply <code>db/migrations/002_study_planner.sql</code> (or run <code>npm run setup-db</code> with <code>DATABASE_URL</code>) to activate cloud sync.</p>` : ''}
+                            ${isMigration ? `<p class="text-xs text-slate-400 mt-2">Apply <code>db/migrations/002_study_planner.sql</code> in Supabase SQL Editor (or run <code>npm run setup-db</code> with <code>DATABASE_URL</code>) to activate cloud sync.</p>` : ''}
                         </div>
                         <div class="flex items-center gap-3 shrink-0">
-                            ${isNoToken
-                                ? `<button onclick="window.location.href='/login'" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition-all">Sign In Again</button>`
+                            ${isAuthError
+                                ? `<button id="planner-relogin-btn" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition-all flex items-center gap-1.5"><i class="ph-bold ph-sign-in"></i> Sign In Again</button>`
                                 : `<button id="planner-retry-btn" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition-all flex items-center gap-1.5"><i class="ph-bold ph-arrows-clockwise"></i> Retry Connection</button>`
                             }
                         </div>
@@ -272,6 +283,19 @@
         }
 
         bindErrorEvents() {
+            const reloginBtn = this.root.querySelector('#planner-relogin-btn');
+            if (reloginBtn) {
+                reloginBtn.addEventListener('click', () => {
+                    if (typeof window.reauthenticateSession === 'function') {
+                        window.reauthenticateSession();
+                    } else {
+                        sessionStorage.removeItem('ss_user');
+                        sessionStorage.removeItem('ss_token');
+                        sessionStorage.removeItem('ss_refresh_token');
+                        window.location.href = '/login?expired=1';
+                    }
+                });
+            }
             const retryBtn = this.root.querySelector('#planner-retry-btn');
             if (retryBtn) retryBtn.addEventListener('click', () => this.loadDashboard());
         }

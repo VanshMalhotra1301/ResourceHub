@@ -682,18 +682,20 @@
                 const data = await res.json();
 
                 if (data.success) {
-                    if (data.user) {
-                        sessionStorage.setItem('ss_user', JSON.stringify(data.user));
-                    }
                     if (data.session && data.session.access_token) {
+                        if (data.user) {
+                            sessionStorage.setItem('ss_user', JSON.stringify(data.user));
+                        }
                         sessionStorage.setItem('ss_token', data.session.access_token);
+                        if (data.session.refresh_token) {
+                            sessionStorage.setItem('ss_refresh_token', data.session.refresh_token);
+                        }
+                        showMsg('✓ Account created! Entering Resource Hub...', 'success');
+                        setTimeout(() => { window.location.href = '/home'; }, 600);
+                    } else {
+                        showMsg('✓ Account created! Please confirm your email (if required) and sign in on the Login page.', 'success');
+                        setTimeout(() => { window.location.href = '/login'; }, 1800);
                     }
-                    if (data.session && data.session.refresh_token) {
-                        sessionStorage.setItem('ss_refresh_token', data.session.refresh_token);
-                    }
-
-                    showMsg('✓ Account created! Entering Resource Hub...', 'success');
-                    setTimeout(() => { window.location.href = '/home'; }, 600);
                 } else {
                     showMsg('Sign up failed: ' + (data.error || 'Please try again with a different email.'), 'error');
                 }
