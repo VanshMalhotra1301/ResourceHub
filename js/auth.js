@@ -111,9 +111,14 @@
         _trackSent.set(key, now);
 
         try {
+            const token = sessionStorage.getItem('ss_token') || '';
+            const headers = { 'Content-Type': 'application/json' };
+            if (token) {
+                headers['Authorization'] = 'Bearer ' + token;
+            }
             fetch('/api/track', {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                headers: headers,
                 body: JSON.stringify({
                     user_id: currentUser.id,
                     feature_name: featureName,
