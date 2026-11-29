@@ -1,0 +1,265 @@
+/* =========================================================
+   BU Resource Hub - Study Planner & Exam Tracker Stylesheet
+   ========================================================= */
+
+.planner-shell {
+    position: relative;
+    background: linear-gradient(145deg, rgba(15, 15, 22, 0.92), rgba(7, 7, 12, 0.96));
+    border: 1px solid rgba(99, 102, 241, 0.22);
+    border-radius: 1.75rem;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55), 0 0 0 0.5px rgba(255, 255, 255, 0.04) inset;
+    backdrop-filter: blur(20px);
+    overflow: hidden;
+}
+
+.planner-tab-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.55rem 1rem;
+    border-radius: 0.85rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #94a3b8;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.planner-tab-btn:hover {
+    color: #fff;
+    background: rgba(99, 102, 241, 0.14);
+    border-color: rgba(99, 102, 241, 0.3);
+}
+
+.planner-tab-btn.active {
+    color: #fff;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.9), rgba(168, 85, 247, 0.85));
+    border-color: rgba(165, 180, 252, 0.45);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.28);
+}
+
+.planner-card {
+    background: rgba(18, 18, 26, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 1.15rem;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.planner-card:hover {
+    border-color: rgba(99, 102, 241, 0.28);
+}
+
+.planner-input {
+    width: 100%;
+    background: rgba(9, 9, 14, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 0.75rem;
+    padding: 0.6rem 0.85rem;
+    color: #f8fafc;
+    font-size: 0.82rem;
+    color-scheme: dark;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.planner-input:focus {
+    outline: none;
+    border-color: rgba(99, 102, 241, 0.7);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.16);
+}
+
+.planner-priority-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.18rem 0.55rem;
+    border-radius: 9999px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.priority-critical { background: rgba(239, 68, 68, 0.16); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.35); }
+.priority-high     { background: rgba(245, 158, 11, 0.16); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.35); }
+.priority-medium   { background: rgba(99, 102, 241, 0.16); color: #c7d2fe; border: 1px solid rgba(99, 102, 241, 0.35); }
+.priority-low      { background: rgba(16, 185, 129, 0.14); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.3); }
+
+.planner-progress-track {
+    width: 100%;
+    height: 7px;
+    background: rgba(255, 255, 255, 0.07);
+    border-radius: 9999px;
+    overflow: hidden;
+}
+
+.planner-progress-fill {
+    height: 100%;
+    border-radius: 9999px;
+    background: linear-gradient(90deg, #6366f1, #a855f7, #10b981);
+    transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.planner-task-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.65rem 0.85rem;
+    border-radius: 0.85rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.planner-task-row:hover {
+    background: rgba(255, 255, 255, 0.045);
+    border-color: rgba(99, 102, 241, 0.25);
+}
+
+.planner-task-row.overdue {
+    border-color: rgba(239, 68, 68, 0.38);
+    background: rgba(239, 68, 68, 0.06);
+}
+
+.planner-task-row.completed {
+    opacity: 0.72;
+}
+
+.planner-check-btn {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    border-radius: 6px;
+    border: 1.5px solid rgba(129, 140, 248, 0.55);
+    background: rgba(9, 9, 14, 0.9);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+.planner-check-btn.checked {
+    background: linear-gradient(135deg, #10b981, #059669);
+    border-color: #34d399;
+}
+
+/* Calendar Grid */
+.planner-cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 0.45rem;
+}
+
+.planner-cal-day {
+    min-height: 92px;
+    padding: 0.45rem;
+    border-radius: 0.85rem;
+    background: rgba(12, 12, 18, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    transition: all 0.18s ease;
+}
+
+.planner-cal-day:hover {
+    border-color: rgba(99, 102, 241, 0.4);
+    background: rgba(30, 30, 48, 0.7);
+}
+
+.planner-cal-day.today {
+    border-color: rgba(16, 185, 129, 0.55);
+    box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.25) inset;
+}
+
+.planner-cal-day.selected {
+    border-color: rgba(99, 102, 241, 0.85);
+    background: rgba(49, 46, 129, 0.35);
+}
+
+.planner-cal-day.muted {
+    opacity: 0.35;
+}
+
+/* Notification Drawer */
+.planner-notif-panel {
+    position: absolute;
+    top: 4.5rem;
+    right: 1.5rem;
+    width: min(390px, calc(100vw - 2rem));
+    max-height: 460px;
+    overflow-y: auto;
+    z-index: 60;
+    background: rgba(11, 11, 18, 0.98);
+    border: 1px solid rgba(99, 102, 241, 0.32);
+    border-radius: 1.15rem;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(22px);
+}
+
+/* Modal Backdrop */
+.planner-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 400;
+    background: rgba(3, 3, 6, 0.82);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.planner-modal-card {
+    width: min(560px, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #0d0d14;
+    border: 1px solid rgba(99, 102, 241, 0.32);
+    border-radius: 1.4rem;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.85);
+}
+
+/* Toast Notification */
+.planner-toast {
+    position: fixed;
+    bottom: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 450;
+    padding: 0.65rem 1.15rem;
+    border-radius: 0.9rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55);
+    animation: plannerFadeUp 0.22s ease;
+}
+
+@keyframes plannerFadeUp {
+    from { opacity: 0; transform: translate(-50%, 10px); }
+    to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+@media (max-width: 768px) {
+    .planner-cal-grid {
+        gap: 0.25rem;
+    }
+    .planner-cal-day {
+        min-height: 64px;
+        padding: 0.3rem;
+    }
+    .planner-notif-panel {
+        right: 0.75rem;
+        left: 0.75rem;
+        width: auto;
+    }
+}

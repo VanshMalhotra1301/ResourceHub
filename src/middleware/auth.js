@@ -1,4 +1,4 @@
-const { getSupabaseClient } = require('../config/supabase');
+const supabaseConfig = require('../config/supabase');
 const { AuthenticationError, ServiceUnavailableError } = require('../utils/errors');
 
 function extractBearerToken(req) {
@@ -10,7 +10,7 @@ function extractBearerToken(req) {
 }
 
 function requireSupabase(req, res, next) {
-    const supabase = getSupabaseClient();
+    const supabase = supabaseConfig.getSupabaseClient();
     if (!supabase) {
         return next(new ServiceUnavailableError());
     }
@@ -19,7 +19,7 @@ function requireSupabase(req, res, next) {
 }
 
 async function requireAuth(req, res, next) {
-    const supabase = getSupabaseClient();
+    const supabase = supabaseConfig.getSupabaseClient();
     if (!supabase) {
         return next(new ServiceUnavailableError());
     }
@@ -43,7 +43,7 @@ async function requireAuth(req, res, next) {
 }
 
 async function optionalAuth(req, res, next) {
-    const supabase = getSupabaseClient();
+    const supabase = supabaseConfig.getSupabaseClient();
     const token = extractBearerToken(req);
     if (!supabase || !token) {
         return next();

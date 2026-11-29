@@ -8,6 +8,7 @@ const authController = require('../controllers/authController');
 const telemetryController = require('../controllers/telemetryController');
 const resourceController = require('../controllers/resourceController');
 const chatController = require('../controllers/chatController');
+const plannerController = require('../controllers/plannerController');
 
 const router = express.Router();
 
@@ -53,5 +54,29 @@ router.get('/resources/subjects', resourceController.listSubjects);
 
 // Custom Zero-API Chatbot
 router.post('/chat', chatRateLimit, chatController.chat);
+
+// Study Planner & Exam Tracker (Strictly User-Isolated via requireAuth + Supabase RLS)
+router.get('/planner/dashboard', requireAuth, plannerController.getDashboard);
+router.get('/planner/schedule', requireAuth, plannerController.getSchedule);
+
+router.get('/planner/exams', requireAuth, plannerController.listExams);
+router.post('/planner/exams', requireAuth, plannerController.createExam);
+router.patch('/planner/exams/:id', requireAuth, plannerController.updateExam);
+router.delete('/planner/exams/:id', requireAuth, plannerController.deleteExam);
+
+router.get('/planner/plans', requireAuth, plannerController.listPlans);
+router.post('/planner/plans', requireAuth, plannerController.createPlan);
+router.patch('/planner/plans/:id', requireAuth, plannerController.updatePlan);
+router.delete('/planner/plans/:id', requireAuth, plannerController.deletePlan);
+
+router.get('/planner/tasks', requireAuth, plannerController.listTasks);
+router.post('/planner/tasks', requireAuth, plannerController.createTask);
+router.patch('/planner/tasks/:id', requireAuth, plannerController.updateTask);
+router.delete('/planner/tasks/:id', requireAuth, plannerController.deleteTask);
+
+router.get('/planner/reminders', requireAuth, plannerController.listReminders);
+router.post('/planner/reminders', requireAuth, plannerController.createReminder);
+router.patch('/planner/reminders/:id', requireAuth, plannerController.updateReminder);
+router.delete('/planner/reminders/:id', requireAuth, plannerController.deleteReminder);
 
 module.exports = router;

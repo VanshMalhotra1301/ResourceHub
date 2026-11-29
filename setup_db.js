@@ -17,6 +17,8 @@
  */
 
 
+const fs = require('fs');
+const path = require('path');
 const { Client } = require('pg');
 const { createClient } = require('@supabase/supabase-js');
 
@@ -165,7 +167,19 @@ async function setupDatabase() {
         `);
         console.log("✓ Indexes created successfully.");
 
-        // 6. User reconciliation
+        // 6. Apply incremental non-destructive SQL migrations
+        const migrationDir = path.join(__dirname, 'db', 'migrations');
+        if (fs.existsSync(migrationDir)) {
+            const sqlFiles = fs.readdirSync(migrationDir).filter(f => f.endsWith('.sql')).sort();
+            for (const file of sqlFiles) {
+                console.log(`\n[Migration] Applying incremental migration: ${file}...`);
+                const sql = fs.readFileSync(path.join(migrationDir, file), 'utf8');
+                await client.query(sql);
+                console.log(`✓ Applied ${file}.`);
+            }
+        }
+
+        // 7. User reconciliation
         console.log("\n[6/6] Reconciling existing users...");
         const syncResult = await client.query(`
             INSERT INTO public.users_realtime (id, email, full_name, created_at)

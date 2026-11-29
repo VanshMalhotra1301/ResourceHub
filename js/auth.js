@@ -73,6 +73,7 @@
 
         sessionStorage.removeItem('ss_user');
         sessionStorage.removeItem('ss_token');
+        sessionStorage.removeItem('ss_refresh_token');
         window.location.href = '/login';
     };
 
