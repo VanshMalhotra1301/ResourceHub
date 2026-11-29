@@ -95,6 +95,10 @@
       "dest": "/pages/tools.html"
     },
     {
+      "src": "/planner",
+      "dest": "/pages/planner.html"
+    },
+    {
       "src": "/dsa",
       "dest": "/pages/dsa/visual-dsa.html"
     },

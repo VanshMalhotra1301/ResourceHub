@@ -49,6 +49,11 @@
       "description": "Pomodoro timer, SGPA & CGPA grade calculator, exam countdown, study scratchpad, and saved bookmarks."
     },
     {
+      "path": "/planner",
+      "name": "Study Planner & Exam Tracker",
+      "description": "Personal database-backed exam countdowns, subject-wise study plans, daily task checklists, calendar views, and reminders."
+    },
+    {
       "path": "/dsa",
       "name": "Visual DSA Lab",
       "description": "Interactive visualizer for 20+ algorithms including Sorting, Searching, Graphs, Greedy, and Dynamic Programming."

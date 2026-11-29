@@ -38,6 +38,7 @@ const PAGE_ROUTES = {
     '/library': 'pages/library.html',
     '/courses': 'pages/courses.html',
     '/tools': 'pages/tools.html',
+    '/planner': 'pages/planner.html',
     '/dsa': 'pages/dsa/visual-dsa.html',
     '/dsa/visual-dsa.html': 'pages/dsa/visual-dsa.html',
     '/visual-dsa.html': 'pages/dsa/visual-dsa.html',

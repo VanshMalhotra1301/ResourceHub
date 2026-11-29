@@ -45,7 +45,6 @@
     <link rel="stylesheet" href="/css/main.css">
     <link rel="stylesheet" href="/css/components.css">
     <link rel="stylesheet" href="/css/tools.css">
-    <link rel="stylesheet" href="/css/planner.css">
     <link rel="stylesheet" href="/css/chatbot.css">
 </head>
 
@@ -88,7 +87,7 @@
     <div id="mobile-menu">
         <button id="menu-close" onclick="closeMobileMenu()">✕</button>
         <a href="/home" onclick="closeMobileMenu()" style="color:#818cf8">Dashboard</a>
-        <a href="#study-planner" onclick="closeMobileMenu()" style="color:#34d399">Study Planner</a>
+        <a href="/planner" onclick="closeMobileMenu()" style="color:#34d399">Study Planner</a>
         <a href="/sem1" onclick="closeMobileMenu()">Semester 1</a>
         <a href="/sem2" onclick="closeMobileMenu()">Semester 2</a>
         <a href="/sem3" onclick="closeMobileMenu()">Semester 3</a>
@@ -139,7 +138,7 @@
                     <a href="/library" class="nav-link">PYQ Library</a>
                     <a href="/courses" class="nav-link">Courses</a>
                     <a href="/tools" class="nav-link">Study Tools</a>
-                    <a href="#study-planner" class="nav-link text-emerald-400 hover:text-emerald-300">Planner</a>
+                    <a href="/planner" class="nav-link text-emerald-400 hover:text-emerald-300">Planner</a>
                     <a href="/dsa" class="nav-link text-cyan-400 hover:text-cyan-300 flex items-center gap-1"><i class="ph-fill ph-circles-three-plus"></i> DSA Lab</a>
                     <a href="/os" class="nav-link text-pink-400 hover:text-pink-300 flex items-center gap-1"><i class="ph-fill ph-cpu"></i> OS Lab</a>
 
@@ -357,11 +356,6 @@
                 </a>
 
             </div>
-        </section>
-
-        <!-- Section 1B: Personalized Study Planner & Exam Tracker -->
-        <section id="study-planner" class="scroll-mt-24">
-            <div id="study-planner-root"></div>
         </section>
 
         <!-- Permanent Community PYQ Contribution Section -->
@@ -794,6 +788,8 @@
                     <span class="w-px h-3 bg-white/10"></span>
                     <a href="/tools" class="hover:text-indigo-400 transition-colors">Study Tools</a>
                     <span class="w-px h-3 bg-white/10"></span>
+                    <a href="/planner" class="hover:text-emerald-400 transition-colors">Study Planner</a>
+                    <span class="w-px h-3 bg-white/10"></span>
                     <a href="https://www.skillsseekers.com" target="_blank" class="hover:text-indigo-400 transition-colors flex items-center gap-1">Skills Seekers <i class="ph-bold ph-arrow-up-right text-[10px]"></i></a>
                 </div>
             </div>
@@ -828,8 +824,6 @@
     <script src="/js/chatbot-kb.js"></script>
     <script src="/js/chatbot-nlp.js"></script>
     <script src="/js/chatbot-widget.js"></script>
-    <!-- Study Planner & Exam Tracker -->
-    <script src="/js/planner.js"></script>
 </body>
 
 </html>

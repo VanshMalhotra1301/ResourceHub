@@ -3090,6 +3090,8 @@
                 target = { title: "Universal PYQ Library", url: "/library", subtitle: `${totalLibCount} Verified Exam Papers` };
             } else if (lower.includes('course') || lower.includes('catalog') || lower.includes('store')) {
                 target = { title: "Course Catalog", url: "/courses", subtitle: "Crash Courses & Sprints" };
+            } else if (lower.includes('planner') || lower.includes('study plan') || lower.includes('exam tracker')) {
+                target = { title: "Study Planner & Exam Tracker", url: "/planner", subtitle: "Exams, Study Plans & Daily Goals" };
             } else if (lower.includes('tool') || lower.includes('calculator') || lower.includes('pomodoro') || lower.includes('cgpa')) {
                 target = { title: "Academic Study Tools", url: "/tools", subtitle: "Pomodoro, CGPA, Countdown" };
             } else if (lower.includes('dsa') || lower.includes('sorting')) {
