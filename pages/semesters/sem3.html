@@ -92,7 +92,7 @@
         <a href="/sem3" onclick="closeMobileMenu()" style="color:#818cf8">Semester 3</a>
         <a href="/sem4" onclick="closeMobileMenu()">Semester 4</a>
         <a href="/sem5" onclick="closeMobileMenu()">Semester 5</a>
-        <a href="/library" onclick="closeMobileMenu()">PYQ Library</a>
+        <a href="/library" onclick="closeMobileMenu()">PYQ<span class="xl:hidden">s</span><span class="hidden xl:inline"> Library</span></a>
         <a href="/courses" onclick="closeMobileMenu()">Courses</a>
         <a href="/tools" onclick="closeMobileMenu()">Study Tools</a>
         <a href="/planner" onclick="closeMobileMenu()" style="color:#34d399">Study Planner</a>
@@ -106,21 +106,21 @@
     <nav class="sticky top-0 w-full z-50 glass-nav transition-all duration-300" id="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
-                <a href="/home" class="flex items-center gap-3.5 group">
-                    <div class="h-10 w-10 rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(255,255,255,0.2)] group-hover:shadow-[0_0_25px_rgba(99,102,241,0.5)] transition-all duration-500 overflow-hidden bg-white">
+                <a href="/home" class="flex items-center gap-2.5 xl:gap-3.5 group shrink-0">
+                    <div class="h-9 w-9 xl:h-10 xl:w-10 rounded-full flex items-center justify-center shrink-0 shadow-[0_0_20px_rgba(255,255,255,0.2)] group-hover:shadow-[0_0_25px_rgba(99,102,241,0.5)] transition-all duration-500 overflow-hidden bg-white">
                         <img src="/logo.jpg" alt="BU Logo" class="h-full w-full object-cover">
                     </div>
                     <div>
-                        <h1 class="text-lg font-display font-bold text-white tracking-tight group-hover:text-indigo-300 transition-colors">BU Resource Hub</h1>
+                        <h1 class="text-[15px] xl:text-lg font-display font-bold text-white tracking-tight whitespace-nowrap group-hover:text-indigo-300 transition-colors">BU Resource Hub</h1>
                         <div class="flex items-center gap-2">
                             <span class="h-1.5 w-1.5 rounded-full bg-green-500 animate-pulse"></span>
-                            <p class="text-[10px] text-indigo-400 uppercase tracking-widest font-bold">Academic Platform</p>
+                            <p class="text-[9px] xl:text-[10px] text-indigo-400 uppercase tracking-widest font-bold whitespace-nowrap">Academic Platform</p>
                         </div>
                     </div>
                 </a>
 
                 <!-- Desktop Nav Links -->
-                <div class="hidden lg:flex items-center space-x-1">
+                <div class="hidden lg:flex items-center">
                     <a href="/home" class="nav-link">Dashboard</a>
 
                     <div class="nav-dropdown">
@@ -138,31 +138,39 @@
 
                     <a href="/library" class="nav-link">PYQ Library</a>
                     <a href="/courses" class="nav-link">Courses</a>
-                    <a href="/tools" class="nav-link">Study Tools</a>
+                    <a href="/tools" class="nav-link">Tools</a>
                     <a href="/planner" class="nav-link text-emerald-400 hover:text-emerald-300">Planner</a>
-                    <a href="/dsa-academy" class="nav-link text-amber-400 hover:text-amber-300 flex items-center gap-1"><i class="ph-fill ph-graduation-cap"></i> DSA Academy</a>
-                    <a href="/dsa" class="nav-link text-cyan-400 hover:text-cyan-300 flex items-center gap-1"><i class="ph-fill ph-circles-three-plus"></i> DSA Lab</a>
-                    <a href="/os" class="nav-link text-pink-400 hover:text-pink-300 flex items-center gap-1"><i class="ph-fill ph-cpu"></i> OS Lab</a>
-
-                    <div id="streak-badge" onclick="showStreakInfo()" title="Your daily study streak">
-                        🔥 <span id="streak-num">0</span> Day Streak
+                    <a href="/dsa-academy" class="nav-link text-amber-400 hover:text-amber-300 flex items-center gap-1"><i class="ph-fill ph-graduation-cap hidden xl:inline"></i> DSA Academy</a>
+                    <div class="nav-dropdown">
+                        <button class="nav-link text-cyan-400 hover:text-cyan-300 flex items-center gap-1">
+                            <i class="ph-fill ph-circles-three-plus hidden xl:inline"></i> Labs <i class="ph-bold ph-caret-down text-[10px]"></i>
+                        </button>
+                        <div class="nav-dropdown-content">
+                            <a href="/dsa" class="nav-dropdown-item"><i class="ph-fill ph-circles-three-plus text-cyan-400"></i> Visual DSA Lab</a>
+                            <a href="/os" class="nav-dropdown-item"><i class="ph-fill ph-cpu text-pink-400"></i> OS Lab Simulator</a>
+                        </div>
                     </div>
 
-                    <div class="h-4 w-px bg-white/10 mx-2"></div>
+                    <div id="streak-badge" onclick="showStreakInfo()" title="Your daily study streak">
+                        🔥 <span id="streak-num">0</span><span class="hidden 2xl:inline"> Day Streak</span>
+                    </div>
+
+                    <div class="h-4 w-px bg-white/10 mx-1 xl:mx-2 shrink-0"></div>
 
                     <!-- Auth UI -->
-                    <div id="auth-container" class="flex items-center gap-3">
-                        <button id="login-btn" onclick="window.location.href='/login'" class="px-5 py-2 rounded-full text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-500 transition-all flex items-center gap-2">
+                    <div id="auth-container" class="flex items-center gap-2 shrink-0">
+                        <button id="login-btn" onclick="window.location.href='/login'" class="px-4 py-1.5 rounded-full text-xs xl:text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-500 transition-all flex items-center gap-1.5 shrink-0">
                             <i class="ph-bold ph-sign-in"></i> <span>Login</span>
                         </button>
-                        <div id="user-profile" class="hidden items-center gap-2">
-                            <img id="user-avatar" src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="Profile" class="h-8 w-8 rounded-full border border-indigo-500">
-                            <span id="user-name" class="text-sm font-bold text-white hidden md:block">Student</span>
-                            <button onclick="signOut()" class="text-xs text-slate-400 hover:text-white transition-colors" title="Sign Out">
-                                <i class="ph-bold ph-sign-out text-lg"></i>
+                        <div id="user-profile" class="hidden items-center gap-2 shrink-0">
+                            <img id="user-avatar" src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="Profile" class="h-7 w-7 xl:h-8 xl:w-8 rounded-full border border-indigo-500 shrink-0">
+                            <span id="user-name" class="text-xs xl:text-sm font-bold text-white whitespace-nowrap max-w-[132px] xl:max-w-[180px] truncate">Student</span>
+                            <button onclick="signOut()" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-white/5 transition-colors shrink-0" title="Sign Out" aria-label="Sign Out">
+                                <i class="ph-bold ph-sign-out text-base xl:text-lg"></i>
                             </button>
                         </div>
                     </div>
+
                 </div>
 
                 <!-- Mobile Hamburger Button -->

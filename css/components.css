@@ -117,14 +117,16 @@
 #streak-badge {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
+    gap: 5px;
     background: rgba(251, 191, 36, 0.08);
     border: 1px solid rgba(251, 191, 36, 0.25);
     border-radius: 99px;
-    padding: 4px 14px;
+    padding: 4px 10px;
     font-size: 12px;
     font-weight: 700;
     color: #fbbf24;
+    white-space: nowrap;
+    flex-shrink: 0;
     cursor: pointer;
     transition: all 0.22s ease;
 }
