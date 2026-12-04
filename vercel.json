@@ -99,6 +99,10 @@
       "dest": "/pages/planner.html"
     },
     {
+      "src": "/dsa-academy",
+      "dest": "/pages/dsa-academy.html"
+    },
+    {
       "src": "/dsa",
       "dest": "/pages/dsa/visual-dsa.html"
     },

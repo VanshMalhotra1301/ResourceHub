@@ -3094,6 +3094,8 @@
                 target = { title: "Study Planner & Exam Tracker", url: "/planner", subtitle: "Exams, Study Plans & Daily Goals" };
             } else if (lower.includes('tool') || lower.includes('calculator') || lower.includes('pomodoro') || lower.includes('cgpa')) {
                 target = { title: "Academic Study Tools", url: "/tools", subtitle: "Pomodoro, CGPA, Countdown" };
+            } else if (lower.includes('academy') || lower.includes('learning path') || lower.includes('dsa roadmap')) {
+                target = { title: "DSA Academy / Learning Path", url: "/dsa-academy", subtitle: "36 Lessons & 5 Curated Tracks" };
             } else if (lower.includes('dsa') || lower.includes('sorting')) {
                 target = { title: "Visual DSA Lab", url: "/dsa", subtitle: "20+ Interactive Visualizers" };
             } else if (lower.includes('os') || lower.includes('operating system') || lower.includes('scheduling')) {

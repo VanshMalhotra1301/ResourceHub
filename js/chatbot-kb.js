@@ -54,6 +54,11 @@
       "description": "Personal database-backed exam countdowns, subject-wise study plans, daily task checklists, calendar views, and reminders."
     },
     {
+      "path": "/dsa-academy",
+      "name": "DSA Academy / DSA Learning Path",
+      "description": "Beginner-to-advanced DSA roadmap across 36 concept lessons, 5 curated interview tracks, progressive hints, and 190 verified practice problems."
+    },
+    {
       "path": "/dsa",
       "name": "Visual DSA Lab",
       "description": "Interactive visualizer for 20+ algorithms including Sorting, Searching, Graphs, Greedy, and Dynamic Programming."

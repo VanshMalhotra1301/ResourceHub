@@ -9,6 +9,7 @@ const telemetryController = require('../controllers/telemetryController');
 const resourceController = require('../controllers/resourceController');
 const chatController = require('../controllers/chatController');
 const plannerController = require('../controllers/plannerController');
+const dsaController = require('../controllers/dsaController');
 
 const router = express.Router();
 
@@ -78,5 +79,14 @@ router.get('/planner/reminders', requireAuth, plannerController.listReminders);
 router.post('/planner/reminders', requireAuth, plannerController.createReminder);
 router.patch('/planner/reminders/:id', requireAuth, plannerController.updateReminder);
 router.delete('/planner/reminders/:id', requireAuth, plannerController.deleteReminder);
+
+// Skills Seekers DSA Academy (Curriculum Read + Strictly User-Isolated Progress Persistence)
+router.get('/dsa/overview', optionalAuth, dsaController.getOverview);
+router.get('/dsa/topics/:slug', optionalAuth, dsaController.getTopicDetail);
+router.get('/dsa/problems/:slug', optionalAuth, dsaController.getProblemDetail);
+router.get('/dsa/recommendations', requireAuth, dsaController.getRecommendations);
+router.put('/dsa/topics/:slug/progress', requireAuth, dsaController.updateTopicProgress);
+router.put('/dsa/problems/:slug/progress', requireAuth, dsaController.updateProblemProgress);
+router.put('/dsa/preferences', requireAuth, dsaController.updatePreferences);
 
 module.exports = router;

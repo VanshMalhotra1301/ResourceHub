@@ -330,12 +330,13 @@ body::after {
 /* Nav Active Link Indicator */
 .nav-link {
     position: relative;
-    padding: 8px 16px;
+    padding: 8px 12px;
     border-radius: 9999px;
-    font-size: 13.5px;
+    font-size: 13px;
     font-weight: 500;
     color: #94a3b8;
     text-decoration: none;
+    white-space: nowrap;
     transition: all 0.22s ease;
     letter-spacing: -0.005em;
 }

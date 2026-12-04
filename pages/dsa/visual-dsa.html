@@ -227,8 +227,14 @@
             </div>
             <span class="font-display font-bold text-white text-lg tracking-tight">Visual DSA Lab</span>
         </div>
-        <div class="ml-auto text-xs text-slate-500 font-mono hidden sm:flex items-center gap-2">
-            <i class="ph-fill ph-books text-cyan-400"></i> DAA · Bennett
+        <div class="ml-auto flex items-center gap-3">
+            <a href="/dsa-academy"
+                class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-bold hover:bg-amber-500/25 transition-colors">
+                <i class="ph-fill ph-graduation-cap"></i> DSA Academy
+            </a>
+            <div class="text-xs text-slate-500 font-mono hidden sm:flex items-center gap-2">
+                <i class="ph-fill ph-books text-cyan-400"></i> DAA · Bennett
+            </div>
         </div>
     </header>
 
@@ -545,6 +551,90 @@
                     <div class="flex gap-2">
                         <span class="complexity-badge">O(N³)</span>
                         <span class="complexity-badge">O(N²)</span>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+
+        <!-- MODULE 5: INTERACTIVE PATTERNS & DATA STRUCTURES -->
+        <div class="mb-16">
+            <div class="flex items-center gap-3 mb-8">
+                <div
+                    class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
+                    <i class="ph-bold ph-number-circle-five text-xl"></i>
+                </div>
+                <div>
+                    <h2 class="font-display text-2xl font-bold text-white">Core Structures &amp; Patterns</h2>
+                    <p class="text-slate-500 text-sm">Interactive visualizers integrated with Skills Seekers DSA Academy lessons.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+
+                <a href="dsa-sliding-window.html" class="algo-card cyan">
+                    <div class="icon-box"><i class="ph-fill ph-arrows-horizontal"></i></div>
+                    <div class="nav-link-arr"><i class="ph-bold ph-arrow-right"></i></div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Sliding Window</h3>
+                    <p class="text-slate-400 text-sm mb-4 leading-relaxed flex-1">Trace L/R window expansion, contraction, and running sum updates.</p>
+                    <div class="flex gap-2">
+                        <span class="complexity-badge">O(N)</span>
+                        <span class="complexity-badge">O(1)</span>
+                    </div>
+                </a>
+
+                <a href="dsa-linked-list.html" class="algo-card green">
+                    <div class="icon-box"><i class="ph-fill ph-link"></i></div>
+                    <div class="nav-link-arr"><i class="ph-bold ph-arrow-right"></i></div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Linked List Pointers</h3>
+                    <p class="text-slate-400 text-sm mb-4 leading-relaxed flex-1">Step through prev, curr, and nxt pointer rewiring during in-place reversal.</p>
+                    <div class="flex gap-2">
+                        <span class="complexity-badge">O(N)</span>
+                        <span class="complexity-badge">O(1)</span>
+                    </div>
+                </a>
+
+                <a href="dsa-stack-queue.html" class="algo-card purple">
+                    <div class="icon-box"><i class="ph-fill ph-stack"></i></div>
+                    <div class="nav-link-arr"><i class="ph-bold ph-arrow-right"></i></div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Monotonic Stack</h3>
+                    <p class="text-slate-400 text-sm mb-4 leading-relaxed flex-1">Watch decreasing stacks resolve Next Greater / Daily Temperatures waits.</p>
+                    <div class="flex gap-2">
+                        <span class="complexity-badge">O(N)</span>
+                        <span class="complexity-badge">O(N)</span>
+                    </div>
+                </a>
+
+                <a href="dsa-tree-traversals.html" class="algo-card pink">
+                    <div class="icon-box"><i class="ph-fill ph-tree-structure"></i></div>
+                    <div class="nav-link-arr"><i class="ph-bold ph-arrow-right"></i></div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Tree Traversals &amp; BST</h3>
+                    <p class="text-slate-400 text-sm mb-4 leading-relaxed flex-1">Compare Inorder, Preorder, Postorder DFS, and Level-Order BFS Queue.</p>
+                    <div class="flex gap-2">
+                        <span class="complexity-badge">O(N)</span>
+                        <span class="complexity-badge">O(H)</span>
+                    </div>
+                </a>
+
+                <a href="dsa-heap.html" class="algo-card purple">
+                    <div class="icon-box"><i class="ph-fill ph-triangle"></i></div>
+                    <div class="nav-link-arr"><i class="ph-bold ph-arrow-right"></i></div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Binary Heap</h3>
+                    <p class="text-slate-400 text-sm mb-4 leading-relaxed flex-1">Watch array-backed Min-Heap insertions bubble up maintaining parent invariants.</p>
+                    <div class="flex gap-2">
+                        <span class="complexity-badge">O(log N)</span>
+                        <span class="complexity-badge">O(N)</span>
+                    </div>
+                </a>
+
+                <a href="dsa-recursion-backtracking.html" class="algo-card cyan">
+                    <div class="icon-box"><i class="ph-fill ph-git-branch"></i></div>
+                    <div class="nav-link-arr"><i class="ph-bold ph-arrow-right"></i></div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Recursion &amp; Backtracking</h3>
+                    <p class="text-slate-400 text-sm mb-4 leading-relaxed flex-1">Observe call stack depth and Choose/Explore/Unchoose subsets construction.</p>
+                    <div class="flex gap-2">
+                        <span class="complexity-badge">O(N·2^N)</span>
+                        <span class="complexity-badge">O(N)</span>
                     </div>
                 </a>
 

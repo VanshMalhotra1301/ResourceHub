@@ -1,0 +1,144 @@
+/* =========================================================
+   BU Resource Hub - Skills Seekers DSA Academy Stylesheet
+   ========================================================= */
+
+.academy-shell {
+    position: relative;
+}
+
+.academy-glass {
+    background: linear-gradient(155deg, rgba(16, 16, 26, 0.88), rgba(8, 8, 14, 0.94));
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 1.5rem;
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 20px 56px rgba(0, 0, 0, 0.45), 0 0 0 0.5px rgba(255, 255, 255, 0.03) inset;
+}
+
+.academy-track-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.05rem;
+    border-radius: 0.9rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #94a3b8;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.academy-track-pill:hover {
+    color: #ffffff;
+    background: rgba(99, 102, 241, 0.12);
+    border-color: rgba(99, 102, 241, 0.35);
+}
+
+.academy-track-pill.active {
+    color: #ffffff;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.88), rgba(168, 85, 247, 0.85));
+    border-color: rgba(196, 181, 253, 0.45);
+    box-shadow: 0 8px 24px rgba(99, 102, 241, 0.28);
+}
+
+/* Connected Visual Roadmap */
+.roadmap-phase-card {
+    position: relative;
+    background: rgba(13, 13, 21, 0.86);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 1.35rem;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.roadmap-phase-card:hover {
+    border-color: rgba(99, 102, 241, 0.32);
+}
+
+.roadmap-connector {
+    width: 2px;
+    height: 22px;
+    margin: 0 auto;
+    background: linear-gradient(to bottom, rgba(99, 102, 241, 0.65), rgba(34, 211, 238, 0.25));
+}
+
+.topic-node-card {
+    background: rgba(20, 20, 32, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 1.1rem;
+    padding: 1rem 1.1rem;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.topic-node-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(34, 211, 238, 0.38);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+}
+
+.topic-node-card.completed {
+    border-color: rgba(52, 211, 153, 0.38);
+    background: linear-gradient(145deg, rgba(16, 48, 38, 0.45), rgba(15, 20, 26, 0.85));
+}
+
+/* Difficulty & Status Badges */
+.diff-badge-easy {
+    color: #34d399;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+.diff-badge-medium {
+    color: #fbbf24;
+    background: rgba(245, 158, 11, 0.12);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+}
+.diff-badge-hard {
+    color: #fb7185;
+    background: rgba(244, 63, 94, 0.12);
+    border: 1px solid rgba(244, 63, 94, 0.3);
+}
+
+/* Heatmap Grid (84 days = 12 weeks) */
+.heatmap-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 4px;
+}
+.heatmap-col {
+    display: grid;
+    grid-template-rows: repeat(7, 13px);
+    gap: 4px;
+}
+.heatmap-cell {
+    width: 100%;
+    height: 13px;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.heatmap-cell.l1 { background: rgba(16, 185, 129, 0.28); border-color: rgba(16, 185, 129, 0.35); }
+.heatmap-cell.l2 { background: rgba(16, 185, 129, 0.5); border-color: rgba(16, 185, 129, 0.55); }
+.heatmap-cell.l3 { background: rgba(16, 185, 129, 0.72); border-color: rgba(52, 211, 153, 0.7); }
+.heatmap-cell.l4 { background: #34d399; border-color: #6ee7b7; }
+
+/* Topic Completion Celebration */
+@keyframes academyCelebrate {
+    0% { transform: scale(0.96); box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.45); }
+    50% { transform: scale(1.01); box-shadow: 0 0 0 10px rgba(52, 211, 153, 0); }
+    100% { transform: scale(1); }
+}
+
+.topic-completed-flash {
+    animation: academyCelebrate 0.65s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .academy-track-pill,
+    .topic-node-card,
+    .topic-completed-flash {
+        transition: none !important;
+        animation: none !important;
+        transform: none !important;
+    }
+}

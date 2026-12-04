@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binary Tree & BST Traversals Visualizer | Visual DSA Lab</title>
+    <meta name="description" content="Interactive Binary Tree DFS (Inorder, Preorder, Postorder) and Level-Order BFS Queue visualizer." />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-[#070710] text-slate-200 min-h-screen antialiased pb-20">
+    <header class="sticky top-0 z-50 bg-[#070710]/90 backdrop-blur-xl border-b border-white/10 px-6 h-16 flex items-center gap-4">
+        <a href="visual-dsa.html" class="flex items-center gap-1.5 text-slate-400 hover:text-white text-xs font-semibold">
+            <i class="ph-bold ph-arrow-left"></i> All Algorithms
+        </a>
+        <span class="h-5 w-px bg-white/10"></span>
+        <span class="font-semibold text-white text-sm sm:text-base">Tree Traversals &amp; BST</span>
+        <a href="/dsa-academy" class="ml-auto px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-bold hover:bg-amber-500/25">
+            DSA Academy →
+        </a>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-6">
+        <div>
+            <h1 class="text-3xl font-bold text-white tracking-tight">Binary Tree DFS &amp; BFS Traversals</h1>
+            <p class="text-slate-400 text-sm mt-2">Switch between Preorder, Inorder (yielding sorted BST order), Postorder bottom-up processing, and Level-Order BFS Queue traversal.</p>
+        </div>
+
+        <div class="rounded-2xl border border-white/10 bg-slate-900/60 p-4 flex flex-wrap items-center gap-2">
+            <span class="text-xs font-bold text-slate-400 uppercase tracking-wider mr-2">Traversal Order:</span>
+            <button data-mode="inorder" class="mode-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-cyan-500/20 border border-cyan-500/40 text-cyan-200 cursor-pointer">Inorder (L-N-R)</button>
+            <button data-mode="preorder" class="mode-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white/5 border border-white/10 text-slate-300 cursor-pointer">Preorder (N-L-R)</button>
+            <button data-mode="postorder" class="mode-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white/5 border border-white/10 text-slate-300 cursor-pointer">Postorder (L-R-N)</button>
+            <button data-mode="bfs" class="mode-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white/5 border border-white/10 text-slate-300 cursor-pointer">Level-Order (BFS)</button>
+        </div>
+
+        <div id="sim-root"></div>
+    </main>
+
+    <script src="/js/dsa-lab-engine.js"></script>
+    <script>
+        const simRoot = document.getElementById('sim-root');
+        const player = new window.DSALabEngine.SimulationPlayer(simRoot, {
+            title: 'Binary Search Tree Traversal (Inorder)',
+            frames: window.DSALabEngine.buildTreeTraversalFrames('inorder')
+        });
+        document.querySelectorAll('.mode-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.mode-btn').forEach(b => {
+                    b.className = 'mode-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white/5 border border-white/10 text-slate-300 cursor-pointer';
+                });
+                btn.className = 'mode-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-cyan-500/20 border border-cyan-500/40 text-cyan-200 cursor-pointer';
+                const mode = btn.getAttribute('data-mode');
+                player.title = `Tree Traversal (${mode.toUpperCase()})`;
+                player.setFrames(window.DSALabEngine.buildTreeTraversalFrames(mode));
+            });
+        });
+    </script>
+</body>
+</html>
