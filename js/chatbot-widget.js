@@ -608,23 +608,20 @@
             card.className = 'chatbot-resource-card';
             card.href = link.url || '#';
 
-            const urlStr = link.url || '';
-            const isDriveUrl = urlStr.includes('drive.google.com/file/d/');
-            const isLocalPdfUrl = urlStr.startsWith('/papers/') && urlStr.toLowerCase().endsWith('.pdf');
-            const isPdfPreview = link.type === 'pyq' || isLocalPdfUrl || isDriveUrl;
-            const previewRef = link.paperId || urlStr;
+            const isDriveUrl = link.url && link.url.includes('drive.google.com/file/d/');
+            let driveFileId = null;
+            if (isDriveUrl) {
+                const match = link.url.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
+                if (match) driveFileId = match[1];
+            }
 
-            if (isPdfPreview && previewRef && (typeof window.openPyqPreview === 'function' || typeof window.openDriveModal === 'function')) {
+            if (isDriveUrl && driveFileId && typeof window.openDriveModal === 'function') {
                 card.target = '_self';
                 card.addEventListener('click', (e) => {
                     e.preventDefault();
-                    if (typeof window.openPyqPreview === 'function') {
-                        window.openPyqPreview(previewRef, link.title);
-                    } else {
-                        window.openDriveModal(previewRef, link.title);
-                    }
+                    window.openDriveModal(driveFileId, link.title);
                 });
-            } else if (urlStr.startsWith('/')) {
+            } else if (link.url.startsWith('/')) {
                 card.target = '_self';
             } else {
                 card.target = '_blank';
@@ -633,7 +630,7 @@
 
             let iconClass = 'nav';
             let iconName = 'ph-arrow-right';
-            if (link.type === 'pyq' || isLocalPdfUrl || isDriveUrl) {
+            if (link.type === 'pyq' || isDriveUrl) {
                 iconClass = 'pdf';
                 iconName = 'ph-file-pdf';
             } else if (link.type === 'course') {
@@ -660,14 +657,14 @@
 
             const subtitle = document.createElement('span');
             subtitle.className = 'card-subtitle';
-            subtitle.textContent = link.subtitle || (isPdfPreview ? 'Instant Preview • PDF' :
-                                   urlStr.startsWith('/') ? 'BU Resource Hub' : 'Skills Seekers');
+            subtitle.textContent = link.subtitle || (isDriveUrl ? 'Preview in Site • PDF' :
+                                   link.url.startsWith('/') ? 'BU Resource Hub' : 'Skills Seekers');
 
             contentDiv.appendChild(title);
             contentDiv.appendChild(subtitle);
 
             const arrow = document.createElement('i');
-            arrow.className = (isPdfPreview && (typeof window.openPyqPreview === 'function' || typeof window.openDriveModal === 'function'))
+            arrow.className = (isDriveUrl && typeof window.openDriveModal === 'function')
                 ? 'ph-bold ph-eye card-arrow'
                 : 'ph-bold ph-arrow-square-out card-arrow';
 

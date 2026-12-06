@@ -1,7 +1,5 @@
 const ChatbotKB = require('../../js/chatbot-kb');
-const pyqManifest = require('../data/pyqManifest');
 const { sanitizeString } = require('../utils/validators');
-const { NotFoundError } = require('../utils/errors');
 
 function parsePriceNum(priceStr) {
     if (!priceStr) return null;
@@ -15,27 +13,14 @@ function parseDiscountNum(discountStr) {
     return m ? parseInt(m[1], 10) : 0;
 }
 
-function normalizePyqItem(p) {
-    return {
-        ...p,
-        url: (p.status === 'ready' && p.localPath) ? p.localPath : (p.sourceUrl || p.url || '')
-    };
-}
-
-function getPyqs({ semester, subject, courseCode, type, year, q, sortBy = 'year', sortOrder = 'desc', page = 1, limit = 20, offset = 0 } = {}) {
-    const manifestPapers = pyqManifest.getAllPapers();
-    let items = (manifestPapers.length ? manifestPapers : (ChatbotKB.library || [])).map(normalizePyqItem);
+function getPyqs({ semester, subject, type, year, q, sortBy = 'year', sortOrder = 'desc', page = 1, limit = 20, offset = 0 } = {}) {
+    let items = [...(ChatbotKB.library || [])];
 
     if (semester) {
         const semNum = parseInt(semester, 10);
         if (semNum >= 1 && semNum <= 5) {
             items = items.filter(p => p.semester === semNum || (Array.isArray(p.semesters) && p.semesters.includes(semNum)));
         }
-    }
-
-    if (courseCode) {
-        const ccQ = sanitizeString(courseCode, 40).toLowerCase();
-        items = items.filter(p => (p.courseCode || '').toLowerCase().includes(ccQ));
     }
 
     if (subject) {
@@ -50,7 +35,6 @@ function getPyqs({ semester, subject, courseCode, type, year, q, sortBy = 'year'
         const typeQ = sanitizeString(type, 40).toLowerCase();
         items = items.filter(p =>
             (p.type || '').toLowerCase().includes(typeQ) ||
-            (p.examType || '').toLowerCase().includes(typeQ) ||
             (p.paperTitle || '').toLowerCase().includes(typeQ)
         );
     }
@@ -65,7 +49,6 @@ function getPyqs({ semester, subject, courseCode, type, year, q, sortBy = 'year'
         items = items.filter(p =>
             (p.title || '').toLowerCase().includes(searchQ) ||
             (p.subject || '').toLowerCase().includes(searchQ) ||
-            (p.courseCode || '').toLowerCase().includes(searchQ) ||
             (p.paperTitle || '').toLowerCase().includes(searchQ)
         );
     }
@@ -93,18 +76,6 @@ function getPyqs({ semester, subject, courseCode, type, year, q, sortBy = 'year'
             total,
             totalPages: Math.max(1, Math.ceil(total / limit))
         }
-    };
-}
-
-function getPyqById(idOrRef) {
-    const cleanRef = sanitizeString(idOrRef, 160);
-    const paper = pyqManifest.getPaperByRef(cleanRef);
-    if (!paper) {
-        throw new NotFoundError('PYQ paper not found in manifest.');
-    }
-    return {
-        success: true,
-        item: normalizePyqItem(paper)
     };
 }
 
@@ -207,7 +178,6 @@ function getSubjects({ semester } = {}) {
 
 module.exports = {
     getPyqs,
-    getPyqById,
     getCourses,
     getSubjects
 };

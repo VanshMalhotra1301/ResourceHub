@@ -377,39 +377,10 @@
     };
 
     // ===========================================
-    // 6. BOOKMARKS MANAGER (XSS-Safe + Manifest Normalization)
+    // 6. BOOKMARKS MANAGER (XSS-Safe + Export/Clear)
     // ===========================================
-    function resolveBookmarkTarget(urlOrRef) {
-        if (window.PyqManifest && typeof window.PyqManifest.resolve === 'function') {
-            const found = window.PyqManifest.resolve(urlOrRef);
-            if (found) return found;
-        }
-        return null;
-    }
-
-    function urlsMatchBookmark(bmUrl, targetRef) {
-        if (!bmUrl || !targetRef) return false;
-        if (bmUrl === targetRef) return true;
-        const r1 = resolveBookmarkTarget(bmUrl);
-        const r2 = resolveBookmarkTarget(targetRef);
-        return Boolean(r1 && r2 && r1.id === r2.id);
-    }
-
     window.loadBookmarks = function () {
-        const rawBms = JSON.parse(localStorage.getItem('bu_bookmarks') || '[]');
-        let migrated = false;
-        const bms = rawBms.map((bm) => {
-            const resolved = resolveBookmarkTarget(bm.paperId || bm.url);
-            if (resolved && resolved.localPath && bm.url !== resolved.localPath) {
-                migrated = true;
-                return { ...bm, paperId: resolved.id, url: resolved.localPath, sourceUrl: resolved.sourceUrl || bm.url };
-            }
-            return bm;
-        });
-        if (migrated) {
-            localStorage.setItem('bu_bookmarks', JSON.stringify(bms));
-        }
-
+        const bms = JSON.parse(localStorage.getItem('bu_bookmarks') || '[]');
         const list = document.getElementById('bookmarks-list');
         if (!list) return;
         if (!bms.length) {
@@ -431,26 +402,12 @@
             info.appendChild(labelSpan);
             info.appendChild(subSpan);
 
-            const resolved = resolveBookmarkTarget(bm.paperId || bm.url);
-            const openHref = resolved?.localPath || bm.url;
-
             const openLink = document.createElement('a');
-            openLink.href = openHref;
-            if (resolved) {
-                openLink.setAttribute('data-paper-id', resolved.id);
-                openLink.title = 'Instant PDF Preview';
-                openLink.addEventListener('click', (e) => {
-                    if (typeof window.openPyqPreview === 'function') {
-                        e.preventDefault();
-                        window.openPyqPreview(resolved.id, bm.label);
-                    }
-                });
-            } else {
-                openLink.target = '_blank';
-                openLink.rel = 'noopener';
-                openLink.title = 'Open';
-            }
-            openLink.textContent = resolved ? '👁' : '↗';
+            openLink.href = bm.url;
+            openLink.target = '_blank';
+            openLink.rel = 'noopener';
+            openLink.title = 'Open';
+            openLink.textContent = '↗';
 
             const delBtn = document.createElement('button');
             delBtn.className = 'bookmark-del';
@@ -465,24 +422,16 @@
         });
     };
 
-    window.saveBookmark = function (label, urlOrRef, subject) {
+    window.saveBookmark = function (label, url, subject) {
         const bms = JSON.parse(localStorage.getItem('bu_bookmarks') || '[]');
-        const resolved = resolveBookmarkTarget(urlOrRef);
-        const canonicalUrl = resolved?.localPath || urlOrRef;
-        const idx = bms.findIndex(b => urlsMatchBookmark(b.url, canonicalUrl) || (resolved && b.paperId === resolved.id));
-        if (idx !== -1) {
+        if (bms.find(b => b.url === url)) {
+            const idx = bms.findIndex(b => b.url === url);
             bms.splice(idx, 1);
             localStorage.setItem('bu_bookmarks', JSON.stringify(bms));
             window.loadBookmarks();
             return false;
         }
-        bms.unshift({
-            label,
-            url: canonicalUrl,
-            paperId: resolved?.id || '',
-            sourceUrl: resolved?.sourceUrl || '',
-            subject
-        });
+        bms.unshift({ label, url, subject });
         localStorage.setItem('bu_bookmarks', JSON.stringify(bms));
         window.loadBookmarks();
         return true;
@@ -531,22 +480,19 @@
     window.attachBookmarkButtons = function () {
         document.querySelectorAll('.subject-card').forEach(card => {
             const subject = card.querySelector('.subject-name')?.textContent?.trim() || 'Unknown';
-            card.querySelectorAll('.pyq-link, a[data-paper-id], a[href^="/papers/"], a[href*="drive.google.com"]').forEach(link => {
+            card.querySelectorAll('.pyq-link, a[href*="drive.google.com"]').forEach(link => {
                 if (link.querySelector('.bm-btn')) return;
                 const label = link.querySelector('span')?.textContent?.trim() || 'Resource';
-                const ref = link.getAttribute('data-paper-id') || link.getAttribute('href') || link.href;
                 const btn = document.createElement('button');
                 btn.className = 'bm-btn';
                 btn.title = 'Bookmark this resource';
                 btn.innerHTML = '<i class="ph-bold ph-bookmark-simple"></i>';
                 const bms = JSON.parse(localStorage.getItem('bu_bookmarks') || '[]');
-                if (bms.find(b => urlsMatchBookmark(b.url, ref) || (b.paperId && b.paperId === ref))) {
-                    btn.classList.add('saved');
-                }
+                if (bms.find(b => b.url === link.href)) btn.classList.add('saved');
                 btn.onclick = (e) => {
                     e.preventDefault();
                     e.stopPropagation();
-                    const isSaved = window.saveBookmark(label, ref, subject);
+                    const isSaved = window.saveBookmark(label, link.href, subject);
                     btn.classList.toggle('saved', isSaved);
                 };
                 link.appendChild(btn);

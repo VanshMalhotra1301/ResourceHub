@@ -50,7 +50,6 @@ router.get('/activity', requireAuth, telemetryController.getActivity);
 
 // Academic Resources (Paginated, Filtered, Sorted Read APIs)
 router.get('/resources/pyqs', resourceController.listPyqs);
-router.get('/resources/pyqs/:id', resourceController.getPyqById);
 router.get('/resources/courses', resourceController.listCourses);
 router.get('/resources/subjects', resourceController.listSubjects);
 
