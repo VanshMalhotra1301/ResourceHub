@@ -1801,7 +1801,7 @@
                         type: 'course'
                     }));
                     subj.papers.slice(0, 2).forEach(p => {
-                        links.push({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Drive PDF`, url: p.url, type: 'pyq' });
+                        links.push({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Instant PDF`, url: p.url, paperId: p.id, type: 'pyq' });
                     });
 
                     return {
@@ -1823,8 +1823,9 @@
                 if (check.teachesViaBio) {
                     const links = subj.papers.slice(0, 3).map(p => ({
                         title: p.title,
-                        subtitle: `Sem ${p.semester} • ${p.paperTitle} • Drive PDF`,
+                        subtitle: `Sem ${p.semester} • ${p.paperTitle} • Instant PDF`,
                         url: p.url,
+                        paperId: p.id,
                         type: 'pyq'
                     }));
                     const liveLinks = ed.courses.filter(c => c.isMentorship).slice(0, 1).map(c => ({
@@ -1888,7 +1889,7 @@
                     : '';
 
                 subj.papers.slice(0, 2).forEach(p => {
-                    links.push({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Drive PDF`, url: p.url, type: 'pyq' });
+                    links.push({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Instant PDF`, url: p.url, paperId: p.id, type: 'pyq' });
                 });
 
                 const followUpQ = ed.taughtSubjects.length > 0
@@ -2019,7 +2020,7 @@
                     return {
                         text: `Yes! **${frame.subject}** is covered under **Semester ${frame.semester}**${crossNote}. We have **${sNode.papers.length} verified PYQs**${sNode.namedEducators.length ? ` and a course taught by **${formatListNatural(sNode.namedEducators)}**` : ''}.\n\nWant me to show the papers or course details?`,
                         links: [
-                            ...sNode.papers.slice(0, 3).map(p => ({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Drive PDF`, url: p.url, type: 'pyq' })),
+                            ...sNode.papers.slice(0, 3).map(p => ({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Instant PDF`, url: p.url, paperId: p.id, type: 'pyq' })),
                             { title: `Semester 0${frame.semester} Page`, subtitle: "View semester syllabus", url: `/sem${frame.semester}`, type: "nav" }
                         ],
                         suggestedPrompts: [`Show ${frame.subject} PYQs`, `Who teaches ${frame.subject}?`, `Semester ${frame.semester} subjects`],
@@ -2480,7 +2481,7 @@
                         type: 'course'
                     }));
                     sNode.papers.slice(0, 2).forEach(p => {
-                        links.push({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Drive PDF`, url: p.url, type: 'pyq' });
+                        links.push({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Instant PDF`, url: p.url, paperId: p.id, type: 'pyq' });
                     });
 
                     const singleEd = namedEds.length === 1 ? this.graph.getEducator(namedEds[0]) : null;
@@ -2516,7 +2517,7 @@
                         type: 'course'
                     }));
                     sNode.papers.slice(0, 3).forEach(p => {
-                        links.push({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Drive PDF`, url: p.url, type: 'pyq' });
+                        links.push({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Instant PDF`, url: p.url, paperId: p.id, type: 'pyq' });
                     });
 
                     return {
@@ -2539,7 +2540,7 @@
                     return {
                         text: `There isn't a standalone video crash course for **${sNode.name}** in the catalog yet, though **${specStr}** lists it among his core specialties and teaches it via **1-on-1 Live Coding Mentorship**.\n\n` +
                               `${sNode.papers.length > 0 ? `On the bright side, we have **${sNode.papers.length} verified ${sNode.name} PYQs** ready below!` : ''}`,
-                        links: sNode.papers.slice(0, 3).map(p => ({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Drive PDF`, url: p.url, type: 'pyq' })),
+                        links: sNode.papers.slice(0, 3).map(p => ({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Instant PDF`, url: p.url, paperId: p.id, type: 'pyq' })),
                         suggestedPrompts: [`Show ${sNode.name} PYQs`, `Courses by ${bioSpecialists[0]}`, "1-on-1 Live Mentorship"],
                         confidence: 0.94,
                         intent: 'TEAM_INFO'
@@ -2550,7 +2551,7 @@
                 return {
                     text: `We don't have an instructor or crash course listed for **${frame.subject}** right now on Skills Seekers${sNode?.papers?.length ? ` — though we do have **${sNode.papers.length} verified ${frame.subject} PYQ${sNode.papers.length > 1 ? 's' : ''}** ready to study from!` : ' (both its course and PYQs are not available yet).'}` +
                           `\n\nWould you like me to check another subject or show all Skills Seekers educators?`,
-                    links: (sNode?.papers || []).slice(0, 3).map(p => ({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Drive PDF`, url: p.url, type: 'pyq' })),
+                    links: (sNode?.papers || []).slice(0, 3).map(p => ({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Instant PDF`, url: p.url, paperId: p.id, type: 'pyq' })),
                     suggestedPrompts: ["Browse all educators", `Show ${frame.subject} PYQs`, "Which subjects have courses?"],
                     confidence: 0.93,
                     intent: 'TEAM_INFO'
@@ -2732,7 +2733,7 @@
                     text: `We don't currently have a dedicated crash course card for **${frame.subject}** in the catalog.${specialistNote}` +
                           `${sNode?.papers?.length ? `\n\nWe do have **${sNode.papers.length} verified ${frame.subject} PYQ${sNode.papers.length > 1 ? 's' : ''}** free to view — would you like those instead?` : ''}`,
                     links: [
-                        ...(sNode?.papers?.slice(0, 3).map(p => ({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Drive PDF`, url: p.url, type: 'pyq' })) || []),
+                        ...(sNode?.papers?.slice(0, 3).map(p => ({ title: p.title, subtitle: `Sem ${p.semester} • ${p.paperTitle} • Instant PDF`, url: p.url, paperId: p.id, type: 'pyq' })) || []),
                         { title: "Browse All Courses", subtitle: `${(this.kb.courses || []).length} Courses in Catalog`, url: "/courses", type: "course" }
                     ],
                     suggestedPrompts: [`Show ${frame.subject} PYQs`, "1-on-1 Live Mentorship", "Browse all courses"],
@@ -2808,7 +2809,7 @@
                 return {
                     text: `📚 Here's the complete breakdown of all **${totalLibCount} Verified PYQs** across Semesters 1–5:\n\n` +
                           semLines.join('\n') + `\n\n` +
-                          `Just tell me which subject you're preparing for (like *"DBMS PYQ"* or *"DAA Endsem 2022"*) and I'll pull the direct Drive PDFs!`,
+                          `Just tell me which subject you're preparing for (like *"DBMS PYQ"* or *"DAA Endsem 2022"*) and I'll pull the instant PDFs!`,
                     links: [
                         { title: "Universal PYQ Library", subtitle: `Browse all ${totalLibCount} verified PDFs`, url: "/library", type: "nav" },
                         { title: "Semester 1 Papers", subtitle: "Calculus, ECE, Physics, Python, DD", url: "/sem1", type: "nav" },
@@ -2921,8 +2922,9 @@
 
             const links = displayPapers.map(p => ({
                 title: p.title || `${p.subject} — ${p.paperTitle || `${p.type} ${p.year}`}`,
-                subtitle: `Sem ${p.semester} • ${p.paperTitle || `${p.type} ${p.year}`} • Drive PDF`,
+                subtitle: `Sem ${p.semester} • ${p.paperTitle || `${p.type} ${p.year}`} • Instant PDF`,
                 url: p.url,
+                paperId: p.id,
                 type: 'pyq'
             }));
 
@@ -3028,8 +3030,9 @@
             allPapers.slice(0, 6).forEach(p => {
                 links.push({
                     title: p.title || `${subject} — ${p.paperTitle || `${p.type} ${p.year}`}`,
-                    subtitle: `Sem ${p.semester} • ${p.paperTitle || `${p.type} ${p.year}`} • Drive PDF`,
+                    subtitle: `Sem ${p.semester} • ${p.paperTitle || `${p.type} ${p.year}`} • Instant PDF`,
                     url: p.url,
+                    paperId: p.id,
                     type: 'pyq'
                 });
             });
@@ -3169,7 +3172,7 @@
             ];
 
             if (lower.includes('pyq') || lower.includes('paper') || lower.includes('exam')) {
-                hint = "💡 Tip: Mention any subject name or semester (for example, *\"DBMS PYQ\"* or *\"Sem 2 Java papers\"*) and I'll pull the Drive PDFs.\n\n";
+                hint = "💡 Tip: Mention any subject name or semester (for example, *\"DBMS PYQ\"* or *\"Sem 2 Java papers\"*) and I'll pull the instant PDFs.\n\n";
                 suggestedPrompts = ["All subject PYQs list", "DBMS PYQ", "Show Semester 1 PYQs", "Contribute a question paper"];
             } else if (lower.includes('course') || lower.includes('learn') || lower.includes('study') || lower.includes('video')) {
                 hint = `💡 Skills Seekers offers ${totalCourses} crash courses & bundles. Try asking about a subject, educator, or budget (like *"Courses under ₹500"* or *"Who teaches OS?"*).\n\n`;

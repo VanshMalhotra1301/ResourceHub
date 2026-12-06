@@ -26,11 +26,23 @@ app.use(malformedJsonHandler);
 app.use('/api', apiRoutes);
 app.use('/', pageRoutes);
 
-// 4. Static Assets (Vercel / Local Parity)
+// 4. Static Assets (Vercel / Local Parity with Range Requests & Module MIME Types)
 app.use(express.static(config.rootDir, {
     index: false,
     dotfiles: 'deny',
-    maxAge: '1d'
+    maxAge: '1d',
+    acceptRanges: true,
+    setHeaders: (res, filePath) => {
+        if (filePath.endsWith('.pdf')) {
+            res.setHeader('Content-Type', 'application/pdf');
+            res.setHeader('Content-Disposition', 'inline');
+            res.setHeader('Accept-Ranges', 'bytes');
+            res.setHeader('Cache-Control', 'public, max-age=86400, stale-while-revalidate=86400');
+        } else if (filePath.endsWith('.mjs')) {
+            res.setHeader('Content-Type', 'application/javascript; charset=utf-8');
+            res.setHeader('Cache-Control', 'public, max-age=604800');
+        }
+    }
 }));
 
 // 5. Centralized 404 & Error Handling

@@ -7,6 +7,7 @@ function listPyqs(req, res, next) {
         const result = resourceService.getPyqs({
             semester: req.query?.semester,
             subject: req.query?.subject,
+            courseCode: req.query?.courseCode,
             type: req.query?.type,
             year: req.query?.year,
             q: req.query?.q,
@@ -16,6 +17,16 @@ function listPyqs(req, res, next) {
             limit,
             offset
         });
+        res.setHeader('Cache-Control', 'public, max-age=300');
+        return res.json(result);
+    } catch (err) {
+        return next(err);
+    }
+}
+
+function getPyqById(req, res, next) {
+    try {
+        const result = resourceService.getPyqById(req.params.id);
         res.setHeader('Cache-Control', 'public, max-age=300');
         return res.json(result);
     } catch (err) {
@@ -59,6 +70,7 @@ function listSubjects(req, res, next) {
 
 module.exports = {
     listPyqs,
+    getPyqById,
     listCourses,
     listSubjects
 };

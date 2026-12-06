@@ -1,0 +1,1091 @@
+{
+  "backedUpAt": "2026-12-06T10:22:51.427Z",
+  "source": "js/chatbot-kb.js#library",
+  "totalPapers": 77,
+  "papers": [
+    {
+      "subject": "Computational Thinking",
+      "displaySubject": "Computational Thinking",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Computational Thinking — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1Cbq7R0_-KIqCVwqC4ZqorlfBo80XLct8/view?usp=sharing",
+      "driveId": "1Cbq7R0_-KIqCVwqC4ZqorlfBo80XLct8"
+    },
+    {
+      "subject": "Computational Thinking",
+      "displaySubject": "Computational Thinking",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Midsem",
+      "year": "2024",
+      "title": "Computational Thinking — Midsem 2024",
+      "paperTitle": "Midsem 2024",
+      "url": "https://drive.google.com/file/d/1Pke5DVHy7qIniFMi55JAy6AmK8eWEU4E/view?usp=drive_link",
+      "driveId": "1Pke5DVHy7qIniFMi55JAy6AmK8eWEU4E"
+    },
+    {
+      "subject": "Computational Thinking",
+      "displaySubject": "Computational Thinking",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Computational Thinking — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1HuFUwJ8cvv1Kp_VnCw-ikW01U8XKj0GE/view?usp=sharing",
+      "driveId": "1HuFUwJ8cvv1Kp_VnCw-ikW01U8XKj0GE"
+    },
+    {
+      "subject": "Digital Design",
+      "displaySubject": "Digital Design",
+      "semester": 1,
+      "semesters": [
+        1,
+        2
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Digital Design — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1DKzexsBewTV76jxaXU37a9OuSk8idAAz/view?usp=sharing",
+      "driveId": "1DKzexsBewTV76jxaXU37a9OuSk8idAAz"
+    },
+    {
+      "subject": "Digital Design",
+      "displaySubject": "Digital Design",
+      "semester": 1,
+      "semesters": [
+        1,
+        2
+      ],
+      "type": "Midsem",
+      "year": "2025",
+      "title": "Digital Design — Midsem 2025",
+      "paperTitle": "Midsem 2025",
+      "url": "https://drive.google.com/file/d/1vjMd4MCW-zTtIYiHhhWVeyhMEd6Yvj-T/view?usp=sharing",
+      "driveId": "1vjMd4MCW-zTtIYiHhhWVeyhMEd6Yvj-T"
+    },
+    {
+      "subject": "Digital Design",
+      "displaySubject": "Digital Design",
+      "semester": 1,
+      "semesters": [
+        1,
+        2
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Digital Design — End term 2026",
+      "paperTitle": "End term 2026",
+      "url": "https://drive.google.com/file/d/1n6-tERlti9IYtHL4dswtZOv9tGGFg2D4/view?usp=sharing",
+      "driveId": "1n6-tERlti9IYtHL4dswtZOv9tGGFg2D4"
+    },
+    {
+      "subject": "Electronics",
+      "displaySubject": "Electronics",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Electronics — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1CM6ttww-zcjEqPNeqMOOFF3Bj7V7XYDt/view?usp=drivesdk",
+      "driveId": "1CM6ttww-zcjEqPNeqMOOFF3Bj7V7XYDt"
+    },
+    {
+      "subject": "Electronics",
+      "displaySubject": "Electronics",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Midsem",
+      "year": "2024",
+      "title": "Electronics — Midsem 2024",
+      "paperTitle": "Midsem 2024",
+      "url": "https://drive.google.com/file/d/1Ml3dKyHPQBlWB3jP4qx6EGES0qBx-IyF/view?usp=drivesdk",
+      "driveId": "1Ml3dKyHPQBlWB3jP4qx6EGES0qBx-IyF"
+    },
+    {
+      "subject": "Engineering Calculus",
+      "displaySubject": "Engineering Calculus",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Engineering Calculus — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1DzjJG5-6xhz7j9cLQQnK8rUSUXU1N_7q/view?usp=drivesdk",
+      "driveId": "1DzjJG5-6xhz7j9cLQQnK8rUSUXU1N_7q"
+    },
+    {
+      "subject": "Engineering Calculus",
+      "displaySubject": "Engineering Calculus",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Midsem",
+      "year": "2024",
+      "title": "Engineering Calculus — Midsem 2024",
+      "paperTitle": "Midsem 2024",
+      "url": "https://drive.google.com/file/d/1G7kTYB2ltfbacOX7oZ2SONjCZHeRx8Ic/view?usp=drivesdk",
+      "driveId": "1G7kTYB2ltfbacOX7oZ2SONjCZHeRx8Ic"
+    },
+    {
+      "subject": "Engineering Calculus",
+      "displaySubject": "Engineering Calculus",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Engineering Calculus — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1Xe82-7_5BJOEz4NdQSGBqHQJJVtHjCxp/view?usp=sharing",
+      "driveId": "1Xe82-7_5BJOEz4NdQSGBqHQJJVtHjCxp"
+    },
+    {
+      "subject": "Mechanics & Electromagnetism",
+      "displaySubject": "Mechanics & Electromagnetism",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Mechanics & Electromagnetism — Endsem 2024 (Odd Sem)",
+      "paperTitle": "Endsem 2024 (Odd Sem)",
+      "url": "https://drive.google.com/file/d/1buhBRDH5djgNx3tQII4sqC9I4GnopLUq/view?usp=drivesdk",
+      "driveId": "1buhBRDH5djgNx3tQII4sqC9I4GnopLUq"
+    },
+    {
+      "subject": "Mechanics & Electromagnetism",
+      "displaySubject": "Mechanics & Electromagnetism",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Midsem",
+      "year": "2024",
+      "title": "Mechanics & Electromagnetism — Midsem 2024 (Odd Sem)",
+      "paperTitle": "Midsem 2024 (Odd Sem)",
+      "url": "https://drive.google.com/file/d/1MgC1o9PMD7c1GwXKlLSHMdzEWkgmALrg/view?usp=sharing",
+      "driveId": "1MgC1o9PMD7c1GwXKlLSHMdzEWkgmALrg"
+    },
+    {
+      "subject": "Mechanics & Electromagnetism",
+      "displaySubject": "Mechanics & Electromagnetism",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Mechanics & Electromagnetism — End Sem 2025 (Even Sem)",
+      "paperTitle": "End Sem 2025 (Even Sem)",
+      "url": "https://drive.google.com/file/d/1rprKwmB0OCkahjtfK9d76bT1uzVyt4O_/view?usp=sharing",
+      "driveId": "1rprKwmB0OCkahjtfK9d76bT1uzVyt4O_"
+    },
+    {
+      "subject": "Mechanics & Electromagnetism",
+      "displaySubject": "Mechanics & Electromagnetism",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Mechanics & Electromagnetism — Endsem 2025 (Odd Sem)",
+      "paperTitle": "Endsem 2025 (Odd Sem)",
+      "url": "https://drive.google.com/file/d/1UWf5gaybZCcKtpskBGFPwIugUyA9boDd/view?usp=sharing",
+      "driveId": "1UWf5gaybZCcKtpskBGFPwIugUyA9boDd"
+    },
+    {
+      "subject": "Mechanics & Electromagnetism",
+      "displaySubject": "Mechanics & Electromagnetism",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Midsem",
+      "year": "2025",
+      "title": "Mechanics & Electromagnetism — Mid Sem 2025 (Even Sem)",
+      "paperTitle": "Mid Sem 2025 (Even Sem)",
+      "url": "https://drive.google.com/file/d/1QOClSCi5Om52XD_q0PGB4hIw6fLEb1L3/view?usp=sharing",
+      "driveId": "1QOClSCi5Om52XD_q0PGB4hIw6fLEb1L3"
+    },
+    {
+      "subject": "Mechanics & Electromagnetism",
+      "displaySubject": "Mechanics & Electromagnetism",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Midsem",
+      "year": "2025",
+      "title": "Mechanics & Electromagnetism — Midsem 2025 (Odd Sem)",
+      "paperTitle": "Midsem 2025 (Odd Sem)",
+      "url": "https://drive.google.com/file/d/1Id_Ekv-DUxUG024g-MkrLRubGjaime2Q/view?usp=sharing",
+      "driveId": "1Id_Ekv-DUxUG024g-MkrLRubGjaime2Q"
+    },
+    {
+      "subject": "Mechanics & Electromagnetism",
+      "displaySubject": "Mechanics & Electromagnetism",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Mechanics & Electromagnetism — End Sem 2026 (Even Sem)",
+      "paperTitle": "End Sem 2026 (Even Sem)",
+      "url": "https://drive.google.com/file/d/1Q7eYBs1Ho59uLGFvKchWIQ1ubDUHfk6d/view?usp=sharing",
+      "driveId": "1Q7eYBs1Ho59uLGFvKchWIQ1ubDUHfk6d"
+    },
+    {
+      "subject": "Discrete Mathematics",
+      "displaySubject": "Discrete Mathematics",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Discrete Mathematics — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1_gly7-DpAawLIXP2ww8JIzREj_Nivs4_/view?usp=sharing",
+      "driveId": "1_gly7-DpAawLIXP2ww8JIzREj_Nivs4_"
+    },
+    {
+      "subject": "Discrete Mathematics",
+      "displaySubject": "Discrete Mathematics",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Midsem",
+      "year": "2025",
+      "title": "Discrete Mathematics — Midsem 2025",
+      "paperTitle": "Midsem 2025",
+      "url": "https://drive.google.com/file/d/1r1XboDX46bJAZzneDSZvVb9Fry_MWQPm/view?usp=sharing",
+      "driveId": "1r1XboDX46bJAZzneDSZvVb9Fry_MWQPm"
+    },
+    {
+      "subject": "Discrete Mathematics",
+      "displaySubject": "Discrete Mathematics",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Discrete Mathematics — End term 2026",
+      "paperTitle": "End term 2026",
+      "url": "https://drive.google.com/file/d/1Gqj5Otz3WURQLrSRG2DMsv2E4cD3JbfE/view?usp=sharing",
+      "driveId": "1Gqj5Otz3WURQLrSRG2DMsv2E4cD3JbfE"
+    },
+    {
+      "subject": "Environment",
+      "displaySubject": "Environment",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Environment — Endsem 2025 (Even Sem)",
+      "paperTitle": "Endsem 2025 (Even Sem)",
+      "url": "https://drive.google.com/file/d/1UzcSvKVfFLgzh5JMG4H1oVvKV3aCkoGd/view?usp=sharing",
+      "driveId": "1UzcSvKVfFLgzh5JMG4H1oVvKV3aCkoGd"
+    },
+    {
+      "subject": "Linear Algebra & ODE",
+      "displaySubject": "Linear Algebra & ODE",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Linear Algebra & ODE — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1CmXBWHDVf-Op_GciNYj25-azKBALmszM/view?usp=sharing",
+      "driveId": "1CmXBWHDVf-Op_GciNYj25-azKBALmszM"
+    },
+    {
+      "subject": "Linear Algebra & ODE",
+      "displaySubject": "Linear Algebra & ODE",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Midsem",
+      "year": "2025",
+      "title": "Linear Algebra & ODE — Midsem 2025",
+      "paperTitle": "Midsem 2025",
+      "url": "https://drive.google.com/file/d/15CNwqP5J05qldXExn55SuVtj2VbrcnyI/view?usp=sharing",
+      "driveId": "15CNwqP5J05qldXExn55SuVtj2VbrcnyI"
+    },
+    {
+      "subject": "Linear Algebra & ODE",
+      "displaySubject": "Linear Algebra & ODE",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Linear Algebra & ODE — Endsem 2026",
+      "paperTitle": "Endsem 2026",
+      "url": "https://drive.google.com/file/d/1k2jCLTIFOwLTY5zr-qyLH_orGYshrA7k/view?usp=sharing",
+      "driveId": "1k2jCLTIFOwLTY5zr-qyLH_orGYshrA7k"
+    },
+    {
+      "subject": "OOP (Java)",
+      "displaySubject": "OOP (Java)",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Endsem",
+      "year": "2022",
+      "title": "OOP (Java) — Endsem 2022",
+      "paperTitle": "Endsem 2022",
+      "url": "https://drive.google.com/file/d/1G5LglKzccvjlnjF2Ny4rzJrDsvkHPL3d/view?usp=sharing",
+      "driveId": "1G5LglKzccvjlnjF2Ny4rzJrDsvkHPL3d"
+    },
+    {
+      "subject": "OOP (Java)",
+      "displaySubject": "OOP (Java)",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "OOP (Java) — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1oJvzswQH_DC-DSmRapfQKke3hc-b3lW0/view?usp=sharing",
+      "driveId": "1oJvzswQH_DC-DSmRapfQKke3hc-b3lW0"
+    },
+    {
+      "subject": "OOP (Java)",
+      "displaySubject": "OOP (Java)",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Midsem",
+      "year": "2024",
+      "title": "OOP (Java) — Midsem 2024",
+      "paperTitle": "Midsem 2024",
+      "url": "https://drive.google.com/file/d/1q4Obylb2K5HdqMWKiHBVoQyWuv4GUAc4/view?usp=sharing",
+      "driveId": "1q4Obylb2K5HdqMWKiHBVoQyWuv4GUAc4"
+    },
+    {
+      "subject": "OOP (Java)",
+      "displaySubject": "OOP (Java)",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "OOP (Java) — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/10KvtV3E2rOIo6W7nUgUyaQDYm2kq0tcF/view?usp=sharing",
+      "driveId": "10KvtV3E2rOIo6W7nUgUyaQDYm2kq0tcF"
+    },
+    {
+      "subject": "OOP (Java)",
+      "displaySubject": "OOP (Java)",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Midsem",
+      "year": "2025",
+      "title": "OOP (Java) — Midsem 2025",
+      "paperTitle": "Midsem 2025",
+      "url": "https://drive.google.com/file/d/1yTouWtGyNqnBKW-UqJQvLyXNeBF1HIpM/view?usp=sharing",
+      "driveId": "1yTouWtGyNqnBKW-UqJQvLyXNeBF1HIpM"
+    },
+    {
+      "subject": "OOP (Java)",
+      "displaySubject": "OOP (Java)",
+      "semester": 2,
+      "semesters": [
+        2
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "OOP (Java) — Endsem 2026",
+      "paperTitle": "Endsem 2026",
+      "url": "https://drive.google.com/file/d/1XDh1JohF5X1p5J9UrjMbdIZbchmtOsBz/view?usp=sharing",
+      "driveId": "1XDh1JohF5X1p5J9UrjMbdIZbchmtOsBz"
+    },
+    {
+      "subject": "DBMS",
+      "displaySubject": "DBMS",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2023",
+      "title": "DBMS — Endsem 2023",
+      "paperTitle": "Endsem 2023",
+      "url": "https://drive.google.com/file/d/1FwAqbJQHQqxKSe_ECr22tGqrdbnml7ZH/view?usp=sharing",
+      "driveId": "1FwAqbJQHQqxKSe_ECr22tGqrdbnml7ZH"
+    },
+    {
+      "subject": "DBMS",
+      "displaySubject": "DBMS",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "DBMS — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1fTS5rRy1XAGfM3PlvxqTDTN1hLT7vj_s/view?usp=sharing",
+      "driveId": "1fTS5rRy1XAGfM3PlvxqTDTN1hLT7vj_s"
+    },
+    {
+      "subject": "DBMS",
+      "displaySubject": "DBMS",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "DBMS — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1SrKFLVaqVcxe1XtE9P369_AfdO8v6WiN/view?usp=sharing",
+      "driveId": "1SrKFLVaqVcxe1XtE9P369_AfdO8v6WiN"
+    },
+    {
+      "subject": "Data Analysis (Python)",
+      "displaySubject": "Data Analysis (Python)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Data Analysis (Python) — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1lFRhQCmM50S-yMpFPa_nNH995EJtnrVf/view?usp=sharing",
+      "driveId": "1lFRhQCmM50S-yMpFPa_nNH995EJtnrVf"
+    },
+    {
+      "subject": "Data Structures (C++)",
+      "displaySubject": "Data Structures (C++)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2023",
+      "title": "Data Structures (C++) — Endsem 2023",
+      "paperTitle": "Endsem 2023",
+      "url": "https://drive.google.com/file/d/1uCOQrQEfoHrUS3B5taPsQ4Tw_noEEx7t/view?usp=sharing",
+      "driveId": "1uCOQrQEfoHrUS3B5taPsQ4Tw_noEEx7t"
+    },
+    {
+      "subject": "Data Structures (C++)",
+      "displaySubject": "Data Structures (C++)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Data Structures (C++) — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/11Eap3PBtVLqDbGxg5vnMG6DGrHCHfx7X/view?usp=sharing",
+      "driveId": "11Eap3PBtVLqDbGxg5vnMG6DGrHCHfx7X"
+    },
+    {
+      "subject": "Data Structures (C++)",
+      "displaySubject": "Data Structures (C++)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Midsem",
+      "year": "2024",
+      "title": "Data Structures (C++) — Midsem 2024",
+      "paperTitle": "Midsem 2024",
+      "url": "https://drive.google.com/file/d/10rEneAEOVP-wKHaIU_Pk0G0RWDMW6p6N/view?usp=sharing",
+      "driveId": "10rEneAEOVP-wKHaIU_Pk0G0RWDMW6p6N"
+    },
+    {
+      "subject": "Data Structures (C++)",
+      "displaySubject": "Data Structures (C++)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Data Structures (C++) — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1L7wssCE1dwLPfqUROTE9MMkDVzSjeAiJ/view?usp=sharing",
+      "driveId": "1L7wssCE1dwLPfqUROTE9MMkDVzSjeAiJ"
+    },
+    {
+      "subject": "Data Structures (C++)",
+      "displaySubject": "Data Structures (C++)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Midsem",
+      "year": "2025",
+      "title": "Data Structures (C++) — Midsem 2025",
+      "paperTitle": "Midsem 2025",
+      "url": "https://drive.google.com/file/d/1-O748iAfoXZ2_-oXyok-nlm6Ftbz_RBS/view?usp=sharing",
+      "driveId": "1-O748iAfoXZ2_-oXyok-nlm6Ftbz_RBS"
+    },
+    {
+      "subject": "Microprocessors & CA",
+      "displaySubject": "Microprocessors & CA",
+      "semester": 3,
+      "semesters": [
+        3,
+        4
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Microprocessors & CA — End term 2026",
+      "paperTitle": "End term 2026",
+      "url": "https://drive.google.com/file/d/1LWsyMtQCvoksa-k-39JomyNYNapLJp73/view?usp=sharing",
+      "driveId": "1LWsyMtQCvoksa-k-39JomyNYNapLJp73"
+    },
+    {
+      "subject": "Probability & Statistics",
+      "displaySubject": "Probability & Statistics",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2023",
+      "title": "Probability & Statistics — Endsem 2023",
+      "paperTitle": "Endsem 2023",
+      "url": "https://drive.google.com/file/d/1Oh2HJtIoFri-A0wyicq5wA4yG5S8G8x6/view?usp=sharing",
+      "driveId": "1Oh2HJtIoFri-A0wyicq5wA4yG5S8G8x6"
+    },
+    {
+      "subject": "Probability & Statistics",
+      "displaySubject": "Probability & Statistics",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Probability & Statistics — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1imLBE8EBO7L_uJwY9NDYFY7j2gjhWU3C/view?usp=sharing",
+      "driveId": "1imLBE8EBO7L_uJwY9NDYFY7j2gjhWU3C"
+    },
+    {
+      "subject": "Probability & Statistics",
+      "displaySubject": "Probability & Statistics",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Probability & Statistics — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1U8e7TExeu7m0b3Dg7GPfTwjNQeEB0U_U/view?usp=sharing",
+      "driveId": "1U8e7TExeu7m0b3Dg7GPfTwjNQeEB0U_U"
+    },
+    {
+      "subject": "Probability & Statistics",
+      "displaySubject": "Probability & Statistics",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Midsem",
+      "year": "2025",
+      "title": "Probability & Statistics — Midsem 2025",
+      "paperTitle": "Midsem 2025",
+      "url": "https://drive.google.com/file/d/1WDe8cIwQRBrPo1jwi8xtVNUtmWvENg6C/view?usp=sharing",
+      "driveId": "1WDe8cIwQRBrPo1jwi8xtVNUtmWvENg6C"
+    },
+    {
+      "subject": "Statistical Machine Learning (SML)",
+      "displaySubject": "SML (Machine Learning)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Midsem",
+      "year": "2023",
+      "title": "SML (Machine Learning) — Midsem 2023",
+      "paperTitle": "Midsem 2023",
+      "url": "https://drive.google.com/file/d/10cGKB3K0xUcnFiRBHzD2I2f7dkl8yMJV/view?usp=sharing",
+      "driveId": "10cGKB3K0xUcnFiRBHzD2I2f7dkl8yMJV"
+    },
+    {
+      "subject": "Statistical Machine Learning (SML)",
+      "displaySubject": "SML (Machine Learning)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "SML (Machine Learning) — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1F9TsTDMAQfjn4WPN830HOfCU-xWJNiSZ/view?usp=sharing",
+      "driveId": "1F9TsTDMAQfjn4WPN830HOfCU-xWJNiSZ"
+    },
+    {
+      "subject": "Statistical Machine Learning (SML)",
+      "displaySubject": "SML (Machine Learning)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Midsem",
+      "year": "2024",
+      "title": "SML (Machine Learning) — Midsem 2024",
+      "paperTitle": "Midsem 2024",
+      "url": "https://drive.google.com/file/d/11A2Wtm_Bwli_8ovEcMbcLcJYMebwkBfc/view?usp=sharing",
+      "driveId": "11A2Wtm_Bwli_8ovEcMbcLcJYMebwkBfc"
+    },
+    {
+      "subject": "Statistical Machine Learning (SML)",
+      "displaySubject": "SML (Machine Learning)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "SML (Machine Learning) — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1Rrh0qLWPu2QzioSMjUWieqLb3G7arwqt/view?usp=sharing",
+      "driveId": "1Rrh0qLWPu2QzioSMjUWieqLb3G7arwqt"
+    },
+    {
+      "subject": "Statistical Machine Learning (SML)",
+      "displaySubject": "SML (Machine Learning)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Midsem",
+      "year": "2025",
+      "title": "SML (Machine Learning) — Midsem 2025",
+      "paperTitle": "Midsem 2025",
+      "url": "https://drive.google.com/file/d/1epuRQ9YcexCGA3MtUi-u0mnlv352_291/view?usp=sharing",
+      "driveId": "1epuRQ9YcexCGA3MtUi-u0mnlv352_291"
+    },
+    {
+      "subject": "AI & ML",
+      "displaySubject": "AI & ML",
+      "semester": 4,
+      "semesters": [
+        4,
+        5
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "AI & ML — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1dTHrJ9yhpnMNJo6A21wVUlBeIwvFu5il/view?usp=sharing",
+      "driveId": "1dTHrJ9yhpnMNJo6A21wVUlBeIwvFu5il"
+    },
+    {
+      "subject": "AI & ML",
+      "displaySubject": "AI & ML",
+      "semester": 4,
+      "semesters": [
+        4,
+        5
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "AI & ML — End term 2026",
+      "paperTitle": "End term 2026",
+      "url": "https://drive.google.com/file/d/1sAXT5qoytXRol2tzBbhjNY3UTzUuhgPa/view?usp=sharing",
+      "driveId": "1sAXT5qoytXRol2tzBbhjNY3UTzUuhgPa"
+    },
+    {
+      "subject": "Computer Networks",
+      "displaySubject": "Computer Networks",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Computer Networks — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1SHJgwwiGQuNXJkuwyQkjut6tW1VzV2tK/view?usp=sharing",
+      "driveId": "1SHJgwwiGQuNXJkuwyQkjut6tW1VzV2tK"
+    },
+    {
+      "subject": "Computer Networks",
+      "displaySubject": "Computer Networks",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Computer Networks — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1U2-B5376Q6-N8LgSGYV6u2BTbUvzk7Pk/view?usp=sharing",
+      "driveId": "1U2-B5376Q6-N8LgSGYV6u2BTbUvzk7Pk"
+    },
+    {
+      "subject": "Computer Networks",
+      "displaySubject": "Computer Networks",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Computer Networks — End term 2026",
+      "paperTitle": "End term 2026",
+      "url": "https://drive.google.com/file/d/1qQDvtyUuQVG0hKlxbWJRdeD5aVEhlBNJ/view?usp=sharing",
+      "driveId": "1qQDvtyUuQVG0hKlxbWJRdeD5aVEhlBNJ"
+    },
+    {
+      "subject": "DAA (Algorithms)",
+      "displaySubject": "DAA (Algorithms)",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Endsem",
+      "year": "2022",
+      "title": "DAA (Algorithms) — Endsem 2022",
+      "paperTitle": "Endsem 2022",
+      "url": "https://drive.google.com/file/d/1yNlqHDXXRdIPY6Qr-EjMYuU_HDgD9YFL/view?usp=sharing",
+      "driveId": "1yNlqHDXXRdIPY6Qr-EjMYuU_HDgD9YFL"
+    },
+    {
+      "subject": "DAA (Algorithms)",
+      "displaySubject": "DAA (Algorithms)",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "DAA (Algorithms) — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1PVAItD43AyObK3AiawS81vTaHfG3esI3/view?usp=sharing",
+      "driveId": "1PVAItD43AyObK3AiawS81vTaHfG3esI3"
+    },
+    {
+      "subject": "DAA (Algorithms)",
+      "displaySubject": "DAA (Algorithms)",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "DAA (Algorithms) — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1UAHDHrSzsIjdrEqXJ7Hgb2Vm1zisqil_/view?usp=sharing",
+      "driveId": "1UAHDHrSzsIjdrEqXJ7Hgb2Vm1zisqil_"
+    },
+    {
+      "subject": "DAA (Algorithms)",
+      "displaySubject": "DAA (Algorithms)",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Midsem",
+      "year": "2025",
+      "title": "DAA (Algorithms) — Midsem 2025",
+      "paperTitle": "Midsem 2025",
+      "url": "https://drive.google.com/file/d/18ETcd7jKEqxBbxtZoANfeJmPpsJ4Apun/view?usp=sharing",
+      "driveId": "18ETcd7jKEqxBbxtZoANfeJmPpsJ4Apun"
+    },
+    {
+      "subject": "DAA (Algorithms)",
+      "displaySubject": "DAA (Algorithms)",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "DAA (Algorithms) — End term 2026",
+      "paperTitle": "End term 2026",
+      "url": "https://drive.google.com/file/d/1Nvqp4hiuyNzVmfBA5fAB2SCoTQY02aGI/view?usp=sharing",
+      "driveId": "1Nvqp4hiuyNzVmfBA5fAB2SCoTQY02aGI"
+    },
+    {
+      "subject": "Operating Systems",
+      "displaySubject": "Operating Systems",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Operating Systems — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1TZtoSwUg7jL0wZ3OFNHMCR6SZx9D9zxS/view?usp=sharing",
+      "driveId": "1TZtoSwUg7jL0wZ3OFNHMCR6SZx9D9zxS"
+    },
+    {
+      "subject": "Operating Systems",
+      "displaySubject": "Operating Systems",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Operating Systems — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1rvJEAu89tVDL9LwRdXkfrCBN46guXdPj/view?usp=sharing",
+      "driveId": "1rvJEAu89tVDL9LwRdXkfrCBN46guXdPj"
+    },
+    {
+      "subject": "Operating Systems",
+      "displaySubject": "Operating Systems",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Midsem",
+      "year": "2025",
+      "title": "Operating Systems — Midsem 2025",
+      "paperTitle": "Midsem 2025",
+      "url": "https://drive.google.com/file/d/1hBUt2Q60kvYlU4pjlaLTNVkYKkYu-ES4/view?usp=sharing",
+      "driveId": "1hBUt2Q60kvYlU4pjlaLTNVkYKkYu-ES4"
+    },
+    {
+      "subject": "Operating Systems",
+      "displaySubject": "Operating Systems",
+      "semester": 4,
+      "semesters": [
+        4
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Operating Systems — End term 2026",
+      "paperTitle": "End term 2026",
+      "url": "https://drive.google.com/file/d/1kSwk8vuuqFWTG-Q1-mKxGb5xp9XVxdM0/view?usp=sharing",
+      "driveId": "1kSwk8vuuqFWTG-Q1-mKxGb5xp9XVxdM0"
+    },
+    {
+      "subject": "AI and Society",
+      "displaySubject": "AI and Society",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "AI and Society — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1dLTKHuVJXyuihGFqqCODWG1sjIIki-43/view?usp=sharing",
+      "driveId": "1dLTKHuVJXyuihGFqqCODWG1sjIIki-43"
+    },
+    {
+      "subject": "Automata / Theory of Computation",
+      "displaySubject": "Automata / Theory of Computation",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2023",
+      "title": "Automata / Theory of Computation — Endsem 2023",
+      "paperTitle": "Endsem 2023",
+      "url": "https://drive.google.com/file/d/1p5vDyW6TGMV7UJ4wjmmezP4y8Ob-r2jC/view?usp=sharing",
+      "driveId": "1p5vDyW6TGMV7UJ4wjmmezP4y8Ob-r2jC"
+    },
+    {
+      "subject": "Automata / Theory of Computation",
+      "displaySubject": "Automata / Theory of Computation",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem (Make-up)",
+      "year": "2024",
+      "title": "Automata / Theory of Computation — Make-up 2024",
+      "paperTitle": "Make-up 2024",
+      "url": "https://drive.google.com/file/d/1u8XCY6Sf5WFQKjTqbubhNXRossb8PgKM/view?usp=sharing",
+      "driveId": "1u8XCY6Sf5WFQKjTqbubhNXRossb8PgKM"
+    },
+    {
+      "subject": "Automata / Theory of Computation",
+      "displaySubject": "Automata / Theory of Computation",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem (Make-up)",
+      "year": "2025",
+      "title": "Automata / Theory of Computation — Endsem (Make-up 2025)",
+      "paperTitle": "Endsem (Make-up 2025)",
+      "url": "https://drive.google.com/file/d/19TLWwUraBxzcfVXLM8JOQ0LLQMBQHkHy/view?usp=sharing",
+      "driveId": "19TLWwUraBxzcfVXLM8JOQ0LLQMBQHkHy"
+    },
+    {
+      "subject": "Automata / Theory of Computation",
+      "displaySubject": "Automata / Theory of Computation",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem (Make-up)",
+      "year": "2025",
+      "title": "Automata / Theory of Computation — Endsem Makeup (2025)",
+      "paperTitle": "Endsem Makeup (2025)",
+      "url": "https://drive.google.com/file/d/1dBE6i66r0QHmnWakzENjhoYAVlEwzPea/view?usp=sharing",
+      "driveId": "1dBE6i66r0QHmnWakzENjhoYAVlEwzPea"
+    },
+    {
+      "subject": "Automata / Theory of Computation",
+      "displaySubject": "Automata / Theory of Computation",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Automata / Theory of Computation — End Sem Suppli (2026)",
+      "paperTitle": "End Sem Suppli (2026)",
+      "url": "https://drive.google.com/file/d/1nHSCIy8B4AYvLyKOrEKk8OdcgJHBf2p_/view?usp=sharing",
+      "driveId": "1nHSCIy8B4AYvLyKOrEKk8OdcgJHBf2p_"
+    },
+    {
+      "subject": "Image Video Processing",
+      "displaySubject": "Image Video Processing",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Image Video Processing — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1F5NlNx3lCaYZui5DRtPTYWTLtaXjq4Pa/view?usp=sharing",
+      "driveId": "1F5NlNx3lCaYZui5DRtPTYWTLtaXjq4Pa"
+    },
+    {
+      "subject": "Image Video Processing",
+      "displaySubject": "Image Video Processing",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem (Make-up)",
+      "year": "2025",
+      "title": "Image Video Processing — Endsem Makeup (2025)",
+      "paperTitle": "Endsem Makeup (2025)",
+      "url": "https://drive.google.com/file/d/1GELxbzSnpqhWrTk9PNX83kcd-l-ASk0k/view?usp=sharing",
+      "driveId": "1GELxbzSnpqhWrTk9PNX83kcd-l-ASk0k"
+    },
+    {
+      "subject": "Intelligent Model Design",
+      "displaySubject": "Intelligent Model Design",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Intelligent Model Design — End Sem Suppli (2025)",
+      "paperTitle": "End Sem Suppli (2025)",
+      "url": "https://drive.google.com/file/d/1dGzjZ4eHzMH6tGS0848TDJ8sEjLOS9zY/view?usp=sharing",
+      "driveId": "1dGzjZ4eHzMH6tGS0848TDJ8sEjLOS9zY"
+    },
+    {
+      "subject": "Intelligent Model Design",
+      "displaySubject": "Intelligent Model Design",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Intelligent Model Design — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1xisrO46-NtE5IErXG9dOZdmWDhhLHkRx/view?usp=sharing",
+      "driveId": "1xisrO46-NtE5IErXG9dOZdmWDhhLHkRx"
+    },
+    {
+      "subject": "Intelligent Model Design",
+      "displaySubject": "Intelligent Model Design",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem (Make-up)",
+      "year": "2026",
+      "title": "Intelligent Model Design — End Term Makeup (2026)",
+      "paperTitle": "End Term Makeup (2026)",
+      "url": "https://drive.google.com/file/d/1-DAKfGhCfiJ5Wbeb47Rejj2G0i2CzrIc/view?usp=sharing",
+      "driveId": "1-DAKfGhCfiJ5Wbeb47Rejj2G0i2CzrIc"
+    },
+    {
+      "subject": "Natural Language Processing",
+      "displaySubject": "Natural Language Processing",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Natural Language Processing — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1HTUo1APE9vdvpR9wAskpVN_rF5jUnuo_/view?usp=sharing",
+      "driveId": "1HTUo1APE9vdvpR9wAskpVN_rF5jUnuo_"
+    },
+    {
+      "subject": "Software Project Management",
+      "displaySubject": "Software Project Management",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2025",
+      "title": "Software Project Management — Endsem 2025",
+      "paperTitle": "Endsem 2025",
+      "url": "https://drive.google.com/file/d/1J0OxjiHK8XAQ766XuYZiB8Or-QFKvbuG/view?usp=sharing",
+      "driveId": "1J0OxjiHK8XAQ766XuYZiB8Or-QFKvbuG"
+    }
+  ]
+}

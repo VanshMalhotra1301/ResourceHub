@@ -9,12 +9,17 @@
     "setup-db": "node setup_db.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["education", "resources", "bennett-university"],
+  "keywords": [
+    "education",
+    "resources",
+    "bennett-university"
+  ],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "@supabase/supabase-js": "^2.101.1",
     "express": "^5.2.1",
+    "pdfjs-dist": "^6.5.438",
     "pg": "^8.20.0",
     "serverless-http": "^4.0.0"
   }

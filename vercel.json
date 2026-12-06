@@ -5,8 +5,20 @@
       "src": "api/index.js",
       "use": "@vercel/node",
       "config": {
-        "includeFiles": ["css/**", "js/**", "pages/**", "index.html", "logo.jpg", "skills.png"]
+        "includeFiles": ["css/**", "js/**", "pages/**", "data/**", "index.html", "logo.jpg", "skills.png"]
       }
+    },
+    {
+      "src": "papers/**",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "vendor/**",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "data/**",
+      "use": "@vercel/static"
     },
     {
       "src": "css/**",
@@ -34,6 +46,39 @@
     }
   ],
   "routes": [
+    {
+      "src": "/papers/(.*\\.pdf)",
+      "dest": "/papers/$1",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Disposition": "inline",
+        "Accept-Ranges": "bytes",
+        "Cache-Control": "public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "src": "/vendor/pdfjs/(.*\\.mjs)",
+      "dest": "/vendor/pdfjs/$1",
+      "headers": {
+        "Content-Type": "application/javascript; charset=utf-8",
+        "Cache-Control": "public, max-age=2592000, immutable"
+      }
+    },
+    {
+      "src": "/vendor/(.*)",
+      "dest": "/vendor/$1",
+      "headers": {
+        "Cache-Control": "public, max-age=2592000"
+      }
+    },
+    {
+      "src": "/data/(.*)",
+      "dest": "/data/$1",
+      "headers": {
+        "Cache-Control": "public, max-age=300, s-maxage=3600"
+      }
+    },
     {
       "src": "/css/(.*)",
       "dest": "/css/$1"
