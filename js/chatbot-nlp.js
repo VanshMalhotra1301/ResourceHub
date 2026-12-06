@@ -1740,7 +1740,7 @@
                       `• *"How do I calculate BU CGPA?"* or *"Open Visual DSA Lab"*\n\n` +
                       `What are you preparing for today?`,
                 links: [
-                    { title: "Universal PYQ Library", subtitle: `${(this.kb.library || []).length} Verified Question Papers`, url: "/library", type: "nav" },
+                    { title: "Browse Semesters 1–5", subtitle: `${(this.kb.library || []).length} Verified Question Papers`, url: "/home#semester-hubs", type: "nav" },
                     { title: "Crash Courses Catalog", subtitle: `${(this.kb.courses || []).length} Courses & Bundles`, url: "/courses", type: "course" },
                     { title: "Academic Study Tools", subtitle: "Pomodoro & CGPA Calculator", url: "/tools", type: "tool" }
                 ],
@@ -2157,7 +2157,7 @@
                           `\n\nAll other subjects across Semesters 1–5 have **${(this.kb.library || []).length} verified PYQs** ready! Have any of these papers to share?`
                         : `Every listed subject${semLabel} already has verified PYQs available!`,
                     links: [
-                        { title: "Universal PYQ Library", subtitle: `${(this.kb.library || []).length} Verified Papers`, url: "/library", type: "nav" },
+                        { title: sem ? `Semester 0${sem} Hub` : "Semester 1–5 PYQ Hubs", subtitle: `${(this.kb.library || []).length} Verified Papers`, url: sem ? `/sem${sem}` : "/home#semester-hubs", type: "nav" },
                         { title: "Share a Missing Paper", subtitle: "WhatsApp +91 9588598168", url: this.kb.platform.whatsapp, type: "external" }
                     ],
                     suggestedPrompts: ["All subject PYQs list", "How to contribute PYQs?", "Show Semester 5 PYQs"],
@@ -2180,7 +2180,7 @@
                       noCourseSubs.map(x => `• **${x.name}** (Sem ${x.sem}) — ${x.papers > 0 ? `${x.papers} PYQ${x.papers > 1 ? 's' : ''} available` : 'PYQs Coming Soon'}`).join('\n') +
                       `\n\n*(Note: **OOP (Java)** is covered via Pratham Kocher's **1-on-1 Live Mentorship** even without a standalone video sprint.)*\n\nNeed PYQs for any of these?`,
                 links: [
-                    { title: "Universal PYQ Library", subtitle: "Free PYQs for available subjects", url: "/library", type: "nav" },
+                    { title: sem ? `Semester 0${sem} PYQs` : "Browse PYQs by Semester", subtitle: "Free PYQs for available subjects", url: sem ? `/sem${sem}` : "/home#semester-hubs", type: "nav" },
                     { title: "1-on-1 Live Coaching", subtitle: "Pratham Kocher", url: "/courses", type: "course" }
                 ],
                 suggestedPrompts: ["OOP Java PYQs", "NLP PYQs", "What courses are available?"],
@@ -2197,7 +2197,7 @@
                     text: `Great news on free resources: all **${(this.kb.library || []).length} verified PYQs**, all **5 Academic Study Tools**, and both **Visual DSA & Visual OS Labs** on BU Resource Hub are **100% free**!\n\n` +
                           `Plus, Skills Seekers hosts **free educational lectures** (180,000+ views) on YouTube. Paid crash courses & sprints in the catalog currently start from **₹299**.`,
                     links: [
-                        { title: "Universal PYQ Library", subtitle: `All ${(this.kb.library || []).length} PYQs • Free`, url: "/library", type: "nav" },
+                        { title: "Semester PYQ Hubs", subtitle: `All ${(this.kb.library || []).length} PYQs • Free`, url: "/home#semester-hubs", type: "nav" },
                         { title: "Skills Seekers YouTube", subtitle: "Free Lectures • 180K+ Views", url: this.kb.platform.youtube, type: "external" },
                         { title: "Cheapest Paid Sprints", subtitle: "Starting at ₹299", url: "/courses", type: "course" }
                     ],
@@ -2303,7 +2303,7 @@
                       `Want to see the courses they used?`,
                 links: [
                     { title: "Explore Best-Seller Courses", subtitle: "Join 25K+ learners", url: "/courses", type: "course" },
-                    { title: "Universal PYQ Library", subtitle: "Free Exam Papers", url: "/library", type: "nav" }
+                    { title: "Semester PYQ Hubs", subtitle: "Free Exam Papers (Sem 1–5)", url: "/home#semester-hubs", type: "nav" }
                 ],
                 suggestedPrompts: [
                     "Browse all educators",
@@ -2372,7 +2372,7 @@
                       `Everything you need for exam prep lives in one spot: **${(this.kb.library || []).length} verified PYQs** across Semesters 1–5, **${(this.kb.courses || []).length} high-yield crash courses & bundles** taught by top educators, interactive **Visual DSA & OS Labs**, and **5 built-in study tools**.\n\n` +
                       `Backed by **25,000+ learners** and **180,000+ YouTube views** (*"${p.motto}"*). Where would you like to start?`,
                 links: [
-                    { title: "Universal PYQ Library", subtitle: `Browse ${(this.kb.library || []).length} Verified Papers`, url: "/library", type: "nav" },
+                    { title: "Browse PYQs by Semester", subtitle: `Browse ${(this.kb.library || []).length} Verified Papers`, url: "/home#semester-hubs", type: "nav" },
                     { title: "Course Catalog", subtitle: `${(this.kb.courses || []).length} Crash Courses`, url: "/courses", type: "course" },
                     { title: "Academic Study Tools", subtitle: "CGPA, Pomodoro, Notes", url: "/tools", type: "tool" }
                 ],
@@ -2391,7 +2391,7 @@
                       "• **Tools & Interactive Labs:** *\"Calculate BU CGPA\"*, *\"Open Visual DSA Lab\"*, *\"Pomodoro Timer\"*\n\n" +
                       "Go ahead and ask me anything about Bennett University semesters, PYQs, or Skills Seekers!",
                 links: [
-                    { title: "Universal PYQ Library", subtitle: `${(this.kb.library || []).length} Verified Papers`, url: "/library", type: "nav" },
+                    { title: "Semester PYQ Hubs", subtitle: `${(this.kb.library || []).length} Verified Papers`, url: "/home#semester-hubs", type: "nav" },
                     { title: "Course Catalog", subtitle: `${(this.kb.courses || []).length} Crash Courses & Bundles`, url: "/courses", type: "course" },
                     { title: "Visual DSA Lab", subtitle: "20+ Algorithm Visualizers", url: "/dsa", type: "tool" }
                 ],
@@ -2406,10 +2406,10 @@
             return {
                 text: "📄 **Yes, anyone can share Question Papers (PYQs)!**\n\n" +
                       "Helping peers out takes less than a minute: scan or click clear photos of your Midsem or Endsem paper, mention the **Semester, Subject, Exam Type & Year**, and send it over via **WhatsApp** (`" + p.whatsappNumber + "`) or email **`" + p.backupEmail + "`**.\n\n" +
-                      "We'll verify it and add it straight into the Universal PYQ Library!",
+                      "We'll verify it and add it straight into the matching semester PYQ hub!",
                 links: [
                     { title: "Share via WhatsApp", subtitle: p.whatsappNumber, url: p.whatsapp, type: "external" },
-                    { title: "Universal PYQ Library", subtitle: `See ${(this.kb.library || []).length} verified papers`, url: "/library", type: "nav" },
+                    { title: "Semester PYQ Hubs", subtitle: `See ${(this.kb.library || []).length} verified papers`, url: "/home#semester-hubs", type: "nav" },
                     { title: "Home Dashboard", subtitle: "Quick PYQ Share Helper", url: "/home", type: "nav" }
                 ],
                 suggestedPrompts: ["Which PYQs are Coming Soon?", "View existing PYQ papers", "Contact Skills Seekers team"],
@@ -2810,7 +2810,7 @@
                           semLines.join('\n') + `\n\n` +
                           `Just tell me which subject you're preparing for (like *"DBMS PYQ"* or *"DAA Endsem 2022"*) and I'll pull the direct Drive PDFs!`,
                     links: [
-                        { title: "Universal PYQ Library", subtitle: `Browse all ${totalLibCount} verified PDFs`, url: "/library", type: "nav" },
+                        { title: "All Semester Hubs", subtitle: `Browse all ${totalLibCount} verified PDFs`, url: "/home#semester-hubs", type: "nav" },
                         { title: "Semester 1 Papers", subtitle: "Calculus, ECE, Physics, Python, DD", url: "/sem1", type: "nav" },
                         { title: "Semester 3 Papers", subtitle: "DSA, SML, DBMS, Prob & Stat, MPCA", url: "/sem3", type: "nav" },
                         { title: "Semester 4 Papers", subtitle: "DAA, OS, Networks, AI & ML", url: "/sem4", type: "nav" }
@@ -2894,7 +2894,7 @@
                           `${activeSubjectInfo.description ? `**Topics in this course:** ${activeSubjectInfo.description}\n\n` : ''}` +
                           `If you happen to have a Midsem or Endsem copy, you can send it on WhatsApp (+91 9588598168) to help peers! Want to check another Sem ${activeSubjectInfo.semester} subject?`,
                     links,
-                    suggestedPrompts: [`Semester ${activeSubjectInfo.semester} subjects`, "All subject PYQs list", "How to upload a question paper?", "Universal PYQ Library"],
+                    suggestedPrompts: [`Semester ${activeSubjectInfo.semester} subjects`, "All subject PYQs list", "How to upload a question paper?", "Show Semester 1 PYQs"],
                     confidence: 0.96,
                     intent: 'FIND_PYQ'
                 };
@@ -2903,10 +2903,10 @@
             if (matchedPapers.length === 0) {
                 const semText = frame.semester ? ` for Semester ${frame.semester}` : '';
                 return {
-                    text: `I couldn't find exact individual PDFs${semText} matching that query, though all **${totalLibCount}** verified question papers across Semesters 1–5 live inside the **Universal PYQ Library** with subject & semester filters:`,
+                    text: `I couldn't find exact individual PDFs${semText} matching that query, though all **${totalLibCount}** verified question papers across Semesters 1–5 live inside their **Semester PYQ Hubs** (/sem1 – /sem5):`,
                     links: [
-                        { title: "Universal PYQ Library", subtitle: `Browse ${totalLibCount} Verified Papers`, url: "/library", type: "nav" },
-                        { title: frame.semester ? `Semester ${frame.semester} Page` : "Home Dashboard", subtitle: "Subject Papers", url: frame.semester ? `/sem${frame.semester}` : "/home", type: "nav" }
+                        { title: frame.semester ? `Semester ${frame.semester} Hub` : "All Semester PYQ Hubs", subtitle: `Browse ${totalLibCount} Verified Papers`, url: frame.semester ? `/sem${frame.semester}` : "/home#semester-hubs", type: "nav" },
+                        { title: "Home Dashboard", subtitle: "Select Semester 1–5", url: "/home", type: "nav" }
                     ],
                     suggestedPrompts: ["All subject PYQs list", "DBMS PYQ", "Show Semester 1 PYQs", "How to upload a question paper?"],
                     confidence: 0.75,
@@ -2967,7 +2967,7 @@
                 suggestedPrompts: [
                     frame.subject ? `Who teaches ${frame.subject}?` : "All subject PYQs list",
                     frame.subject ? `Crash course for ${frame.subject}` : "Browse crash courses",
-                    "View all papers in PYQ Library",
+                    "Browse Semester PYQs",
                     "How to share question papers?"
                 ],
                 confidence: 0.99,
@@ -2998,7 +2998,7 @@
                       `\n\nWhich subject should I pull PYQs or course details for?`,
                 links: [
                     { title: `Semester 0${sem} Hub`, subtitle: `Full Subject List & Papers`, url: `/sem${sem}`, type: "nav" },
-                    { title: "Universal PYQ Library", subtitle: `Filter by Semester ${sem}`, url: "/library", type: "nav" },
+                    { title: "All Semester Hubs", subtitle: `Semesters 1–5 PYQs`, url: "/home#semester-hubs", type: "nav" },
                     { title: "Course Catalog", subtitle: `Semester ${sem} Crash Courses`, url: "/courses", type: "course" }
                 ],
                 suggestedPrompts: [
@@ -3074,7 +3074,7 @@
                     `Show all ${subject} PYQs`,
                     `Who teaches ${subject}?`,
                     `Crash course for ${subject}`,
-                    semNum ? `Semester ${semNum} subjects` : "Universal PYQ Library"
+                    semNum ? `Semester ${semNum} subjects` : "All subject PYQs list"
                 ],
                 confidence: 0.99,
                 intent: 'SPECIFIC_SUBJECT'
@@ -3087,7 +3087,9 @@
             let target = { title: "Dashboard / Home", url: "/home", subtitle: "Main Platform Hub" };
 
             if (lower.includes('library') || lower.includes('pyq') || lower.includes('past paper')) {
-                target = { title: "Universal PYQ Library", url: "/library", subtitle: `${totalLibCount} Verified Exam Papers` };
+                target = frame.semester
+                    ? { title: `Semester 0${frame.semester} PYQ Hub`, url: `/sem${frame.semester}`, subtitle: `Semester ${frame.semester} Exam Papers` }
+                    : { title: "Semester 1–5 PYQ Hubs", url: "/home#semester-hubs", subtitle: `${totalLibCount} Verified Exam Papers by Semester` };
             } else if (lower.includes('course') || lower.includes('catalog') || lower.includes('store')) {
                 target = { title: "Course Catalog", url: "/courses", subtitle: "Crash Courses & Sprints" };
             } else if (lower.includes('planner') || lower.includes('study plan') || lower.includes('exam tracker')) {
@@ -3115,7 +3117,7 @@
                     { title: target.title, subtitle: target.subtitle || "Jump to page", url: target.url, type: "nav" },
                     { title: "Home Dashboard", subtitle: "Main platform hub", url: "/home", type: "nav" }
                 ],
-                suggestedPrompts: ["Take me to PYQ Library", "Take me to Courses", "Take me to Study Tools", "Open Visual DSA Lab"],
+                suggestedPrompts: ["Show Semester 1 PYQs", "Take me to Courses", "Take me to Study Tools", "Open Visual DSA Lab"],
                 confidence: 0.98,
                 intent: 'NAVIGATION'
             };
@@ -3149,7 +3151,7 @@
                       `${doc.data?.description || doc.data?.bio || doc.text.slice(0, 220) + '...'}\n\n` +
                       `Click below to open it directly — or let me know if you meant a specific subject or PYQ!`,
                 links,
-                suggestedPrompts: ["Explore PYQ Library", "Browse Crash Courses", "Academic Study Tools", "Contact Skills Seekers"],
+                suggestedPrompts: ["Show Semester 1 PYQs", "Browse Crash Courses", "Academic Study Tools", "Contact Skills Seekers"],
                 confidence: Math.min(0.92, confidence),
                 intent: 'BEST_MATCH'
             };
@@ -3189,7 +3191,7 @@
                       `• **Virtual Labs** (Visual DSA & Visual OS)\n\n` +
                       `Try one of the prompts below, or ask me directly!`,
                 links: [
-                    { title: "Universal PYQ Library", subtitle: `Browse ${totalPapers} verified papers`, url: "/library", type: "nav" },
+                    { title: "Semester PYQ Hubs", subtitle: `Browse ${totalPapers} verified papers`, url: "/home#semester-hubs", type: "nav" },
                     { title: "Crash Courses Catalog", subtitle: `Explore ${totalCourses} courses`, url: "/courses", type: "course" },
                     { title: "Ask on WhatsApp", subtitle: "Direct student support", url: this.kb.platform.whatsapp, type: "external" }
                 ],

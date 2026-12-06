@@ -34,11 +34,6 @@
       "description": "Main hub dashboard with semester selector, featured PYQs, mastercourses showcase, and quick tools."
     },
     {
-      "path": "/library",
-      "name": "Universal PYQ Library",
-      "description": "Complete collection of verified Previous Year Questions across Semesters 1 to 5 with filters for semester, subject, and exam type."
-    },
-    {
       "path": "/courses",
       "name": "Courses Catalog",
       "description": "Catalog of 24+ high-yield crash courses, sprints, tutorial sheet solutions, and 1-on-1 mentorship by top educators."
@@ -2979,7 +2974,7 @@
     },
     {
       "question": "How do I download or view Previous Year Questions (PYQs)?",
-      "answer": "You can browse verified papers across all 5 semesters in the Universal PYQ Library (/library) or by semester (/sem1 through /sem5). Every question paper has a direct 1-click preview link powered by Google Drive.",
+      "answer": "You can browse verified papers organized directly inside each semester hub (/sem1 through /sem5). Every question paper has a direct 1-click preview link powered by Google Drive.",
       "keywords": [
         "download pyq",
         "view pyq",

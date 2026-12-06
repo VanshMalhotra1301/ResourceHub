@@ -115,4 +115,15 @@
             searchInput.blur();
         }
     });
+
+    // Apply ?q= filter cleanly when navigating from homepage search
+    document.addEventListener('DOMContentLoaded', () => {
+        const searchInput = document.getElementById('searchInput');
+        if (!searchInput) return;
+        const q = new URLSearchParams(window.location.search).get('q');
+        if (q) {
+            searchInput.value = q;
+            window.filterSubjects();
+        }
+    });
 })();

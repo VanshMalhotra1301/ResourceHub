@@ -83,10 +83,6 @@
       "dest": "/pages/semesters/sem5.html"
     },
     {
-      "src": "/library",
-      "dest": "/pages/library.html"
-    },
-    {
       "src": "/courses",
       "dest": "/pages/courses.html"
     },

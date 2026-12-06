@@ -93,7 +93,6 @@
         <a href="/sem3" onclick="closeMobileMenu()">Semester 3</a>
         <a href="/sem4" onclick="closeMobileMenu()">Semester 4</a>
         <a href="/sem5" onclick="closeMobileMenu()">Semester 5</a>
-        <a href="/library" onclick="closeMobileMenu()">PYQ<span class="xl:hidden">s</span><span class="hidden xl:inline"> Library</span></a>
         <a href="/courses" onclick="closeMobileMenu()">Courses</a>
         <a href="/tools" onclick="closeMobileMenu()">Study Tools</a>
         <a href="/dsa-academy" onclick="closeMobileMenu()" style="color:#fbbf24">DSA Academy</a>
@@ -135,8 +134,6 @@
                             <a href="/sem5" class="nav-dropdown-item"><i class="ph-fill ph-number-circle-five"></i> Semester 5</a>
                         </div>
                     </div>
-
-                    <a href="/library" class="nav-link">PYQ Library</a>
                     <a href="/courses" class="nav-link">Courses</a>
                     <a href="/tools" class="nav-link">Tools</a>
                     <a href="/planner" class="nav-link text-emerald-400 hover:text-emerald-300">Planner</a>
@@ -197,11 +194,11 @@
 
             <!-- Quick Jump Search Bar with 3D Tilt -->
             <div class="max-w-2xl mx-auto mb-10">
-                <form action="/library" method="GET" class="relative flex items-center bg-zinc-900/90 border border-zinc-700/60 rounded-2xl p-2 shadow-2xl focus-within:border-indigo-500/70 focus-within:shadow-[0_0_40px_rgba(99,102,241,0.15)] transition-all duration-300 backdrop-blur-xl hover:border-zinc-600/80">
+                <form onsubmit="return handleHomeSearch(event)" class="relative flex items-center bg-zinc-900/90 border border-zinc-700/60 rounded-2xl p-2 shadow-2xl focus-within:border-indigo-500/70 focus-within:shadow-[0_0_40px_rgba(99,102,241,0.15)] transition-all duration-300 backdrop-blur-xl hover:border-zinc-600/80">
                     <div class="pl-4 text-slate-400">
                         <i class="ph-bold ph-magnifying-glass text-xl"></i>
                     </div>
-                    <input type="text" name="q" placeholder="Search any subject, semester, or exam (e.g. Calculus, DSA Midsem)..." class="w-full bg-transparent border-0 py-3.5 px-4 text-sm sm:text-base text-white placeholder-zinc-500 focus:outline-none">
+                    <input id="home-search-input" type="text" name="q" placeholder="Search any subject or semester (e.g. Calculus, DSA, OS, Sem 4)..." class="w-full bg-transparent border-0 py-3.5 px-4 text-sm sm:text-base text-white placeholder-zinc-500 focus:outline-none">
                     <button type="submit" class="px-6 py-3 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white rounded-xl text-sm font-bold transition-all duration-200 shrink-0 shadow-lg shadow-indigo-500/10 hover:shadow-indigo-500/20 flex items-center gap-1.5">
                         <span>Search</span> <i class="ph-bold ph-arrow-right"></i>
                     </button>
@@ -257,14 +254,14 @@
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-32 space-y-24">
 
         <!-- Section 1: Semester Hub Cards with 3D Depth -->
-        <section>
+        <section id="semester-hubs">
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-b border-white/5 pb-6">
                 <div>
                     <h2 class="text-3xl sm:text-4xl font-display font-bold text-white">Select Your Semester</h2>
                     <p class="text-slate-400 text-sm mt-1">Direct access to verified previous year questions organized by subject and exam.</p>
                 </div>
-                <a href="/library" class="text-sm text-indigo-400 hover:text-indigo-300 font-bold flex items-center gap-1.5 transition-colors">
-                    Explore Universal Library <i class="ph-bold ph-arrow-right"></i>
+                <a href="/sem1" class="text-sm text-indigo-400 hover:text-indigo-300 font-bold flex items-center gap-1.5 transition-colors">
+                    Start with Semester 1 <i class="ph-bold ph-arrow-right"></i>
                 </a>
             </div>
 
@@ -559,8 +556,8 @@
                     <h2 class="text-3xl sm:text-4xl font-display font-bold text-white">Featured Question Papers</h2>
                     <p class="text-slate-400 text-sm mt-1">Highest requested exam sets with instant 1-click preview.</p>
                 </div>
-                <a href="/library" class="text-sm text-indigo-400 hover:text-indigo-300 font-bold flex items-center gap-1.5 transition-colors">
-                    View All 42+ Papers <i class="ph-bold ph-arrow-right"></i>
+                <a href="#semester-hubs" class="text-sm text-indigo-400 hover:text-indigo-300 font-bold flex items-center gap-1.5 transition-colors">
+                    Browse All Semesters <i class="ph-bold ph-arrow-up"></i>
                 </a>
             </div>
 
@@ -795,8 +792,6 @@
                 <div class="flex items-center gap-5 text-xs font-medium">
                     <a href="/home" class="hover:text-indigo-400 transition-colors">Dashboard</a>
                     <span class="w-px h-3 bg-white/10"></span>
-                    <a href="/library" class="hover:text-indigo-400 transition-colors">PYQ Library</a>
-                    <span class="w-px h-3 bg-white/10"></span>
                     <a href="/courses" class="hover:text-indigo-400 transition-colors">Courses</a>
                     <span class="w-px h-3 bg-white/10"></span>
                     <a href="/tools" class="hover:text-indigo-400 transition-colors">Study Tools</a>
@@ -831,6 +826,37 @@
                 const bodyParam = encodeURIComponent(bodyText);
                 window.location.href = `mailto:vanshscholars2006@gmail.com?subject=${subjectParam}&body=${bodyParam}`;
             }
+        }
+
+        function handleHomeSearch(e) {
+            e.preventDefault();
+            const q = (document.getElementById('home-search-input')?.value || '').trim();
+            if (!q) {
+                document.getElementById('semester-hubs')?.scrollIntoView({ behavior: 'smooth' });
+                return false;
+            }
+            const lower = q.toLowerCase();
+            const semRoutes = [
+                { url: '/sem1', keys: ['sem 1', 'sem1', 'semester 1', 'calculus', 'electronics', 'ece', 'mechanics', 'electromagnetism', 'computational thinking', 'python', 'ephy'] },
+                { url: '/sem2', keys: ['sem 2', 'sem2', 'semester 2', 'linear algebra', 'ode', 'oop', 'java', 'discrete', 'environment', 'evs', 'digital design'] },
+                { url: '/sem3', keys: ['sem 3', 'sem3', 'semester 3', 'dbms', 'ims', 'data structures', 'dsa', 'c++', 'sml', 'statistical machine learning', 'probability', 'statistics', 'data analysis'] },
+                { url: '/sem4', keys: ['sem 4', 'sem4', 'semester 4', 'daa', 'algorithms', 'operating systems', 'os', 'computer networks', 'cn', 'microprocessor', 'mpca'] },
+                { url: '/sem5', keys: ['sem 5', 'sem5', 'semester 5', 'automata', 'toc', 'theory of computation', 'image video', 'ivp', 'nlp', 'natural language', 'intelligent model', 'imd', 'software project', 'spm', 'ai and society', 'ai & ml', 'aiml', 'cset 312'] }
+            ];
+            for (const entry of semRoutes) {
+                if (entry.keys.some(k => lower.includes(k))) {
+                    window.location.href = `${entry.url}?q=${encodeURIComponent(q)}`;
+                    return false;
+                }
+            }
+            if (window.skillsSeekersChatbot && window.skillsSeekersChatbot.elements?.input) {
+                window.skillsSeekersChatbot.open();
+                window.skillsSeekersChatbot.elements.input.value = q;
+                window.skillsSeekersChatbot.sendMessage();
+                return false;
+            }
+            document.getElementById('semester-hubs')?.scrollIntoView({ behavior: 'smooth' });
+            return false;
         }
     </script>
     <!-- Skills Seekers AI Chatbot Assistant -->

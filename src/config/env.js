@@ -35,7 +35,6 @@ const PAGE_ROUTES = {
     '/sem3': 'pages/semesters/sem3.html',
     '/sem4': 'pages/semesters/sem4.html',
     '/sem5': 'pages/semesters/sem5.html',
-    '/library': 'pages/library.html',
     '/courses': 'pages/courses.html',
     '/tools': 'pages/tools.html',
     '/planner': 'pages/planner.html',
