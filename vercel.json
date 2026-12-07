@@ -5,7 +5,7 @@
       "src": "api/index.js",
       "use": "@vercel/node",
       "config": {
-        "includeFiles": ["css/**", "js/**", "pages/**", "index.html", "logo.jpg", "skills.png"]
+        "includeFiles": ["css/**", "js/**", "pages/**", "index.html", "logo.jpg", "skills.png", "favicon.png", "favicon.ico"]
       }
     },
     {
@@ -31,6 +31,14 @@
     {
       "src": "skills.png",
       "use": "@vercel/static"
+    },
+    {
+      "src": "favicon.png",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "favicon.ico",
+      "use": "@vercel/static"
     }
   ],
   "routes": [
@@ -49,6 +57,14 @@
     {
       "src": "/skills.png",
       "dest": "/skills.png"
+    },
+    {
+      "src": "/favicon.png",
+      "dest": "/favicon.png"
+    },
+    {
+      "src": "/favicon.ico",
+      "dest": "/favicon.ico"
     },
     {
       "src": "/login",
