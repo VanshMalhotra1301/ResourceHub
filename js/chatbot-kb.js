@@ -24,7 +24,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "77 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "80 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -768,6 +768,20 @@
         1
       ],
       "type": "Endsem",
+      "year": "2026",
+      "title": "Electronics — Endsem 2026",
+      "paperTitle": "Endsem 2026",
+      "url": "https://drive.google.com/file/d/1swMkttVy0Zz2xnn-fZWzvEr9qi_yrTCJ/view?usp=sharing",
+      "driveId": "1swMkttVy0Zz2xnn-fZWzvEr9qi_yrTCJ"
+    },
+    {
+      "subject": "Electronics",
+      "displaySubject": "Electronics",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
       "year": "2024",
       "title": "Electronics — Endsem 2024",
       "paperTitle": "Endsem 2024",
@@ -1250,6 +1264,21 @@
       "paperTitle": "End term 2026",
       "url": "https://drive.google.com/file/d/1LWsyMtQCvoksa-k-39JomyNYNapLJp73/view?usp=sharing",
       "driveId": "1LWsyMtQCvoksa-k-39JomyNYNapLJp73"
+    },
+    {
+      "subject": "Microprocessors & CA",
+      "displaySubject": "Microprocessors & CA",
+      "semester": 3,
+      "semesters": [
+        3,
+        4
+      ],
+      "type": "Endsem",
+      "year": "2023",
+      "title": "Microprocessors & CA — Endsem 2023",
+      "paperTitle": "Endsem 2023",
+      "url": "https://drive.google.com/file/d/1VN78Hwk87wGxp81RDdSdu9jJ3xv_RBfU/view?usp=sharing",
+      "driveId": "1VN78Hwk87wGxp81RDdSdu9jJ3xv_RBfU"
     },
     {
       "subject": "Probability & Statistics",
@@ -1744,6 +1773,20 @@
       "driveId": "1HTUo1APE9vdvpR9wAskpVN_rF5jUnuo_"
     },
     {
+      "subject": "Natural Language Processing",
+      "displaySubject": "Natural Language Processing",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Natural Language Processing — Endsem 2024",
+      "paperTitle": "Endsem 2024",
+      "url": "https://drive.google.com/file/d/1chLAOAD4NVUXyS1DWEjjDgEm253ziIx1/view?usp=sharing",
+      "driveId": "1chLAOAD4NVUXyS1DWEjjDgEm253ziIx1"
+    },
+    {
       "subject": "Software Project Management",
       "displaySubject": "Software Project Management",
       "semester": 5,
@@ -1810,6 +1853,12 @@
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1CM6ttww-zcjEqPNeqMOOFF3Bj7V7XYDt/view?usp=drivesdk"
+          },
+          {
+            "title": "Endsem 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1swMkttVy0Zz2xnn-fZWzvEr9qi_yrTCJ/view?usp=sharing"
           }
         ],
         "courseLink": "https://www.skillsseekers.com/courses/ECE-END-TERM-EXPRESS-TUTORIAL-SHEETS--PYQ-SOLVED--6aa528bbd7479e875f3051ac"
@@ -2236,6 +2285,12 @@
         "status": "Available",
         "papers": [
           {
+            "title": "Endsem 2023",
+            "type": "Endsem",
+            "year": "2023",
+            "url": "https://drive.google.com/file/d/1VN78Hwk87wGxp81RDdSdu9jJ3xv_RBfU/view?usp=sharing"
+          },
+          {
             "title": "End term 2026",
             "type": "Endsem",
             "year": "2026",
@@ -2461,6 +2516,12 @@
         "semester": 5,
         "status": "Available",
         "papers": [
+          {
+            "title": "Endsem 2024",
+            "type": "Endsem",
+            "year": "2024",
+            "url": "https://drive.google.com/file/d/1chLAOAD4NVUXyS1DWEjjDgEm253ziIx1/view?usp=sharing"
+          },
           {
             "title": "Endsem 2025",
             "type": "Endsem",
