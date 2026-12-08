@@ -24,7 +24,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "80 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "81 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -1766,6 +1766,20 @@
         5
       ],
       "type": "Endsem",
+      "year": "2026",
+      "title": "Natural Language Processing — End Term 2026 (Even Sem)",
+      "paperTitle": "End Term 2026 (Even Sem)",
+      "url": "https://drive.google.com/file/d/1Z0I4-S_DpEHko1IZgD0XcEER-QbfWUkP/view?usp=sharing",
+      "driveId": "1Z0I4-S_DpEHko1IZgD0XcEER-QbfWUkP"
+    },
+    {
+      "subject": "Natural Language Processing",
+      "displaySubject": "Natural Language Processing",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
       "year": "2025",
       "title": "Natural Language Processing — Endsem 2025",
       "paperTitle": "Endsem 2025",
@@ -2527,6 +2541,12 @@
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1HTUo1APE9vdvpR9wAskpVN_rF5jUnuo_/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026 (Even Sem)",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1Z0I4-S_DpEHko1IZgD0XcEER-QbfWUkP/view?usp=sharing"
           }
         ],
         "courseLink": null
