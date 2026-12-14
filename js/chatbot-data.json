@@ -19,7 +19,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "82 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "87 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -81,7 +81,7 @@
     {
       "path": "/sem5",
       "name": "Semester 5 Resources",
-      "description": "Intelligent Model Design, Automata / TOC, Natural Language Processing (NLP), Image Video Processing, Software Project Management, AI & Society, Agile, MLOps, AI-ML Core."
+      "description": "Intelligent Model Design, Automata / TOC, Natural Language Processing (NLP), Image Video Processing, Software Project Management, AI & Society, Server Side Development (Full-Stack Specialization), Agile, MLOps, AI-ML Core."
     },
     {
       "path": "/login",
@@ -777,6 +777,20 @@
         1
       ],
       "type": "Endsem",
+      "year": "2026",
+      "title": "Electronics — End Term 2026 (Odd Sem)",
+      "paperTitle": "End Term 2026 (Odd Sem)",
+      "url": "https://drive.google.com/file/d/1UPSfVnhbWYVOmVrg2szUSSse6LqXvtCO/view?usp=sharing",
+      "driveId": "1UPSfVnhbWYVOmVrg2szUSSse6LqXvtCO"
+    },
+    {
+      "subject": "Electronics",
+      "displaySubject": "Electronics",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
       "year": "2024",
       "title": "Electronics — Endsem 2024",
       "paperTitle": "Endsem 2024",
@@ -838,6 +852,20 @@
       "paperTitle": "Endsem 2025",
       "url": "https://drive.google.com/file/d/1Xe82-7_5BJOEz4NdQSGBqHQJJVtHjCxp/view?usp=sharing",
       "driveId": "1Xe82-7_5BJOEz4NdQSGBqHQJJVtHjCxp"
+    },
+    {
+      "subject": "Engineering Calculus",
+      "displaySubject": "Engineering Calculus",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Engineering Calculus — End Term 2026 (Odd Sem)",
+      "paperTitle": "End Term 2026 (Odd Sem)",
+      "url": "https://drive.google.com/file/d/1SdzVwaR5F8thk6D5FrNO1nsuYZoYH6YF/view?usp=sharing",
+      "driveId": "1SdzVwaR5F8thk6D5FrNO1nsuYZoYH6YF"
     },
     {
       "subject": "Mechanics & Electromagnetism",
@@ -950,6 +978,20 @@
       "paperTitle": "End Term 2026 (Odd Sem)",
       "url": "https://drive.google.com/file/d/19B1xxHWXmmvPgZ3qE5k_xNf62QQ8VDEv/view?usp=sharing",
       "driveId": "19B1xxHWXmmvPgZ3qE5k_xNf62QQ8VDEv"
+    },
+    {
+      "subject": "Mechanics & Electromagnetism",
+      "displaySubject": "Mechanics & Electromagnetism",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Midsem",
+      "year": "2026",
+      "title": "Mechanics & Electromagnetism — Mid Term 2026",
+      "paperTitle": "Mid Term 2026",
+      "url": "https://drive.google.com/file/d/1QErG_i5a0VtqOWd5e4EByUXOMv3DTSs8/view?usp=sharing",
+      "driveId": "1QErG_i5a0VtqOWd5e4EByUXOMv3DTSs8"
     },
     {
       "subject": "Discrete Mathematics",
@@ -1726,6 +1768,20 @@
       "driveId": "1GELxbzSnpqhWrTk9PNX83kcd-l-ASk0k"
     },
     {
+      "subject": "Image Video Processing",
+      "displaySubject": "Image Video Processing",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Image Video Processing — End Term 2026",
+      "paperTitle": "End Term 2026",
+      "url": "https://drive.google.com/file/d/17L8VYmPhlc02wIPNjU-LVjWnW89P4ixu/view?usp=sharing",
+      "driveId": "17L8VYmPhlc02wIPNjU-LVjWnW89P4ixu"
+    },
+    {
       "subject": "Intelligent Model Design",
       "displaySubject": "Intelligent Model Design",
       "semester": 5,
@@ -1822,6 +1878,20 @@
       "paperTitle": "Endsem 2025",
       "url": "https://drive.google.com/file/d/1J0OxjiHK8XAQ766XuYZiB8Or-QFKvbuG/view?usp=sharing",
       "driveId": "1J0OxjiHK8XAQ766XuYZiB8Or-QFKvbuG"
+    },
+    {
+      "subject": "Server Side Development (Full-Stack Specialization)",
+      "displaySubject": "Server Side Development (Full-Stack Specialization)",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Server Side Development (Full-Stack Specialization) — End Term 2026",
+      "paperTitle": "End Term 2026",
+      "url": "https://drive.google.com/file/d/1LzAnUN5_HHp8NwuQE3faVBU-pAc_jCpm/view?usp=sharing",
+      "driveId": "1LzAnUN5_HHp8NwuQE3faVBU-pAc_jCpm"
     }
   ],
   "semesters": {
@@ -1852,6 +1922,12 @@
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1Xe82-7_5BJOEz4NdQSGBqHQJJVtHjCxp/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026 (Odd Sem)",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1SdzVwaR5F8thk6D5FrNO1nsuYZoYH6YF/view?usp=sharing"
           }
         ],
         "courseLink": "https://www.skillsseekers.com/courses/Engineering-Calculus--6a9c33c23281b0338cfbb9a9"
@@ -1882,6 +1958,12 @@
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1swMkttVy0Zz2xnn-fZWzvEr9qi_yrTCJ/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026 (Odd Sem)",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1UPSfVnhbWYVOmVrg2szUSSse6LqXvtCO/view?usp=sharing"
           }
         ],
         "courseLink": "https://www.skillsseekers.com/courses/ECE-END-TERM-EXPRESS-TUTORIAL-SHEETS--PYQ-SOLVED--6aa528bbd7479e875f3051ac"
@@ -1942,6 +2024,12 @@
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/19B1xxHWXmmvPgZ3qE5k_xNf62QQ8VDEv/view?usp=sharing"
+          },
+          {
+            "title": "Mid Term 2026",
+            "type": "Midsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1QErG_i5a0VtqOWd5e4EByUXOMv3DTSs8/view?usp=sharing"
           }
         ],
         "courseLink": "https://www.skillsseekers.com/courses/Mechanics-End-Term-Express-Crash-Course-67c81c40eadd7267af53e1ad"
@@ -2586,6 +2674,12 @@
             "type": "Endsem (Make-up)",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1GELxbzSnpqhWrTk9PNX83kcd-l-ASk0k/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/17L8VYmPhlc02wIPNjU-LVjWnW89P4ixu/view?usp=sharing"
           }
         ],
         "courseLink": null
@@ -2658,6 +2752,24 @@
         "status": "Coming Soon",
         "papers": [],
         "courseLink": "https://www.skillsseekers.com/courses/Artificial-Intelligence-and-Machine-Learning-AI-ML-End-Term-Express-Crash-Course-6a95a23c75430a992a01d943"
+      },
+      {
+        "name": "Server Side Development (Full-Stack Specialization)",
+        "canonicalSubject": "Server Side Development (Full-Stack Specialization)",
+        "code": "",
+        "credits": "3 Credits",
+        "description": "Backend web architectures, RESTful APIs, authentication & middleware, relational/NoSQL databases, MVC patterns & full-stack deployment.",
+        "semester": 5,
+        "status": "Available",
+        "papers": [
+          {
+            "title": "End Term 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1LzAnUN5_HHp8NwuQE3faVBU-pAc_jCpm/view?usp=sharing"
+          }
+        ],
+        "courseLink": null
       }
     ]
   },

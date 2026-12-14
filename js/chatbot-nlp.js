@@ -89,6 +89,7 @@
         'Natural Language Processing': ['natural language processing', 'natural language processing nlp', 'nlp', 'text mining', 'word2vec', 'glove', 'language models'],
         'Image Video Processing': ['image video processing', 'image video processing ivp', 'image & video processing', 'image and video processing', 'image processing', 'video processing', 'ivp', 'computer vision', 'opencv'],
         'Software Project Management': ['software project management', 'software project management spm', 'spm', 'project management', 'cocomo', 'pert', 'cpm'],
+        'Server Side Development (Full-Stack Specialization)': ['server side development (full-stack specialization)', 'server-side development (full-stack specialization)', 'server side development', 'server-side development', 'server side dev', 'server side', 'server-side', 'full-stack specialization', 'full stack specialization', 'fullstack specialization', 'full-stack development', 'full stack development', 'fullstack'],
         'Agile Software Development': ['agile software development', 'agile software development scrum kanban', 'agile', 'scrum', 'kanban', 'user stories', 'tdd'],
         'MLOps': ['mlops', 'mlops machine learning operations', 'ml ops', 'machine learning operations', 'mlflow', 'dvc', 'model registry'],
         'Computational Thinking': ['computational thinking', 'computational thinking & programming', 'ctp', 'ct', 'python', 'python programming', 'coding in python'],
@@ -151,6 +152,7 @@
         { token: 'computability', canonical: 'Automata / Theory of Computation' },
         { token: 'language', canonical: 'Natural Language Processing' },
         { token: 'management', canonical: 'Software Project Management' },
+        { token: 'fullstack', canonical: 'Server Side Development (Full-Stack Specialization)' },
         { token: 'agile', canonical: 'Agile Software Development' },
         { token: 'scrum', canonical: 'Agile Software Development' },
         { token: 'mlops', canonical: 'MLOps' }

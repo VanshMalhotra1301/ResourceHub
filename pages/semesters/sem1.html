@@ -220,7 +220,7 @@
                         <span class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold">Credits</span>
                     </div>
                     <div class="px-2">
-                        <span class="text-2xl font-bold font-display text-green-400 block">20+</span>
+                        <span class="text-2xl font-bold font-display text-green-400 block">23+</span>
                         <span class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold">PYQs</span>
                     </div>
                 </div>
@@ -286,6 +286,13 @@
                             </div>
                             <span class="text-xs text-blue-400 font-bold flex items-center gap-1 group-hover/btn:translate-x-1 transition-transform">Preview <i class="ph-bold ph-arrow-right"></i></span>
                         </a>
+                        <a href="https://drive.google.com/file/d/1SdzVwaR5F8thk6D5FrNO1nsuYZoYH6YF/view?usp=sharing" class="pyq-link flex items-center justify-between px-4 py-3 bg-zinc-900/60 hover:bg-zinc-800/80 border border-zinc-800 rounded-xl transition-all group/btn hover:border-blue-500/40">
+                            <div class="flex items-center gap-3">
+                                <i class="ph-bold ph-file-text text-blue-400 text-lg"></i>
+                                <span class="text-sm font-semibold text-slate-200">End Term 2026 (Odd Sem)</span>
+                            </div>
+                            <span class="text-xs text-blue-400 font-bold flex items-center gap-1 group-hover/btn:translate-x-1 transition-transform">Preview <i class="ph-bold ph-arrow-right"></i></span>
+                        </a>
                     </div>
 
                     <!-- Recommended Course Banner -->
@@ -335,6 +342,13 @@
                             <div class="flex items-center gap-3">
                                 <i class="ph-bold ph-file-text text-yellow-400 text-lg"></i>
                                 <span class="text-sm font-semibold text-slate-200">Endsem 2026</span>
+                            </div>
+                            <span class="text-xs text-yellow-400 font-bold flex items-center gap-1 group-hover/btn:translate-x-1 transition-transform">Preview <i class="ph-bold ph-arrow-right"></i></span>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1UPSfVnhbWYVOmVrg2szUSSse6LqXvtCO/view?usp=sharing" class="pyq-link flex items-center justify-between px-4 py-3 bg-zinc-900/60 hover:bg-zinc-800/80 border border-zinc-800 rounded-xl transition-all group/btn hover:border-yellow-500/40">
+                            <div class="flex items-center gap-3">
+                                <i class="ph-bold ph-file-text text-yellow-400 text-lg"></i>
+                                <span class="text-sm font-semibold text-slate-200">End Term 2026 (Odd Sem)</span>
                             </div>
                             <span class="text-xs text-yellow-400 font-bold flex items-center gap-1 group-hover/btn:translate-x-1 transition-transform">Preview <i class="ph-bold ph-arrow-right"></i></span>
                         </a>
@@ -422,6 +436,13 @@
                             <div class="flex items-center gap-3">
                                 <i class="ph-bold ph-file-text text-red-400 text-lg"></i>
                                 <span class="text-sm font-semibold text-slate-200">End Term 2026 (Odd Sem)</span>
+                            </div>
+                            <span class="text-xs text-red-400 font-bold flex items-center gap-1 group-hover/btn:translate-x-1 transition-transform">Preview <i class="ph-bold ph-arrow-right"></i></span>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1QErG_i5a0VtqOWd5e4EByUXOMv3DTSs8/view?usp=sharing" class="pyq-link flex items-center justify-between px-4 py-3 bg-zinc-900/60 hover:bg-zinc-800/80 border border-zinc-800 rounded-xl transition-all group/btn hover:border-red-500/40">
+                            <div class="flex items-center gap-3">
+                                <i class="ph-bold ph-file-text text-red-400 text-lg"></i>
+                                <span class="text-sm font-semibold text-slate-200">Mid Term 2026</span>
                             </div>
                             <span class="text-xs text-red-400 font-bold flex items-center gap-1 group-hover/btn:translate-x-1 transition-transform">Preview <i class="ph-bold ph-arrow-right"></i></span>
                         </a>
@@ -659,13 +680,16 @@
             if (btn) btn.classList.add('active');
 
             const links = document.querySelectorAll('.pyq-link');
+            const filterKey = type.toLowerCase();
             links.forEach(l => {
-                const text = l.textContent || '';
-                if (type === 'all' || text.toLowerCase().includes(type.toLowerCase())) {
-                    l.style.display = 'flex';
-                } else {
-                    l.style.display = 'none';
+                const text = (l.textContent || '').toLowerCase();
+                let matches = filterKey === 'all' || text.includes(filterKey);
+                if (!matches && filterKey === 'midsem') {
+                    matches = /mid[\s-]*sem|mid[\s-]*term/.test(text);
+                } else if (!matches && filterKey === 'endsem') {
+                    matches = /end[\s-]*sem|end[\s-]*term/.test(text);
                 }
+                l.style.display = matches ? 'flex' : 'none';
             });
         }
     </script>
