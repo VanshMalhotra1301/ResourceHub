@@ -19,7 +19,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "81 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "82 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -936,6 +936,20 @@
       "paperTitle": "End Sem 2026 (Even Sem)",
       "url": "https://drive.google.com/file/d/1Q7eYBs1Ho59uLGFvKchWIQ1ubDUHfk6d/view?usp=sharing",
       "driveId": "1Q7eYBs1Ho59uLGFvKchWIQ1ubDUHfk6d"
+    },
+    {
+      "subject": "Mechanics & Electromagnetism",
+      "displaySubject": "Mechanics & Electromagnetism",
+      "semester": 1,
+      "semesters": [
+        1
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Mechanics & Electromagnetism — End Term 2026 (Odd Sem)",
+      "paperTitle": "End Term 2026 (Odd Sem)",
+      "url": "https://drive.google.com/file/d/19B1xxHWXmmvPgZ3qE5k_xNf62QQ8VDEv/view?usp=sharing",
+      "driveId": "19B1xxHWXmmvPgZ3qE5k_xNf62QQ8VDEv"
     },
     {
       "subject": "Discrete Mathematics",
@@ -1922,6 +1936,12 @@
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1Q7eYBs1Ho59uLGFvKchWIQ1ubDUHfk6d/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026 (Odd Sem)",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/19B1xxHWXmmvPgZ3qE5k_xNf62QQ8VDEv/view?usp=sharing"
           }
         ],
         "courseLink": "https://www.skillsseekers.com/courses/Mechanics-End-Term-Express-Crash-Course-67c81c40eadd7267af53e1ad"
