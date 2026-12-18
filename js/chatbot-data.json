@@ -19,7 +19,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "88 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "89 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -81,7 +81,7 @@
     {
       "path": "/sem5",
       "name": "Semester 5 Resources",
-      "description": "Intelligent Model Design, Automata / TOC, Natural Language Processing (NLP), Image Video Processing, Software Project Management, AI & Society, Server Side Development (Full-Stack Specialization), Agile, MLOps, AI-ML Core."
+      "description": "Intelligent Model Design, Automata / TOC, Natural Language Processing (NLP), Image Video Processing, Software Project Management, AI & Society, Server Side Development (Full-Stack Specialization), Problem Solving using C (Open Elective), Agile, MLOps, AI-ML Core."
     },
     {
       "path": "/login",
@@ -1906,6 +1906,20 @@
       "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1LzAnUN5_HHp8NwuQE3faVBU-pAc_jCpm/view?usp=sharing",
       "driveId": "1LzAnUN5_HHp8NwuQE3faVBU-pAc_jCpm"
+    },
+    {
+      "subject": "Problem Solving using C (Open Elective)",
+      "displaySubject": "Problem Solving using C (Open Elective)",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Problem Solving using C (Open Elective) — End Term 2026",
+      "paperTitle": "End Term 2026",
+      "url": "https://drive.google.com/file/d/1-5vbjb9m5AT_2EU8MZhsQ86SKaphY7at/view?usp=sharing",
+      "driveId": "1-5vbjb9m5AT_2EU8MZhsQ86SKaphY7at"
     }
   ],
   "semesters": {
@@ -2787,6 +2801,24 @@
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1LzAnUN5_HHp8NwuQE3faVBU-pAc_jCpm/view?usp=sharing"
+          }
+        ],
+        "courseLink": null
+      },
+      {
+        "name": "Problem Solving using C (Open Elective)",
+        "canonicalSubject": "Problem Solving using C (Open Elective)",
+        "code": "",
+        "credits": "3 Credits",
+        "description": "Procedural programming fundamentals in C: control flow, functions, arrays, pointers, structures, dynamic memory allocation & file handling.",
+        "semester": 5,
+        "status": "Available",
+        "papers": [
+          {
+            "title": "End Term 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1-5vbjb9m5AT_2EU8MZhsQ86SKaphY7at/view?usp=sharing"
           }
         ],
         "courseLink": null

@@ -90,6 +90,7 @@
         'Image Video Processing': ['image video processing', 'image video processing ivp', 'image & video processing', 'image and video processing', 'image processing', 'video processing', 'ivp', 'computer vision', 'opencv'],
         'Software Project Management': ['software project management', 'software project management spm', 'spm', 'project management', 'cocomo', 'pert', 'cpm'],
         'Server Side Development (Full-Stack Specialization)': ['server side development (full-stack specialization)', 'server-side development (full-stack specialization)', 'server side development', 'server-side development', 'server side dev', 'server side', 'server-side', 'full-stack specialization', 'full stack specialization', 'fullstack specialization', 'full-stack development', 'full stack development', 'fullstack'],
+        'Problem Solving using C (Open Elective)': ['problem solving using c (open elective)', 'problem solving using c', 'problem solving in c', 'problem solving with c', 'problem solving c', 'c programming open elective', 'open elective c', 'c language'],
         'Agile Software Development': ['agile software development', 'agile software development scrum kanban', 'agile', 'scrum', 'kanban', 'user stories', 'tdd'],
         'MLOps': ['mlops', 'mlops machine learning operations', 'ml ops', 'machine learning operations', 'mlflow', 'dvc', 'model registry'],
         'Computational Thinking': ['computational thinking', 'computational thinking & programming', 'ctp', 'ct', 'python', 'python programming', 'coding in python'],
