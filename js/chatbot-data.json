@@ -19,7 +19,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "87 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "88 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -1302,6 +1302,20 @@
       "driveId": "1-O748iAfoXZ2_-oXyok-nlm6Ftbz_RBS"
     },
     {
+      "subject": "Data Structures (C++)",
+      "displaySubject": "Data Structures (C++)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Data Structures (C++) — End Term 2026",
+      "paperTitle": "End Term 2026",
+      "url": "https://drive.google.com/file/d/1FjQOUCIWIbrPRRyi5uthpwPA1_wfkZjh/view?usp=sharing",
+      "driveId": "1FjQOUCIWIbrPRRyi5uthpwPA1_wfkZjh"
+    },
+    {
       "subject": "Microprocessors & CA",
       "displaySubject": "Microprocessors & CA",
       "semester": 3,
@@ -2262,6 +2276,12 @@
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1L7wssCE1dwLPfqUROTE9MMkDVzSjeAiJ/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1FjQOUCIWIbrPRRyi5uthpwPA1_wfkZjh/view?usp=sharing"
           }
         ],
         "courseLink": "https://www.skillsseekers.com/courses/Data-Structures-using-Cpp-Express-Crash-Course-6a84b55b3c9a5e1bd7515ef0"
