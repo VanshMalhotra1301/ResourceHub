@@ -24,7 +24,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "90 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "91 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -1407,6 +1407,20 @@
       "driveId": "1WDe8cIwQRBrPo1jwi8xtVNUtmWvENg6C"
     },
     {
+      "subject": "Probability & Statistics",
+      "displaySubject": "Probability & Statistics",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Probability & Statistics — End Term 2026",
+      "paperTitle": "End Term 2026",
+      "url": "https://drive.google.com/file/d/1gkJylaWpVdPWc-4riN3_-GzdIBGkhhjr/view?usp=sharing",
+      "driveId": "1gkJylaWpVdPWc-4riN3_-GzdIBGkhhjr"
+    },
+    {
       "subject": "Statistical Machine Learning (SML)",
       "displaySubject": "SML (Machine Learning)",
       "semester": 3,
@@ -2393,6 +2407,12 @@
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1U8e7TExeu7m0b3Dg7GPfTwjNQeEB0U_U/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1gkJylaWpVdPWc-4riN3_-GzdIBGkhhjr/view?usp=sharing"
           }
         ],
         "courseLink": "https://www.skillsseekers.com/courses/Probability-and-Statistics-End-Term-Express-Crash-Course-68f24c05943a5543bdb86135"
