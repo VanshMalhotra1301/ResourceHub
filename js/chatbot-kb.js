@@ -24,7 +24,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "92 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "93 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -1221,6 +1221,20 @@
       "paperTitle": "Endsem 2025",
       "url": "https://drive.google.com/file/d/1SrKFLVaqVcxe1XtE9P369_AfdO8v6WiN/view?usp=sharing",
       "driveId": "1SrKFLVaqVcxe1XtE9P369_AfdO8v6WiN"
+    },
+    {
+      "subject": "DBMS",
+      "displaySubject": "DBMS",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "DBMS — End Term 2026",
+      "paperTitle": "End Term 2026",
+      "url": "https://drive.google.com/file/d/1H_SEmWeXBWNBo97K2EwLNU5gjBzkL6B2/view?usp=sharing",
+      "driveId": "1H_SEmWeXBWNBo97K2EwLNU5gjBzkL6B2"
     },
     {
       "subject": "Data Analysis (Python)",
@@ -2476,6 +2490,12 @@
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1SrKFLVaqVcxe1XtE9P369_AfdO8v6WiN/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1H_SEmWeXBWNBo97K2EwLNU5gjBzkL6B2/view?usp=sharing"
           }
         ],
         "courseLink": "https://www.skillsseekers.com/courses/IMS-End-Sem-Course--Theory--Questions-Practice-67499a62a0101406538b095b"
