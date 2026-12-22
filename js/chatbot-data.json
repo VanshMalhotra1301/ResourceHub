@@ -19,7 +19,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "95 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "96 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -71,7 +71,7 @@
     {
       "path": "/sem3",
       "name": "Semester 3 Resources",
-      "description": "Data Structures (C++), Statistical Machine Learning (SML), Probability & Statistics, Data Analysis (Python), DBMS (IMS), Microprocessors & CA."
+      "description": "Data Structures (C++), Statistical Machine Learning (SML), Probability & Statistics, Data Analysis (Python), DBMS (IMS), Microprocessors & CA, Ethics for Engineers."
     },
     {
       "path": "/sem4",
@@ -1360,6 +1360,20 @@
       "driveId": "13AQBVi0N74OVRDPBKwI9cYFNpI4od_GR"
     },
     {
+      "subject": "Ethics for Engineers",
+      "displaySubject": "Ethics for Engineers",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Ethics for Engineers — End Term 2026",
+      "paperTitle": "End Term 2026",
+      "url": "https://drive.google.com/file/d/1oVwFhz4czewvPENUkNtckAnb5LV1TL4m/view?usp=sharing",
+      "driveId": "1oVwFhz4czewvPENUkNtckAnb5LV1TL4m"
+    },
+    {
       "subject": "Microprocessors & CA",
       "displaySubject": "Microprocessors & CA",
       "semester": 3,
@@ -2552,6 +2566,24 @@
           }
         ],
         "courseLink": "https://www.skillsseekers.com/courses/Microprocessors-and-Computer-Architecture-Mid-Term-Express-Crash-Course-69628f196254b83697fd78e7"
+      },
+      {
+        "name": "Ethics for Engineers",
+        "canonicalSubject": "Ethics for Engineers",
+        "code": "",
+        "credits": "Elective",
+        "description": "Professional engineering ethics, ethical frameworks, responsibility, safety, sustainability, and real-world case studies.",
+        "semester": 3,
+        "status": "Available",
+        "papers": [
+          {
+            "title": "End Term 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1oVwFhz4czewvPENUkNtckAnb5LV1TL4m/view?usp=sharing"
+          }
+        ],
+        "courseLink": null
       }
     ],
     "sem4": [

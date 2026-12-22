@@ -79,6 +79,7 @@
         'Probability & Statistics': ['probability & statistics', 'probability and statistics', 'prob & stats', 'prob and stats', 'probability & stat', 'pns', 'p&s', 'probability', 'hypothesis testing', 'bayes theorem', 'chi-square'],
         'DBMS': ['dbms', 'database management system', 'database management systems', 'database', 'databases', 'rdbms', 'sql', 'ims', 'information management system', 'information management systems', 'er diagram', 'er diagrams', 'normalization', 'bcnf'],
         'Microprocessors & CA': ['microprocessors & ca', 'microprocessors & computer architecture', 'microprocessors and computer architecture', 'microprocessors', 'microprocessor', 'mpca', 'mca', 'computer architecture', '8086', 'assembly programming'],
+        'Ethics for Engineers': ['ethics for engineers', 'engineering ethics', 'ethics engineer', 'professional ethics', 'ethics'],
         'DAA (Algorithms)': ['daa (algorithms)', 'design & analysis of algorithms', 'design and analysis of algorithms', 'algorithm design', 'algorithms prep', 'daa', 'daaa', 'algorithms', 'algorithm', 'np-completeness', 'dynamic programming'],
         'Operating Systems': ['operating systems', 'operating system', 'os', 'cpu scheduling', 'process synchronization', 'process management', 'deadlocks', 'deadlock', 'semaphores', 'paging'],
         'Computer Networks': ['computer networks', 'computer network', 'cn', 'networking', 'networks', 'tcp/ip', 'osi model', 'ip subnetting', 'routing algorithms'],
