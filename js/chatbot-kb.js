@@ -24,7 +24,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "91 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "92 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -1344,6 +1344,21 @@
         4
       ],
       "type": "Endsem",
+      "year": "2026",
+      "title": "Microprocessors & CA — End Term 2026 (Odd Sem)",
+      "paperTitle": "End Term 2026 (Odd Sem)",
+      "url": "https://drive.google.com/file/d/13AQBVi0N74OVRDPBKwI9cYFNpI4od_GR/view?usp=sharing",
+      "driveId": "13AQBVi0N74OVRDPBKwI9cYFNpI4od_GR"
+    },
+    {
+      "subject": "Microprocessors & CA",
+      "displaySubject": "Microprocessors & CA",
+      "semester": 3,
+      "semesters": [
+        3,
+        4
+      ],
+      "type": "Endsem",
       "year": "2023",
       "title": "Microprocessors & CA — Endsem 2023",
       "paperTitle": "Endsem 2023",
@@ -2485,6 +2500,12 @@
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1LWsyMtQCvoksa-k-39JomyNYNapLJp73/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026 (Odd Sem)",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/13AQBVi0N74OVRDPBKwI9cYFNpI4od_GR/view?usp=sharing"
           }
         ],
         "courseLink": "https://www.skillsseekers.com/courses/Microprocessors-and-Computer-Architecture-Mid-Term-Express-Crash-Course-69628f196254b83697fd78e7"
