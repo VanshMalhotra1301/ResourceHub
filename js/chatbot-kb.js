@@ -24,7 +24,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "93 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "94 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -1982,6 +1982,20 @@
       "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1-5vbjb9m5AT_2EU8MZhsQ86SKaphY7at/view?usp=sharing",
       "driveId": "1-5vbjb9m5AT_2EU8MZhsQ86SKaphY7at"
+    },
+    {
+      "subject": "Agile Software Development",
+      "displaySubject": "Agile Software Development",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Agile Software Development — End Sem 2026",
+      "paperTitle": "End Sem 2026",
+      "url": "https://drive.google.com/file/d/1v5gJbIlcN2rhKrGMrJh5hguC9XR7uVzP/view?usp=sharing",
+      "driveId": "1v5gJbIlcN2rhKrGMrJh5hguC9XR7uVzP"
     }
   ],
   "semesters": {
@@ -2847,8 +2861,15 @@
         "credits": "3 Credits",
         "description": "Scrum & Kanban methodologies, sprint planning, user stories, Test-Driven Development (TDD), CI/CD pipelines & agile velocity.",
         "semester": 5,
-        "status": "Coming Soon",
-        "papers": [],
+        "status": "Available",
+        "papers": [
+          {
+            "title": "End Sem 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1v5gJbIlcN2rhKrGMrJh5hguC9XR7uVzP/view?usp=sharing"
+          }
+        ],
         "courseLink": null
       },
       {

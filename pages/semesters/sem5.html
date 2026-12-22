@@ -278,7 +278,7 @@
                         <span class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold">Credits</span>
                     </div>
                     <div class="px-2">
-                        <span class="text-2xl font-bold font-display text-green-400 block">19+ Live</span>
+                        <span class="text-2xl font-bold font-display text-green-400 block">20+ Live</span>
                         <span class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold">PYQs Status</span>
                     </div>
                 </div>
@@ -294,7 +294,7 @@
                 <div>
                     <h3 class="text-lg font-bold text-white mb-1 font-display">Semester 5 Question Papers are Live & Growing</h3>
                     <p class="text-sm text-slate-300 leading-relaxed max-w-2xl font-light">
-                        Latest question papers for <strong class="text-emerald-400">Automata</strong>, <strong class="text-violet-400">IMD</strong>, <strong class="text-teal-400">NLP</strong>, <strong class="text-rose-400">IVP</strong>, <strong class="text-amber-400">SPM</strong>, <strong class="text-sky-400">AI &amp; Society</strong>, <strong class="text-indigo-400">Server Side Development</strong>, and <strong class="text-orange-400">Problem Solving using C</strong> are now available below. Additional papers and remaining subjects are <strong class="text-amber-300">coming soon</strong>. If you have past papers, please share them to help BU students!
+                        Latest question papers for <strong class="text-emerald-400">Automata</strong>, <strong class="text-violet-400">IMD</strong>, <strong class="text-teal-400">NLP</strong>, <strong class="text-rose-400">IVP</strong>, <strong class="text-amber-400">SPM</strong>, <strong class="text-sky-400">AI &amp; Society</strong>, <strong class="text-indigo-400">Server Side Development</strong>, <strong class="text-orange-400">Problem Solving using C</strong>, and <strong class="text-teal-300">Agile Software Development</strong> are now available below. Additional papers and remaining subjects are <strong class="text-amber-300">coming soon</strong>. If you have past papers, please share them to help BU students!
                     </p>
                 </div>
             </div>
@@ -310,7 +310,7 @@
             <div class="flex flex-wrap items-center gap-2">
                 <span class="text-xs font-bold uppercase tracking-wider text-slate-500 mr-2">Filter Courses:</span>
                 <button class="exam-chip active" onclick="filterExam('all', this)">All Subjects (11)</button>
-                <button class="exam-chip" onclick="filterExam('Available', this)">Papers Live (8)</button>
+                <button class="exam-chip" onclick="filterExam('Available', this)">Papers Live (9)</button>
                 <button class="exam-chip" onclick="filterExam('Core', this)">4-Credit Core</button>
                 <button class="exam-chip" onclick="filterExam('Elective', this)">3-Credit Applied</button>
             </div>
@@ -713,30 +713,23 @@
                     <h3 class="text-2xl font-bold text-white mb-2 subject-name font-display group-hover:text-teal-400 transition-colors">Agile Software Development</h3>
                     <p class="text-sm text-slate-400 mb-6 flex-grow leading-relaxed">Scrum & Kanban methodologies, sprint planning, user stories, Test-Driven Development (TDD), CI/CD pipelines & agile velocity.</p>
 
-                    <!-- PYQ Status & Notice -->
-                    <div class="p-4 rounded-xl bg-zinc-900/70 border border-zinc-800/80 mb-4">
-                        <div class="flex items-center justify-between mb-2">
-                            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-[11px] font-bold">
-                                <i class="ph-fill ph-hourglass-medium"></i> PYQs Coming Soon
-                            </span>
-                            <span class="text-[11px] text-slate-500">In collection</span>
-                        </div>
-                        <p class="text-xs text-slate-400 leading-normal mb-3">
-                            Papers are currently not available. If you have any past year question papers, please share them with us!
-                        </p>
-                        <button onclick="openContributeModal('Agile Software Development')" class="w-full py-2 px-3 rounded-lg bg-teal-500/10 hover:bg-teal-500/20 border border-teal-500/30 text-teal-300 hover:text-white font-semibold text-xs transition-all flex items-center justify-center gap-2 group/btn">
-                            <i class="ph-bold ph-upload-simple"></i>
-                            <span>Share any PYQ you have</span>
-                            <i class="ph-bold ph-arrow-right text-[10px] group-hover/btn:translate-x-1 transition-transform"></i>
-                        </button>
+                    <!-- PYQ Papers List -->
+                    <div class="space-y-2.5 mb-4">
+                        <a href="https://drive.google.com/file/d/1v5gJbIlcN2rhKrGMrJh5hguC9XR7uVzP/view?usp=sharing" class="pyq-link flex items-center justify-between px-4 py-3 bg-zinc-900/60 hover:bg-zinc-800/80 border border-zinc-800 rounded-xl transition-all group/btn hover:border-teal-500/40">
+                            <div class="flex items-center gap-3">
+                                <i class="ph-bold ph-file-text text-teal-400 text-lg"></i>
+                                <span class="text-sm font-semibold text-slate-200">End Sem 2026</span>
+                            </div>
+                            <span class="text-xs text-teal-400 font-bold flex items-center gap-1 group-hover/btn:translate-x-1 transition-transform">Preview <i class="ph-bold ph-arrow-right"></i></span>
+                        </a>
                     </div>
 
-                    <div class="space-y-2 opacity-60">
-                        <div class="flex items-center justify-between px-3.5 py-2.5 bg-zinc-900/40 border border-zinc-800/50 rounded-xl text-xs text-slate-500">
-                            <span class="flex items-center gap-2"><i class="ph-bold ph-file-dashed text-slate-500"></i> Question Papers (PYQ)</span>
-                            <span class="text-[11px] italic">Coming Soon</span>
-                        </div>
-                    </div>
+                    <!-- Contribute Button -->
+                    <button onclick="openContributeModal('Agile Software Development')" class="w-full py-2 px-3 rounded-lg bg-teal-500/10 hover:bg-teal-500/20 border border-teal-500/30 text-teal-300 hover:text-white font-semibold text-xs transition-all flex items-center justify-center gap-2 group/btn mt-auto">
+                        <i class="ph-bold ph-upload-simple"></i>
+                        <span>Share any PYQ you have</span>
+                        <i class="ph-bold ph-arrow-right text-[10px] group-hover/btn:translate-x-1 transition-transform"></i>
+                    </button>
                 </div>
             </div>
 
