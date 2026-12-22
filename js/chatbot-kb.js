@@ -24,7 +24,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "94 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "95 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -1956,6 +1956,20 @@
       "driveId": "1J0OxjiHK8XAQ766XuYZiB8Or-QFKvbuG"
     },
     {
+      "subject": "Software Project Management",
+      "displaySubject": "Software Project Management",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Software Project Management — End Term 2026",
+      "paperTitle": "End Term 2026",
+      "url": "https://drive.google.com/file/d/1w_OZDm8VPMWxfxtLZEZnCCS5i7DgNONf/view?usp=sharing",
+      "driveId": "1w_OZDm8VPMWxfxtLZEZnCCS5i7DgNONf"
+    },
+    {
       "subject": "Server Side Development (Full-Stack Specialization)",
       "displaySubject": "Server Side Development (Full-Stack Specialization)",
       "semester": 5,
@@ -2832,6 +2846,12 @@
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1J0OxjiHK8XAQ766XuYZiB8Or-QFKvbuG/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1w_OZDm8VPMWxfxtLZEZnCCS5i7DgNONf/view?usp=sharing"
           }
         ],
         "courseLink": null
