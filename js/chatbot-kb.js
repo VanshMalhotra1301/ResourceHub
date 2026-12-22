@@ -682,8 +682,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "Computational Thinking — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "Computational Thinking — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1Cbq7R0_-KIqCVwqC4ZqorlfBo80XLct8/view?usp=sharing",
       "driveId": "1Cbq7R0_-KIqCVwqC4ZqorlfBo80XLct8"
     },
@@ -696,8 +696,8 @@
       ],
       "type": "Midsem",
       "year": "2024",
-      "title": "Computational Thinking — Midsem 2024",
-      "paperTitle": "Midsem 2024",
+      "title": "Computational Thinking — Mid Term 2024",
+      "paperTitle": "Mid Term 2024",
       "url": "https://drive.google.com/file/d/1Pke5DVHy7qIniFMi55JAy6AmK8eWEU4E/view?usp=drive_link",
       "driveId": "1Pke5DVHy7qIniFMi55JAy6AmK8eWEU4E"
     },
@@ -710,8 +710,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Computational Thinking — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Computational Thinking — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1HuFUwJ8cvv1Kp_VnCw-ikW01U8XKj0GE/view?usp=sharing",
       "driveId": "1HuFUwJ8cvv1Kp_VnCw-ikW01U8XKj0GE"
     },
@@ -725,8 +725,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Digital Design — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Digital Design — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1DKzexsBewTV76jxaXU37a9OuSk8idAAz/view?usp=sharing",
       "driveId": "1DKzexsBewTV76jxaXU37a9OuSk8idAAz"
     },
@@ -740,8 +740,8 @@
       ],
       "type": "Midsem",
       "year": "2025",
-      "title": "Digital Design — Midsem 2025",
-      "paperTitle": "Midsem 2025",
+      "title": "Digital Design — Mid Term 2025",
+      "paperTitle": "Mid Term 2025",
       "url": "https://drive.google.com/file/d/1vjMd4MCW-zTtIYiHhhWVeyhMEd6Yvj-T/view?usp=sharing",
       "driveId": "1vjMd4MCW-zTtIYiHhhWVeyhMEd6Yvj-T"
     },
@@ -755,8 +755,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "Digital Design — End term 2026",
-      "paperTitle": "End term 2026",
+      "title": "Digital Design — End Term 2026",
+      "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1n6-tERlti9IYtHL4dswtZOv9tGGFg2D4/view?usp=sharing",
       "driveId": "1n6-tERlti9IYtHL4dswtZOv9tGGFg2D4"
     },
@@ -769,8 +769,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "Electronics — Endsem 2026",
-      "paperTitle": "Endsem 2026",
+      "title": "Electronics — End Term 2026",
+      "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1swMkttVy0Zz2xnn-fZWzvEr9qi_yrTCJ/view?usp=sharing",
       "driveId": "1swMkttVy0Zz2xnn-fZWzvEr9qi_yrTCJ"
     },
@@ -797,8 +797,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "Electronics — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "Electronics — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1CM6ttww-zcjEqPNeqMOOFF3Bj7V7XYDt/view?usp=drivesdk",
       "driveId": "1CM6ttww-zcjEqPNeqMOOFF3Bj7V7XYDt"
     },
@@ -811,8 +811,8 @@
       ],
       "type": "Midsem",
       "year": "2024",
-      "title": "Electronics — Midsem 2024",
-      "paperTitle": "Midsem 2024",
+      "title": "Electronics — Mid Term 2024",
+      "paperTitle": "Mid Term 2024",
       "url": "https://drive.google.com/file/d/1Ml3dKyHPQBlWB3jP4qx6EGES0qBx-IyF/view?usp=drivesdk",
       "driveId": "1Ml3dKyHPQBlWB3jP4qx6EGES0qBx-IyF"
     },
@@ -825,8 +825,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "Engineering Calculus — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "Engineering Calculus — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1DzjJG5-6xhz7j9cLQQnK8rUSUXU1N_7q/view?usp=drivesdk",
       "driveId": "1DzjJG5-6xhz7j9cLQQnK8rUSUXU1N_7q"
     },
@@ -839,8 +839,8 @@
       ],
       "type": "Midsem",
       "year": "2024",
-      "title": "Engineering Calculus — Midsem 2024",
-      "paperTitle": "Midsem 2024",
+      "title": "Engineering Calculus — Mid Term 2024",
+      "paperTitle": "Mid Term 2024",
       "url": "https://drive.google.com/file/d/1G7kTYB2ltfbacOX7oZ2SONjCZHeRx8Ic/view?usp=drivesdk",
       "driveId": "1G7kTYB2ltfbacOX7oZ2SONjCZHeRx8Ic"
     },
@@ -853,8 +853,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Engineering Calculus — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Engineering Calculus — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1Xe82-7_5BJOEz4NdQSGBqHQJJVtHjCxp/view?usp=sharing",
       "driveId": "1Xe82-7_5BJOEz4NdQSGBqHQJJVtHjCxp"
     },
@@ -881,8 +881,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "Mechanics & Electromagnetism — Endsem 2024 (Odd Sem)",
-      "paperTitle": "Endsem 2024 (Odd Sem)",
+      "title": "Mechanics & Electromagnetism — End Term 2024 (Odd Sem)",
+      "paperTitle": "End Term 2024 (Odd Sem)",
       "url": "https://drive.google.com/file/d/1buhBRDH5djgNx3tQII4sqC9I4GnopLUq/view?usp=drivesdk",
       "driveId": "1buhBRDH5djgNx3tQII4sqC9I4GnopLUq"
     },
@@ -895,8 +895,8 @@
       ],
       "type": "Midsem",
       "year": "2024",
-      "title": "Mechanics & Electromagnetism — Midsem 2024 (Odd Sem)",
-      "paperTitle": "Midsem 2024 (Odd Sem)",
+      "title": "Mechanics & Electromagnetism — Mid Term 2024 (Odd Sem)",
+      "paperTitle": "Mid Term 2024 (Odd Sem)",
       "url": "https://drive.google.com/file/d/1MgC1o9PMD7c1GwXKlLSHMdzEWkgmALrg/view?usp=sharing",
       "driveId": "1MgC1o9PMD7c1GwXKlLSHMdzEWkgmALrg"
     },
@@ -909,8 +909,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Mechanics & Electromagnetism — End Sem 2025 (Even Sem)",
-      "paperTitle": "End Sem 2025 (Even Sem)",
+      "title": "Mechanics & Electromagnetism — End Term 2025 (Even Sem)",
+      "paperTitle": "End Term 2025 (Even Sem)",
       "url": "https://drive.google.com/file/d/1rprKwmB0OCkahjtfK9d76bT1uzVyt4O_/view?usp=sharing",
       "driveId": "1rprKwmB0OCkahjtfK9d76bT1uzVyt4O_"
     },
@@ -923,8 +923,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Mechanics & Electromagnetism — Endsem 2025 (Odd Sem)",
-      "paperTitle": "Endsem 2025 (Odd Sem)",
+      "title": "Mechanics & Electromagnetism — End Term 2025 (Odd Sem)",
+      "paperTitle": "End Term 2025 (Odd Sem)",
       "url": "https://drive.google.com/file/d/1UWf5gaybZCcKtpskBGFPwIugUyA9boDd/view?usp=sharing",
       "driveId": "1UWf5gaybZCcKtpskBGFPwIugUyA9boDd"
     },
@@ -937,8 +937,8 @@
       ],
       "type": "Midsem",
       "year": "2025",
-      "title": "Mechanics & Electromagnetism — Mid Sem 2025 (Even Sem)",
-      "paperTitle": "Mid Sem 2025 (Even Sem)",
+      "title": "Mechanics & Electromagnetism — Mid Term 2025 (Even Sem)",
+      "paperTitle": "Mid Term 2025 (Even Sem)",
       "url": "https://drive.google.com/file/d/1QOClSCi5Om52XD_q0PGB4hIw6fLEb1L3/view?usp=sharing",
       "driveId": "1QOClSCi5Om52XD_q0PGB4hIw6fLEb1L3"
     },
@@ -951,8 +951,8 @@
       ],
       "type": "Midsem",
       "year": "2025",
-      "title": "Mechanics & Electromagnetism — Midsem 2025 (Odd Sem)",
-      "paperTitle": "Midsem 2025 (Odd Sem)",
+      "title": "Mechanics & Electromagnetism — Mid Term 2025 (Odd Sem)",
+      "paperTitle": "Mid Term 2025 (Odd Sem)",
       "url": "https://drive.google.com/file/d/1Id_Ekv-DUxUG024g-MkrLRubGjaime2Q/view?usp=sharing",
       "driveId": "1Id_Ekv-DUxUG024g-MkrLRubGjaime2Q"
     },
@@ -965,8 +965,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "Mechanics & Electromagnetism — End Sem 2026 (Even Sem)",
-      "paperTitle": "End Sem 2026 (Even Sem)",
+      "title": "Mechanics & Electromagnetism — End Term 2026 (Even Sem)",
+      "paperTitle": "End Term 2026 (Even Sem)",
       "url": "https://drive.google.com/file/d/1Q7eYBs1Ho59uLGFvKchWIQ1ubDUHfk6d/view?usp=sharing",
       "driveId": "1Q7eYBs1Ho59uLGFvKchWIQ1ubDUHfk6d"
     },
@@ -1007,8 +1007,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Discrete Mathematics — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Discrete Mathematics — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1_gly7-DpAawLIXP2ww8JIzREj_Nivs4_/view?usp=sharing",
       "driveId": "1_gly7-DpAawLIXP2ww8JIzREj_Nivs4_"
     },
@@ -1021,8 +1021,8 @@
       ],
       "type": "Midsem",
       "year": "2025",
-      "title": "Discrete Mathematics — Midsem 2025",
-      "paperTitle": "Midsem 2025",
+      "title": "Discrete Mathematics — Mid Term 2025",
+      "paperTitle": "Mid Term 2025",
       "url": "https://drive.google.com/file/d/1r1XboDX46bJAZzneDSZvVb9Fry_MWQPm/view?usp=sharing",
       "driveId": "1r1XboDX46bJAZzneDSZvVb9Fry_MWQPm"
     },
@@ -1035,8 +1035,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "Discrete Mathematics — End term 2026",
-      "paperTitle": "End term 2026",
+      "title": "Discrete Mathematics — End Term 2026",
+      "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1Gqj5Otz3WURQLrSRG2DMsv2E4cD3JbfE/view?usp=sharing",
       "driveId": "1Gqj5Otz3WURQLrSRG2DMsv2E4cD3JbfE"
     },
@@ -1049,8 +1049,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Environment — Endsem 2025 (Even Sem)",
-      "paperTitle": "Endsem 2025 (Even Sem)",
+      "title": "Environment — End Term 2025 (Even Sem)",
+      "paperTitle": "End Term 2025 (Even Sem)",
       "url": "https://drive.google.com/file/d/1UzcSvKVfFLgzh5JMG4H1oVvKV3aCkoGd/view?usp=sharing",
       "driveId": "1UzcSvKVfFLgzh5JMG4H1oVvKV3aCkoGd"
     },
@@ -1063,8 +1063,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Linear Algebra & ODE — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Linear Algebra & ODE — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1CmXBWHDVf-Op_GciNYj25-azKBALmszM/view?usp=sharing",
       "driveId": "1CmXBWHDVf-Op_GciNYj25-azKBALmszM"
     },
@@ -1077,8 +1077,8 @@
       ],
       "type": "Midsem",
       "year": "2025",
-      "title": "Linear Algebra & ODE — Midsem 2025",
-      "paperTitle": "Midsem 2025",
+      "title": "Linear Algebra & ODE — Mid Term 2025",
+      "paperTitle": "Mid Term 2025",
       "url": "https://drive.google.com/file/d/15CNwqP5J05qldXExn55SuVtj2VbrcnyI/view?usp=sharing",
       "driveId": "15CNwqP5J05qldXExn55SuVtj2VbrcnyI"
     },
@@ -1091,8 +1091,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "Linear Algebra & ODE — Endsem 2026",
-      "paperTitle": "Endsem 2026",
+      "title": "Linear Algebra & ODE — End Term 2026",
+      "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1k2jCLTIFOwLTY5zr-qyLH_orGYshrA7k/view?usp=sharing",
       "driveId": "1k2jCLTIFOwLTY5zr-qyLH_orGYshrA7k"
     },
@@ -1105,8 +1105,8 @@
       ],
       "type": "Endsem",
       "year": "2022",
-      "title": "OOP (Java) — Endsem 2022",
-      "paperTitle": "Endsem 2022",
+      "title": "OOP (Java) — End Term 2022",
+      "paperTitle": "End Term 2022",
       "url": "https://drive.google.com/file/d/1G5LglKzccvjlnjF2Ny4rzJrDsvkHPL3d/view?usp=sharing",
       "driveId": "1G5LglKzccvjlnjF2Ny4rzJrDsvkHPL3d"
     },
@@ -1119,8 +1119,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "OOP (Java) — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "OOP (Java) — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1oJvzswQH_DC-DSmRapfQKke3hc-b3lW0/view?usp=sharing",
       "driveId": "1oJvzswQH_DC-DSmRapfQKke3hc-b3lW0"
     },
@@ -1133,8 +1133,8 @@
       ],
       "type": "Midsem",
       "year": "2024",
-      "title": "OOP (Java) — Midsem 2024",
-      "paperTitle": "Midsem 2024",
+      "title": "OOP (Java) — Mid Term 2024",
+      "paperTitle": "Mid Term 2024",
       "url": "https://drive.google.com/file/d/1q4Obylb2K5HdqMWKiHBVoQyWuv4GUAc4/view?usp=sharing",
       "driveId": "1q4Obylb2K5HdqMWKiHBVoQyWuv4GUAc4"
     },
@@ -1147,8 +1147,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "OOP (Java) — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "OOP (Java) — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/10KvtV3E2rOIo6W7nUgUyaQDYm2kq0tcF/view?usp=sharing",
       "driveId": "10KvtV3E2rOIo6W7nUgUyaQDYm2kq0tcF"
     },
@@ -1161,8 +1161,8 @@
       ],
       "type": "Midsem",
       "year": "2025",
-      "title": "OOP (Java) — Midsem 2025",
-      "paperTitle": "Midsem 2025",
+      "title": "OOP (Java) — Mid Term 2025",
+      "paperTitle": "Mid Term 2025",
       "url": "https://drive.google.com/file/d/1yTouWtGyNqnBKW-UqJQvLyXNeBF1HIpM/view?usp=sharing",
       "driveId": "1yTouWtGyNqnBKW-UqJQvLyXNeBF1HIpM"
     },
@@ -1175,8 +1175,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "OOP (Java) — Endsem 2026",
-      "paperTitle": "Endsem 2026",
+      "title": "OOP (Java) — End Term 2026",
+      "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1XDh1JohF5X1p5J9UrjMbdIZbchmtOsBz/view?usp=sharing",
       "driveId": "1XDh1JohF5X1p5J9UrjMbdIZbchmtOsBz"
     },
@@ -1189,8 +1189,8 @@
       ],
       "type": "Endsem",
       "year": "2023",
-      "title": "DBMS — Endsem 2023",
-      "paperTitle": "Endsem 2023",
+      "title": "DBMS — End Term 2023",
+      "paperTitle": "End Term 2023",
       "url": "https://drive.google.com/file/d/1FwAqbJQHQqxKSe_ECr22tGqrdbnml7ZH/view?usp=sharing",
       "driveId": "1FwAqbJQHQqxKSe_ECr22tGqrdbnml7ZH"
     },
@@ -1203,8 +1203,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "DBMS — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "DBMS — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1fTS5rRy1XAGfM3PlvxqTDTN1hLT7vj_s/view?usp=sharing",
       "driveId": "1fTS5rRy1XAGfM3PlvxqTDTN1hLT7vj_s"
     },
@@ -1217,8 +1217,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "DBMS — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "DBMS — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1SrKFLVaqVcxe1XtE9P369_AfdO8v6WiN/view?usp=sharing",
       "driveId": "1SrKFLVaqVcxe1XtE9P369_AfdO8v6WiN"
     },
@@ -1245,8 +1245,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "Data Analysis (Python) — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "Data Analysis (Python) — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1lFRhQCmM50S-yMpFPa_nNH995EJtnrVf/view?usp=sharing",
       "driveId": "1lFRhQCmM50S-yMpFPa_nNH995EJtnrVf"
     },
@@ -1259,8 +1259,8 @@
       ],
       "type": "Endsem",
       "year": "2023",
-      "title": "Data Structures (C++) — Endsem 2023",
-      "paperTitle": "Endsem 2023",
+      "title": "Data Structures (C++) — End Term 2023",
+      "paperTitle": "End Term 2023",
       "url": "https://drive.google.com/file/d/1uCOQrQEfoHrUS3B5taPsQ4Tw_noEEx7t/view?usp=sharing",
       "driveId": "1uCOQrQEfoHrUS3B5taPsQ4Tw_noEEx7t"
     },
@@ -1273,8 +1273,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "Data Structures (C++) — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "Data Structures (C++) — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/11Eap3PBtVLqDbGxg5vnMG6DGrHCHfx7X/view?usp=sharing",
       "driveId": "11Eap3PBtVLqDbGxg5vnMG6DGrHCHfx7X"
     },
@@ -1287,8 +1287,8 @@
       ],
       "type": "Midsem",
       "year": "2024",
-      "title": "Data Structures (C++) — Midsem 2024",
-      "paperTitle": "Midsem 2024",
+      "title": "Data Structures (C++) — Mid Term 2024",
+      "paperTitle": "Mid Term 2024",
       "url": "https://drive.google.com/file/d/10rEneAEOVP-wKHaIU_Pk0G0RWDMW6p6N/view?usp=sharing",
       "driveId": "10rEneAEOVP-wKHaIU_Pk0G0RWDMW6p6N"
     },
@@ -1301,8 +1301,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Data Structures (C++) — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Data Structures (C++) — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1L7wssCE1dwLPfqUROTE9MMkDVzSjeAiJ/view?usp=sharing",
       "driveId": "1L7wssCE1dwLPfqUROTE9MMkDVzSjeAiJ"
     },
@@ -1315,8 +1315,8 @@
       ],
       "type": "Midsem",
       "year": "2025",
-      "title": "Data Structures (C++) — Midsem 2025",
-      "paperTitle": "Midsem 2025",
+      "title": "Data Structures (C++) — Mid Term 2025",
+      "paperTitle": "Mid Term 2025",
       "url": "https://drive.google.com/file/d/1-O748iAfoXZ2_-oXyok-nlm6Ftbz_RBS/view?usp=sharing",
       "driveId": "1-O748iAfoXZ2_-oXyok-nlm6Ftbz_RBS"
     },
@@ -1344,8 +1344,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "Microprocessors & CA — End term 2026",
-      "paperTitle": "End term 2026",
+      "title": "Microprocessors & CA — End Term 2026",
+      "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1LWsyMtQCvoksa-k-39JomyNYNapLJp73/view?usp=sharing",
       "driveId": "1LWsyMtQCvoksa-k-39JomyNYNapLJp73"
     },
@@ -1374,8 +1374,8 @@
       ],
       "type": "Endsem",
       "year": "2023",
-      "title": "Microprocessors & CA — Endsem 2023",
-      "paperTitle": "Endsem 2023",
+      "title": "Microprocessors & CA — End Term 2023",
+      "paperTitle": "End Term 2023",
       "url": "https://drive.google.com/file/d/1VN78Hwk87wGxp81RDdSdu9jJ3xv_RBfU/view?usp=sharing",
       "driveId": "1VN78Hwk87wGxp81RDdSdu9jJ3xv_RBfU"
     },
@@ -1388,8 +1388,8 @@
       ],
       "type": "Endsem",
       "year": "2023",
-      "title": "Probability & Statistics — Endsem 2023",
-      "paperTitle": "Endsem 2023",
+      "title": "Probability & Statistics — End Term 2023",
+      "paperTitle": "End Term 2023",
       "url": "https://drive.google.com/file/d/1Oh2HJtIoFri-A0wyicq5wA4yG5S8G8x6/view?usp=sharing",
       "driveId": "1Oh2HJtIoFri-A0wyicq5wA4yG5S8G8x6"
     },
@@ -1402,8 +1402,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "Probability & Statistics — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "Probability & Statistics — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1imLBE8EBO7L_uJwY9NDYFY7j2gjhWU3C/view?usp=sharing",
       "driveId": "1imLBE8EBO7L_uJwY9NDYFY7j2gjhWU3C"
     },
@@ -1416,8 +1416,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Probability & Statistics — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Probability & Statistics — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1U8e7TExeu7m0b3Dg7GPfTwjNQeEB0U_U/view?usp=sharing",
       "driveId": "1U8e7TExeu7m0b3Dg7GPfTwjNQeEB0U_U"
     },
@@ -1430,8 +1430,8 @@
       ],
       "type": "Midsem",
       "year": "2025",
-      "title": "Probability & Statistics — Midsem 2025",
-      "paperTitle": "Midsem 2025",
+      "title": "Probability & Statistics — Mid Term 2025",
+      "paperTitle": "Mid Term 2025",
       "url": "https://drive.google.com/file/d/1WDe8cIwQRBrPo1jwi8xtVNUtmWvENg6C/view?usp=sharing",
       "driveId": "1WDe8cIwQRBrPo1jwi8xtVNUtmWvENg6C"
     },
@@ -1458,8 +1458,8 @@
       ],
       "type": "Midsem",
       "year": "2023",
-      "title": "SML (Machine Learning) — Midsem 2023",
-      "paperTitle": "Midsem 2023",
+      "title": "SML (Machine Learning) — Mid Term 2023",
+      "paperTitle": "Mid Term 2023",
       "url": "https://drive.google.com/file/d/10cGKB3K0xUcnFiRBHzD2I2f7dkl8yMJV/view?usp=sharing",
       "driveId": "10cGKB3K0xUcnFiRBHzD2I2f7dkl8yMJV"
     },
@@ -1472,8 +1472,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "SML (Machine Learning) — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "SML (Machine Learning) — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1F9TsTDMAQfjn4WPN830HOfCU-xWJNiSZ/view?usp=sharing",
       "driveId": "1F9TsTDMAQfjn4WPN830HOfCU-xWJNiSZ"
     },
@@ -1486,8 +1486,8 @@
       ],
       "type": "Midsem",
       "year": "2024",
-      "title": "SML (Machine Learning) — Midsem 2024",
-      "paperTitle": "Midsem 2024",
+      "title": "SML (Machine Learning) — Mid Term 2024",
+      "paperTitle": "Mid Term 2024",
       "url": "https://drive.google.com/file/d/11A2Wtm_Bwli_8ovEcMbcLcJYMebwkBfc/view?usp=sharing",
       "driveId": "11A2Wtm_Bwli_8ovEcMbcLcJYMebwkBfc"
     },
@@ -1500,8 +1500,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "SML (Machine Learning) — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "SML (Machine Learning) — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1Rrh0qLWPu2QzioSMjUWieqLb3G7arwqt/view?usp=sharing",
       "driveId": "1Rrh0qLWPu2QzioSMjUWieqLb3G7arwqt"
     },
@@ -1514,8 +1514,8 @@
       ],
       "type": "Midsem",
       "year": "2025",
-      "title": "SML (Machine Learning) — Midsem 2025",
-      "paperTitle": "Midsem 2025",
+      "title": "SML (Machine Learning) — Mid Term 2025",
+      "paperTitle": "Mid Term 2025",
       "url": "https://drive.google.com/file/d/1epuRQ9YcexCGA3MtUi-u0mnlv352_291/view?usp=sharing",
       "driveId": "1epuRQ9YcexCGA3MtUi-u0mnlv352_291"
     },
@@ -1529,8 +1529,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "AI & ML — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "AI & ML — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1dTHrJ9yhpnMNJo6A21wVUlBeIwvFu5il/view?usp=sharing",
       "driveId": "1dTHrJ9yhpnMNJo6A21wVUlBeIwvFu5il"
     },
@@ -1544,8 +1544,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "AI & ML — End term 2026",
-      "paperTitle": "End term 2026",
+      "title": "AI & ML — End Term 2026",
+      "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1sAXT5qoytXRol2tzBbhjNY3UTzUuhgPa/view?usp=sharing",
       "driveId": "1sAXT5qoytXRol2tzBbhjNY3UTzUuhgPa"
     },
@@ -1558,8 +1558,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "Computer Networks — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "Computer Networks — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1SHJgwwiGQuNXJkuwyQkjut6tW1VzV2tK/view?usp=sharing",
       "driveId": "1SHJgwwiGQuNXJkuwyQkjut6tW1VzV2tK"
     },
@@ -1572,8 +1572,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Computer Networks — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Computer Networks — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1U2-B5376Q6-N8LgSGYV6u2BTbUvzk7Pk/view?usp=sharing",
       "driveId": "1U2-B5376Q6-N8LgSGYV6u2BTbUvzk7Pk"
     },
@@ -1586,8 +1586,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "Computer Networks — End term 2026",
-      "paperTitle": "End term 2026",
+      "title": "Computer Networks — End Term 2026",
+      "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1qQDvtyUuQVG0hKlxbWJRdeD5aVEhlBNJ/view?usp=sharing",
       "driveId": "1qQDvtyUuQVG0hKlxbWJRdeD5aVEhlBNJ"
     },
@@ -1600,8 +1600,8 @@
       ],
       "type": "Endsem",
       "year": "2022",
-      "title": "DAA (Algorithms) — Endsem 2022",
-      "paperTitle": "Endsem 2022",
+      "title": "DAA (Algorithms) — End Term 2022",
+      "paperTitle": "End Term 2022",
       "url": "https://drive.google.com/file/d/1yNlqHDXXRdIPY6Qr-EjMYuU_HDgD9YFL/view?usp=sharing",
       "driveId": "1yNlqHDXXRdIPY6Qr-EjMYuU_HDgD9YFL"
     },
@@ -1614,8 +1614,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "DAA (Algorithms) — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "DAA (Algorithms) — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1PVAItD43AyObK3AiawS81vTaHfG3esI3/view?usp=sharing",
       "driveId": "1PVAItD43AyObK3AiawS81vTaHfG3esI3"
     },
@@ -1628,8 +1628,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "DAA (Algorithms) — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "DAA (Algorithms) — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1UAHDHrSzsIjdrEqXJ7Hgb2Vm1zisqil_/view?usp=sharing",
       "driveId": "1UAHDHrSzsIjdrEqXJ7Hgb2Vm1zisqil_"
     },
@@ -1642,8 +1642,8 @@
       ],
       "type": "Midsem",
       "year": "2025",
-      "title": "DAA (Algorithms) — Midsem 2025",
-      "paperTitle": "Midsem 2025",
+      "title": "DAA (Algorithms) — Mid Term 2025",
+      "paperTitle": "Mid Term 2025",
       "url": "https://drive.google.com/file/d/18ETcd7jKEqxBbxtZoANfeJmPpsJ4Apun/view?usp=sharing",
       "driveId": "18ETcd7jKEqxBbxtZoANfeJmPpsJ4Apun"
     },
@@ -1656,8 +1656,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "DAA (Algorithms) — End term 2026",
-      "paperTitle": "End term 2026",
+      "title": "DAA (Algorithms) — End Term 2026",
+      "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1Nvqp4hiuyNzVmfBA5fAB2SCoTQY02aGI/view?usp=sharing",
       "driveId": "1Nvqp4hiuyNzVmfBA5fAB2SCoTQY02aGI"
     },
@@ -1670,8 +1670,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "Operating Systems — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "Operating Systems — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1TZtoSwUg7jL0wZ3OFNHMCR6SZx9D9zxS/view?usp=sharing",
       "driveId": "1TZtoSwUg7jL0wZ3OFNHMCR6SZx9D9zxS"
     },
@@ -1684,8 +1684,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Operating Systems — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Operating Systems — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1rvJEAu89tVDL9LwRdXkfrCBN46guXdPj/view?usp=sharing",
       "driveId": "1rvJEAu89tVDL9LwRdXkfrCBN46guXdPj"
     },
@@ -1698,8 +1698,8 @@
       ],
       "type": "Midsem",
       "year": "2025",
-      "title": "Operating Systems — Midsem 2025",
-      "paperTitle": "Midsem 2025",
+      "title": "Operating Systems — Mid Term 2025",
+      "paperTitle": "Mid Term 2025",
       "url": "https://drive.google.com/file/d/1hBUt2Q60kvYlU4pjlaLTNVkYKkYu-ES4/view?usp=sharing",
       "driveId": "1hBUt2Q60kvYlU4pjlaLTNVkYKkYu-ES4"
     },
@@ -1712,8 +1712,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "Operating Systems — End term 2026",
-      "paperTitle": "End term 2026",
+      "title": "Operating Systems — End Term 2026",
+      "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1kSwk8vuuqFWTG-Q1-mKxGb5xp9XVxdM0/view?usp=sharing",
       "driveId": "1kSwk8vuuqFWTG-Q1-mKxGb5xp9XVxdM0"
     },
@@ -1726,8 +1726,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "AI and Society — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "AI and Society — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1dLTKHuVJXyuihGFqqCODWG1sjIIki-43/view?usp=sharing",
       "driveId": "1dLTKHuVJXyuihGFqqCODWG1sjIIki-43"
     },
@@ -1740,8 +1740,8 @@
       ],
       "type": "Endsem",
       "year": "2023",
-      "title": "Automata / Theory of Computation — Endsem 2023",
-      "paperTitle": "Endsem 2023",
+      "title": "Automata / Theory of Computation — End Term 2023",
+      "paperTitle": "End Term 2023",
       "url": "https://drive.google.com/file/d/1p5vDyW6TGMV7UJ4wjmmezP4y8Ob-r2jC/view?usp=sharing",
       "driveId": "1p5vDyW6TGMV7UJ4wjmmezP4y8Ob-r2jC"
     },
@@ -1768,8 +1768,8 @@
       ],
       "type": "Endsem (Make-up)",
       "year": "2025",
-      "title": "Automata / Theory of Computation — Endsem (Make-up 2025)",
-      "paperTitle": "Endsem (Make-up 2025)",
+      "title": "Automata / Theory of Computation — End Term (Make-up 2025)",
+      "paperTitle": "End Term (Make-up 2025)",
       "url": "https://drive.google.com/file/d/19TLWwUraBxzcfVXLM8JOQ0LLQMBQHkHy/view?usp=sharing",
       "driveId": "19TLWwUraBxzcfVXLM8JOQ0LLQMBQHkHy"
     },
@@ -1782,8 +1782,8 @@
       ],
       "type": "Endsem (Make-up)",
       "year": "2025",
-      "title": "Automata / Theory of Computation — Endsem Makeup (2025)",
-      "paperTitle": "Endsem Makeup (2025)",
+      "title": "Automata / Theory of Computation — End Term Makeup (2025)",
+      "paperTitle": "End Term Makeup (2025)",
       "url": "https://drive.google.com/file/d/1dBE6i66r0QHmnWakzENjhoYAVlEwzPea/view?usp=sharing",
       "driveId": "1dBE6i66r0QHmnWakzENjhoYAVlEwzPea"
     },
@@ -1796,8 +1796,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "Automata / Theory of Computation — End Sem Suppli (2026)",
-      "paperTitle": "End Sem Suppli (2026)",
+      "title": "Automata / Theory of Computation — End Term Suppli (2026)",
+      "paperTitle": "End Term Suppli (2026)",
       "url": "https://drive.google.com/file/d/1nHSCIy8B4AYvLyKOrEKk8OdcgJHBf2p_/view?usp=sharing",
       "driveId": "1nHSCIy8B4AYvLyKOrEKk8OdcgJHBf2p_"
     },
@@ -1810,8 +1810,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "Image Video Processing — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "Image Video Processing — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1F5NlNx3lCaYZui5DRtPTYWTLtaXjq4Pa/view?usp=sharing",
       "driveId": "1F5NlNx3lCaYZui5DRtPTYWTLtaXjq4Pa"
     },
@@ -1824,8 +1824,8 @@
       ],
       "type": "Endsem (Make-up)",
       "year": "2025",
-      "title": "Image Video Processing — Endsem Makeup (2025)",
-      "paperTitle": "Endsem Makeup (2025)",
+      "title": "Image Video Processing — End Term Makeup (2025)",
+      "paperTitle": "End Term Makeup (2025)",
       "url": "https://drive.google.com/file/d/1GELxbzSnpqhWrTk9PNX83kcd-l-ASk0k/view?usp=sharing",
       "driveId": "1GELxbzSnpqhWrTk9PNX83kcd-l-ASk0k"
     },
@@ -1852,8 +1852,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Intelligent Model Design — End Sem Suppli (2025)",
-      "paperTitle": "End Sem Suppli (2025)",
+      "title": "Intelligent Model Design — End Term Suppli (2025)",
+      "paperTitle": "End Term Suppli (2025)",
       "url": "https://drive.google.com/file/d/1dGzjZ4eHzMH6tGS0848TDJ8sEjLOS9zY/view?usp=sharing",
       "driveId": "1dGzjZ4eHzMH6tGS0848TDJ8sEjLOS9zY"
     },
@@ -1866,8 +1866,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Intelligent Model Design — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Intelligent Model Design — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1xisrO46-NtE5IErXG9dOZdmWDhhLHkRx/view?usp=sharing",
       "driveId": "1xisrO46-NtE5IErXG9dOZdmWDhhLHkRx"
     },
@@ -1922,8 +1922,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Natural Language Processing — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Natural Language Processing — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1HTUo1APE9vdvpR9wAskpVN_rF5jUnuo_/view?usp=sharing",
       "driveId": "1HTUo1APE9vdvpR9wAskpVN_rF5jUnuo_"
     },
@@ -1936,8 +1936,8 @@
       ],
       "type": "Endsem",
       "year": "2024",
-      "title": "Natural Language Processing — Endsem 2024",
-      "paperTitle": "Endsem 2024",
+      "title": "Natural Language Processing — End Term 2024",
+      "paperTitle": "End Term 2024",
       "url": "https://drive.google.com/file/d/1chLAOAD4NVUXyS1DWEjjDgEm253ziIx1/view?usp=sharing",
       "driveId": "1chLAOAD4NVUXyS1DWEjjDgEm253ziIx1"
     },
@@ -1950,8 +1950,8 @@
       ],
       "type": "Endsem",
       "year": "2025",
-      "title": "Software Project Management — Endsem 2025",
-      "paperTitle": "Endsem 2025",
+      "title": "Software Project Management — End Term 2025",
+      "paperTitle": "End Term 2025",
       "url": "https://drive.google.com/file/d/1J0OxjiHK8XAQ766XuYZiB8Or-QFKvbuG/view?usp=sharing",
       "driveId": "1J0OxjiHK8XAQ766XuYZiB8Or-QFKvbuG"
     },
@@ -2006,8 +2006,8 @@
       ],
       "type": "Endsem",
       "year": "2026",
-      "title": "Agile Software Development — End Sem 2026",
-      "paperTitle": "End Sem 2026",
+      "title": "Agile Software Development — End Term 2026",
+      "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1v5gJbIlcN2rhKrGMrJh5hguC9XR7uVzP/view?usp=sharing",
       "driveId": "1v5gJbIlcN2rhKrGMrJh5hguC9XR7uVzP"
     }
@@ -2024,19 +2024,19 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Midsem 2024",
+            "title": "Mid Term 2024",
             "type": "Midsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1G7kTYB2ltfbacOX7oZ2SONjCZHeRx8Ic/view?usp=drivesdk"
           },
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1DzjJG5-6xhz7j9cLQQnK8rUSUXU1N_7q/view?usp=drivesdk"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1Xe82-7_5BJOEz4NdQSGBqHQJJVtHjCxp/view?usp=sharing"
@@ -2060,19 +2060,19 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Midsem 2024",
+            "title": "Mid Term 2024",
             "type": "Midsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1Ml3dKyHPQBlWB3jP4qx6EGES0qBx-IyF/view?usp=drivesdk"
           },
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1CM6ttww-zcjEqPNeqMOOFF3Bj7V7XYDt/view?usp=drivesdk"
           },
           {
-            "title": "Endsem 2026",
+            "title": "End Term 2026",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1swMkttVy0Zz2xnn-fZWzvEr9qi_yrTCJ/view?usp=sharing"
@@ -2096,43 +2096,43 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Midsem 2024 (Odd Sem)",
+            "title": "Mid Term 2024 (Odd Sem)",
             "type": "Midsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1MgC1o9PMD7c1GwXKlLSHMdzEWkgmALrg/view?usp=sharing"
           },
           {
-            "title": "Endsem 2024 (Odd Sem)",
+            "title": "End Term 2024 (Odd Sem)",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1buhBRDH5djgNx3tQII4sqC9I4GnopLUq/view?usp=drivesdk"
           },
           {
-            "title": "Mid Sem 2025 (Even Sem)",
+            "title": "Mid Term 2025 (Even Sem)",
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1QOClSCi5Om52XD_q0PGB4hIw6fLEb1L3/view?usp=sharing"
           },
           {
-            "title": "End Sem 2025 (Even Sem)",
+            "title": "End Term 2025 (Even Sem)",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1rprKwmB0OCkahjtfK9d76bT1uzVyt4O_/view?usp=sharing"
           },
           {
-            "title": "Midsem 2025 (Odd Sem)",
+            "title": "Mid Term 2025 (Odd Sem)",
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1Id_Ekv-DUxUG024g-MkrLRubGjaime2Q/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025 (Odd Sem)",
+            "title": "End Term 2025 (Odd Sem)",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1UWf5gaybZCcKtpskBGFPwIugUyA9boDd/view?usp=sharing"
           },
           {
-            "title": "End Sem 2026 (Even Sem)",
+            "title": "End Term 2026 (Even Sem)",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1Q7eYBs1Ho59uLGFvKchWIQ1ubDUHfk6d/view?usp=sharing"
@@ -2162,19 +2162,19 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Midsem 2024",
+            "title": "Mid Term 2024",
             "type": "Midsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1Pke5DVHy7qIniFMi55JAy6AmK8eWEU4E/view?usp=drive_link"
           },
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1Cbq7R0_-KIqCVwqC4ZqorlfBo80XLct8/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1HuFUwJ8cvv1Kp_VnCw-ikW01U8XKj0GE/view?usp=sharing"
@@ -2192,19 +2192,19 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Midsem 2025",
+            "title": "Mid Term 2025",
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1vjMd4MCW-zTtIYiHhhWVeyhMEd6Yvj-T/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1DKzexsBewTV76jxaXU37a9OuSk8idAAz/view?usp=sharing"
           },
           {
-            "title": "End term 2026",
+            "title": "End Term 2026",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1n6-tERlti9IYtHL4dswtZOv9tGGFg2D4/view?usp=sharing"
@@ -2224,19 +2224,19 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Midsem 2025",
+            "title": "Mid Term 2025",
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/15CNwqP5J05qldXExn55SuVtj2VbrcnyI/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1CmXBWHDVf-Op_GciNYj25-azKBALmszM/view?usp=sharing"
           },
           {
-            "title": "Endsem 2026",
+            "title": "End Term 2026",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1k2jCLTIFOwLTY5zr-qyLH_orGYshrA7k/view?usp=sharing"
@@ -2254,37 +2254,37 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2022",
+            "title": "End Term 2022",
             "type": "Endsem",
             "year": "2022",
             "url": "https://drive.google.com/file/d/1G5LglKzccvjlnjF2Ny4rzJrDsvkHPL3d/view?usp=sharing"
           },
           {
-            "title": "Midsem 2024",
+            "title": "Mid Term 2024",
             "type": "Midsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1q4Obylb2K5HdqMWKiHBVoQyWuv4GUAc4/view?usp=sharing"
           },
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1oJvzswQH_DC-DSmRapfQKke3hc-b3lW0/view?usp=sharing"
           },
           {
-            "title": "Midsem 2025",
+            "title": "Mid Term 2025",
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1yTouWtGyNqnBKW-UqJQvLyXNeBF1HIpM/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/10KvtV3E2rOIo6W7nUgUyaQDYm2kq0tcF/view?usp=sharing"
           },
           {
-            "title": "Endsem 2026",
+            "title": "End Term 2026",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1XDh1JohF5X1p5J9UrjMbdIZbchmtOsBz/view?usp=sharing"
@@ -2302,19 +2302,19 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Midsem 2025",
+            "title": "Mid Term 2025",
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1r1XboDX46bJAZzneDSZvVb9Fry_MWQPm/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1_gly7-DpAawLIXP2ww8JIzREj_Nivs4_/view?usp=sharing"
           },
           {
-            "title": "End term 2026",
+            "title": "End Term 2026",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1Gqj5Otz3WURQLrSRG2DMsv2E4cD3JbfE/view?usp=sharing"
@@ -2332,7 +2332,7 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2025 (Even Sem)",
+            "title": "End Term 2025 (Even Sem)",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1UzcSvKVfFLgzh5JMG4H1oVvKV3aCkoGd/view?usp=sharing"
@@ -2352,31 +2352,31 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2023",
+            "title": "End Term 2023",
             "type": "Endsem",
             "year": "2023",
             "url": "https://drive.google.com/file/d/1uCOQrQEfoHrUS3B5taPsQ4Tw_noEEx7t/view?usp=sharing"
           },
           {
-            "title": "Midsem 2024",
+            "title": "Mid Term 2024",
             "type": "Midsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/10rEneAEOVP-wKHaIU_Pk0G0RWDMW6p6N/view?usp=sharing"
           },
           {
-            "title": "Midsem 2025",
+            "title": "Mid Term 2025",
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1-O748iAfoXZ2_-oXyok-nlm6Ftbz_RBS/view?usp=sharing"
           },
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/11Eap3PBtVLqDbGxg5vnMG6DGrHCHfx7X/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1L7wssCE1dwLPfqUROTE9MMkDVzSjeAiJ/view?usp=sharing"
@@ -2400,31 +2400,31 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Midsem 2023",
+            "title": "Mid Term 2023",
             "type": "Midsem",
             "year": "2023",
             "url": "https://drive.google.com/file/d/10cGKB3K0xUcnFiRBHzD2I2f7dkl8yMJV/view?usp=sharing"
           },
           {
-            "title": "Midsem 2024",
+            "title": "Mid Term 2024",
             "type": "Midsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/11A2Wtm_Bwli_8ovEcMbcLcJYMebwkBfc/view?usp=sharing"
           },
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1F9TsTDMAQfjn4WPN830HOfCU-xWJNiSZ/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1Rrh0qLWPu2QzioSMjUWieqLb3G7arwqt/view?usp=sharing"
           },
           {
-            "title": "Midsem 2025",
+            "title": "Mid Term 2025",
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1epuRQ9YcexCGA3MtUi-u0mnlv352_291/view?usp=sharing"
@@ -2442,25 +2442,25 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Midsem 2025",
+            "title": "Mid Term 2025",
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1WDe8cIwQRBrPo1jwi8xtVNUtmWvENg6C/view?usp=sharing"
           },
           {
-            "title": "Endsem 2023",
+            "title": "End Term 2023",
             "type": "Endsem",
             "year": "2023",
             "url": "https://drive.google.com/file/d/1Oh2HJtIoFri-A0wyicq5wA4yG5S8G8x6/view?usp=sharing"
           },
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1imLBE8EBO7L_uJwY9NDYFY7j2gjhWU3C/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1U8e7TExeu7m0b3Dg7GPfTwjNQeEB0U_U/view?usp=sharing"
@@ -2484,7 +2484,7 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1lFRhQCmM50S-yMpFPa_nNH995EJtnrVf/view?usp=sharing"
@@ -2502,19 +2502,19 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2023",
+            "title": "End Term 2023",
             "type": "Endsem",
             "year": "2023",
             "url": "https://drive.google.com/file/d/1FwAqbJQHQqxKSe_ECr22tGqrdbnml7ZH/view?usp=sharing"
           },
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1fTS5rRy1XAGfM3PlvxqTDTN1hLT7vj_s/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1SrKFLVaqVcxe1XtE9P369_AfdO8v6WiN/view?usp=sharing"
@@ -2538,13 +2538,13 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2023",
+            "title": "End Term 2023",
             "type": "Endsem",
             "year": "2023",
             "url": "https://drive.google.com/file/d/1VN78Hwk87wGxp81RDdSdu9jJ3xv_RBfU/view?usp=sharing"
           },
           {
-            "title": "End term 2026",
+            "title": "End Term 2026",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1LWsyMtQCvoksa-k-39JomyNYNapLJp73/view?usp=sharing"
@@ -2570,31 +2570,31 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2022",
+            "title": "End Term 2022",
             "type": "Endsem",
             "year": "2022",
             "url": "https://drive.google.com/file/d/1yNlqHDXXRdIPY6Qr-EjMYuU_HDgD9YFL/view?usp=sharing"
           },
           {
-            "title": "Midsem 2025",
+            "title": "Mid Term 2025",
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/18ETcd7jKEqxBbxtZoANfeJmPpsJ4Apun/view?usp=sharing"
           },
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1PVAItD43AyObK3AiawS81vTaHfG3esI3/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1UAHDHrSzsIjdrEqXJ7Hgb2Vm1zisqil_/view?usp=sharing"
           },
           {
-            "title": "End term 2026",
+            "title": "End Term 2026",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1Nvqp4hiuyNzVmfBA5fAB2SCoTQY02aGI/view?usp=sharing"
@@ -2612,25 +2612,25 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Midsem 2025",
+            "title": "Mid Term 2025",
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1hBUt2Q60kvYlU4pjlaLTNVkYKkYu-ES4/view?usp=sharing"
           },
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1TZtoSwUg7jL0wZ3OFNHMCR6SZx9D9zxS/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1rvJEAu89tVDL9LwRdXkfrCBN46guXdPj/view?usp=sharing"
           },
           {
-            "title": "End term 2026",
+            "title": "End Term 2026",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1kSwk8vuuqFWTG-Q1-mKxGb5xp9XVxdM0/view?usp=sharing"
@@ -2648,19 +2648,19 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1SHJgwwiGQuNXJkuwyQkjut6tW1VzV2tK/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1U2-B5376Q6-N8LgSGYV6u2BTbUvzk7Pk/view?usp=sharing"
           },
           {
-            "title": "End term 2026",
+            "title": "End Term 2026",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1qQDvtyUuQVG0hKlxbWJRdeD5aVEhlBNJ/view?usp=sharing"
@@ -2678,13 +2678,13 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1dTHrJ9yhpnMNJo6A21wVUlBeIwvFu5il/view?usp=sharing"
           },
           {
-            "title": "End term 2026",
+            "title": "End Term 2026",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1sAXT5qoytXRol2tzBbhjNY3UTzUuhgPa/view?usp=sharing"
@@ -2704,7 +2704,7 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1xisrO46-NtE5IErXG9dOZdmWDhhLHkRx/view?usp=sharing"
@@ -2716,7 +2716,7 @@
             "url": "https://drive.google.com/file/d/1-DAKfGhCfiJ5Wbeb47Rejj2G0i2CzrIc/view?usp=sharing"
           },
           {
-            "title": "End Sem Suppli (2025)",
+            "title": "End Term Suppli (2025)",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1dGzjZ4eHzMH6tGS0848TDJ8sEjLOS9zY/view?usp=sharing"
@@ -2740,7 +2740,7 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2023",
+            "title": "End Term 2023",
             "type": "Endsem",
             "year": "2023",
             "url": "https://drive.google.com/file/d/1p5vDyW6TGMV7UJ4wjmmezP4y8Ob-r2jC/view?usp=sharing"
@@ -2752,19 +2752,19 @@
             "url": "https://drive.google.com/file/d/1u8XCY6Sf5WFQKjTqbubhNXRossb8PgKM/view?usp=sharing"
           },
           {
-            "title": "Endsem (Make-up 2025)",
+            "title": "End Term (Make-up 2025)",
             "type": "Endsem (Make-up)",
             "year": "2025",
             "url": "https://drive.google.com/file/d/19TLWwUraBxzcfVXLM8JOQ0LLQMBQHkHy/view?usp=sharing"
           },
           {
-            "title": "Endsem Makeup (2025)",
+            "title": "End Term Makeup (2025)",
             "type": "Endsem (Make-up)",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1dBE6i66r0QHmnWakzENjhoYAVlEwzPea/view?usp=sharing"
           },
           {
-            "title": "End Sem Suppli (2026)",
+            "title": "End Term Suppli (2026)",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1nHSCIy8B4AYvLyKOrEKk8OdcgJHBf2p_/view?usp=sharing"
@@ -2782,13 +2782,13 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1chLAOAD4NVUXyS1DWEjjDgEm253ziIx1/view?usp=sharing"
           },
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1HTUo1APE9vdvpR9wAskpVN_rF5jUnuo_/view?usp=sharing"
@@ -2812,13 +2812,13 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2024",
+            "title": "End Term 2024",
             "type": "Endsem",
             "year": "2024",
             "url": "https://drive.google.com/file/d/1F5NlNx3lCaYZui5DRtPTYWTLtaXjq4Pa/view?usp=sharing"
           },
           {
-            "title": "Endsem Makeup (2025)",
+            "title": "End Term Makeup (2025)",
             "type": "Endsem (Make-up)",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1GELxbzSnpqhWrTk9PNX83kcd-l-ASk0k/view?usp=sharing"
@@ -2842,7 +2842,7 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1J0OxjiHK8XAQ766XuYZiB8Or-QFKvbuG/view?usp=sharing"
@@ -2866,7 +2866,7 @@
         "status": "Available",
         "papers": [
           {
-            "title": "Endsem 2025",
+            "title": "End Term 2025",
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1dLTKHuVJXyuihGFqqCODWG1sjIIki-43/view?usp=sharing"
@@ -2884,7 +2884,7 @@
         "status": "Available",
         "papers": [
           {
-            "title": "End Sem 2026",
+            "title": "End Term 2026",
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1v5gJbIlcN2rhKrGMrJh5hguC9XR7uVzP/view?usp=sharing"
