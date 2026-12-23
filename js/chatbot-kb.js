@@ -24,7 +24,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "99 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "100 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -2066,6 +2066,20 @@
       "paperTitle": "End Term 2026",
       "url": "https://drive.google.com/file/d/1v5gJbIlcN2rhKrGMrJh5hguC9XR7uVzP/view?usp=sharing",
       "driveId": "1v5gJbIlcN2rhKrGMrJh5hguC9XR7uVzP"
+    },
+    {
+      "subject": "AI & ML",
+      "displaySubject": "Artificial Intelligence & ML (Core)",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "Artificial Intelligence & ML (Core) — End Term 2026",
+      "paperTitle": "End Term 2026",
+      "url": "https://drive.google.com/file/d/1khyp88KHw_LdRT4P31T6Uwphw3Erj1Yt/view?usp=sharing",
+      "driveId": "1khyp88KHw_LdRT4P31T6Uwphw3Erj1Yt"
     }
   ],
   "semesters": {
@@ -3014,8 +3028,15 @@
         "credits": "4 Credits",
         "description": "State-space search, heuristic evaluations, supervised & unsupervised machine learning, deep learning foundations, neural network architectures, and loss optimization (CSET 312 mapped).",
         "semester": 5,
-        "status": "Coming Soon",
-        "papers": [],
+        "status": "Available",
+        "papers": [
+          {
+            "title": "End Term 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1khyp88KHw_LdRT4P31T6Uwphw3Erj1Yt/view?usp=sharing"
+          }
+        ],
         "courseLink": "https://www.skillsseekers.com/courses/Artificial-Intelligence-and-Machine-Learning-AI-ML-End-Term-Express-Crash-Course-6a95a23c75430a992a01d943"
       },
       {
