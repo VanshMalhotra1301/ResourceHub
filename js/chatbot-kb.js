@@ -24,7 +24,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "96 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "99 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -76,7 +76,7 @@
     {
       "path": "/sem3",
       "name": "Semester 3 Resources",
-      "description": "Data Structures (C++), Statistical Machine Learning (SML), Probability & Statistics, Data Analysis (Python), DBMS (IMS), Microprocessors & CA, Ethics for Engineers."
+      "description": "Data Structures (C++), Statistical Machine Learning (SML), Probability & Statistics, Data Analysis (Python), DBMS (IMS), Microprocessors & CA, Ethics for Engineers, Cloud Computing (Specialization)."
     },
     {
       "path": "/sem4",
@@ -1379,6 +1379,48 @@
       "driveId": "1oVwFhz4czewvPENUkNtckAnb5LV1TL4m"
     },
     {
+      "subject": "Cloud Computing (Specialization)",
+      "displaySubject": "Cloud Computing (Specialization)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2023",
+      "title": "Cloud Computing (Specialization) — End Term 2023",
+      "paperTitle": "End Term 2023",
+      "url": "https://drive.google.com/file/d/1FR44Exaqis7kkmjamXsAnXVh-kO3RNgZ/view?usp=sharing",
+      "driveId": "1FR44Exaqis7kkmjamXsAnXVh-kO3RNgZ"
+    },
+    {
+      "subject": "Cloud Computing (Specialization)",
+      "displaySubject": "Cloud Computing (Specialization)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2024",
+      "title": "Cloud Computing (Specialization) — End Term 2024",
+      "paperTitle": "End Term 2024",
+      "url": "https://drive.google.com/file/d/105u91-ZSY1UaKXB955Km62-bs88EXkOH/view?usp=sharing",
+      "driveId": "105u91-ZSY1UaKXB955Km62-bs88EXkOH"
+    },
+    {
+      "subject": "Cloud Computing (Specialization)",
+      "displaySubject": "Cloud Computing (Specialization)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem (Make-up)",
+      "year": "2024",
+      "title": "Cloud Computing (Specialization) — End Term Makeup (2024)",
+      "paperTitle": "End Term Makeup (2024)",
+      "url": "https://drive.google.com/file/d/18Uo0SOPjoXwUbOS2t5PNNZSdI_M8LpDR/view?usp=sharing",
+      "driveId": "18Uo0SOPjoXwUbOS2t5PNNZSdI_M8LpDR"
+    },
+    {
       "subject": "Microprocessors & CA",
       "displaySubject": "Microprocessors & CA",
       "semester": 3,
@@ -2586,6 +2628,36 @@
             "type": "Endsem",
             "year": "2026",
             "url": "https://drive.google.com/file/d/1oVwFhz4czewvPENUkNtckAnb5LV1TL4m/view?usp=sharing"
+          }
+        ],
+        "courseLink": null
+      },
+      {
+        "name": "Cloud Computing (Specialization)",
+        "canonicalSubject": "Cloud Computing (Specialization)",
+        "code": "",
+        "credits": "Specialization",
+        "description": "Virtualization, cloud service models (IaaS, PaaS, SaaS), distributed storage, containers, orchestration, and cloud security.",
+        "semester": 3,
+        "status": "Available",
+        "papers": [
+          {
+            "title": "End Term 2023",
+            "type": "Endsem",
+            "year": "2023",
+            "url": "https://drive.google.com/file/d/1FR44Exaqis7kkmjamXsAnXVh-kO3RNgZ/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2024",
+            "type": "Endsem",
+            "year": "2024",
+            "url": "https://drive.google.com/file/d/105u91-ZSY1UaKXB955Km62-bs88EXkOH/view?usp=sharing"
+          },
+          {
+            "title": "End Term Makeup (2024)",
+            "type": "Endsem (Make-up)",
+            "year": "2024",
+            "url": "https://drive.google.com/file/d/18Uo0SOPjoXwUbOS2t5PNNZSdI_M8LpDR/view?usp=sharing"
           }
         ],
         "courseLink": null

@@ -80,6 +80,7 @@
         'DBMS': ['dbms', 'database management system', 'database management systems', 'database', 'databases', 'rdbms', 'sql', 'ims', 'information management system', 'information management systems', 'er diagram', 'er diagrams', 'normalization', 'bcnf'],
         'Microprocessors & CA': ['microprocessors & ca', 'microprocessors & computer architecture', 'microprocessors and computer architecture', 'microprocessors', 'microprocessor', 'mpca', 'mca', 'computer architecture', '8086', 'assembly programming'],
         'Ethics for Engineers': ['ethics for engineers', 'engineering ethics', 'ethics engineer', 'professional ethics', 'ethics'],
+        'Cloud Computing (Specialization)': ['cloud computing (specialization)', 'cloud computing specialization', 'cloud computing', 'cloud specialization', 'cloud', 'iaas', 'paas', 'saas'],
         'DAA (Algorithms)': ['daa (algorithms)', 'design & analysis of algorithms', 'design and analysis of algorithms', 'algorithm design', 'algorithms prep', 'daa', 'daaa', 'algorithms', 'algorithm', 'np-completeness', 'dynamic programming'],
         'Operating Systems': ['operating systems', 'operating system', 'os', 'cpu scheduling', 'process synchronization', 'process management', 'deadlocks', 'deadlock', 'semaphores', 'paging'],
         'Computer Networks': ['computer networks', 'computer network', 'cn', 'networking', 'networks', 'tcp/ip', 'osi model', 'ip subnetting', 'routing algorithms'],
