@@ -24,7 +24,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "102 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "103 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -1802,6 +1802,20 @@
       "driveId": "1dLTKHuVJXyuihGFqqCODWG1sjIIki-43"
     },
     {
+      "subject": "AI and Society",
+      "displaySubject": "AI and Society",
+      "semester": 5,
+      "semesters": [
+        5
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "AI and Society — End Term 2026",
+      "paperTitle": "End Term 2026",
+      "url": "https://drive.google.com/file/d/1Oug2rxMbHCBOwoYbpnaxwKQpJ2ZidrqM/view?usp=sharing",
+      "driveId": "1Oug2rxMbHCBOwoYbpnaxwKQpJ2ZidrqM"
+    },
+    {
       "subject": "Automata / Theory of Computation",
       "displaySubject": "Automata / Theory of Computation",
       "semester": 5,
@@ -3028,6 +3042,12 @@
             "type": "Endsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1dLTKHuVJXyuihGFqqCODWG1sjIIki-43/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1Oug2rxMbHCBOwoYbpnaxwKQpJ2ZidrqM/view?usp=sharing"
           }
         ],
         "courseLink": null
