@@ -19,7 +19,7 @@
       "learners": "25,000+ Happy Learners",
       "youtubeViews": "180,000+ Views on YouTube",
       "coursesCount": "26 Comprehensive Crash Courses & Bundles",
-      "pyqPapers": "101 Verified Exam Papers (Semesters 1 to 5)"
+      "pyqPapers": "102 Verified Exam Papers (Semesters 1 to 5)"
     }
   },
   "routes": [
@@ -1571,6 +1571,20 @@
       "driveId": "1epuRQ9YcexCGA3MtUi-u0mnlv352_291"
     },
     {
+      "subject": "Statistical Machine Learning (SML)",
+      "displaySubject": "SML (Machine Learning)",
+      "semester": 3,
+      "semesters": [
+        3
+      ],
+      "type": "Endsem",
+      "year": "2026",
+      "title": "SML (Machine Learning) — End Term 2026",
+      "paperTitle": "End Term 2026",
+      "url": "https://drive.google.com/file/d/1cIwvYLcTF_g6S7zKgu_M12vFhzgcTbBa/view?usp=sharing",
+      "driveId": "1cIwvYLcTF_g6S7zKgu_M12vFhzgcTbBa"
+    },
+    {
       "subject": "AI & ML",
       "displaySubject": "AI & ML",
       "semester": 4,
@@ -2507,6 +2521,12 @@
             "type": "Midsem",
             "year": "2025",
             "url": "https://drive.google.com/file/d/1epuRQ9YcexCGA3MtUi-u0mnlv352_291/view?usp=sharing"
+          },
+          {
+            "title": "End Term 2026",
+            "type": "Endsem",
+            "year": "2026",
+            "url": "https://drive.google.com/file/d/1cIwvYLcTF_g6S7zKgu_M12vFhzgcTbBa/view?usp=sharing"
           }
         ],
         "courseLink": "https://www.skillsseekers.com/courses/Statistical-Machine-Learning-Mid-End-Term-Crash-Course-6a8422844b93a4aeead5c37e"
