@@ -86,7 +86,7 @@
     {
       "path": "/sem5",
       "name": "Semester 5 Resources",
-      "description": "Intelligent Model Design, Automata / TOC, Natural Language Processing (NLP), Image Video Processing, Software Project Management, AI & Society, Server Side Development (Full-Stack Specialization), Problem Solving using C (Open Elective), Agile, MLOps, AI-ML Core."
+      "description": "Intelligent Model Design (AI Specialization), Automata / TOC, Natural Language Processing (NLP), Image Video Processing, Software Project Management, AI & Society, Server Side Development (Full-Stack Specialization), Problem Solving using C (Open Elective), Agile, MLOps, AI-ML Core, Time Series Analysis (Data Science Specialization)."
     },
     {
       "path": "/login",
@@ -2861,7 +2861,7 @@
     ],
     "sem5": [
       {
-        "name": "Intelligent Model Design",
+        "name": "Intelligent Model Design (AI Specialization)",
         "canonicalSubject": "Intelligent Model Design",
         "code": "",
         "credits": "4 Credits",
@@ -3133,6 +3133,17 @@
             "url": "https://drive.google.com/file/d/1-5vbjb9m5AT_2EU8MZhsQ86SKaphY7at/view?usp=sharing"
           }
         ],
+        "courseLink": null
+      },
+      {
+        "name": "Time Series Analysis (Data Science Specialization)",
+        "canonicalSubject": "Time Series Analysis (Data Science Specialization)",
+        "code": "",
+        "credits": "3 Credits",
+        "description": "Trend & seasonality decomposition, stationarity testing, ARIMA/SARIMA models, exponential smoothing, and forecasting evaluation.",
+        "semester": 5,
+        "status": "Coming Soon",
+        "papers": [],
         "courseLink": null
       }
     ]
